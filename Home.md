@@ -3,4 +3,4 @@
 * Instalação
 * Atualização
 * Problemas Comuns
-* Links e Mídias Externas
+* [Links e Mídias Externas](https://github.com/mobius1qwe/REST-DataWare/wiki/Links-e-M%C3%ADdias-Externas)
