@@ -22,11 +22,11 @@
 6. Abra sua IDE, abra o projeto de instalação dos componentes localizado na pasta: **CORE\Packages\Delphi\D24\RestEasyObjectsCV.groupproj**
 7. Botão direito sobre o grupo e escolha a opção Clean ALL
 8. Agora basta reinstalar na ordem:
-  1. RestDatawareCORE.bpl
-  2. RESTDWDriverFD.bpl
-  * (Opcional) RESTDWDriverRDW.bpl
-  * (Opcional, somente se utilizar ZeosLib) RESTDWDriverZEOS.bpl
-  * (Opcional, somente se utilizar UniDAC) RESTDWDriverUNIDAC.bpl
+   1. RestDatawareCORE.bpl
+   2. RESTDWDriverFD.bpl
+   * (Opcional) RESTDWDriverRDW.bpl
+   * (Opcional, somente se utilizar ZeosLib) RESTDWDriverZEOS.bpl
+   * (Opcional, somente se utilizar UniDAC) RESTDWDriverUNIDAC.bpl
 9. Após instalar, as seguintes mensagens irão aparecer na tela, confirmando que tá tudo certo:
 <br>![Imagem2](https://user-images.githubusercontent.com/26689802/161475895-fc3cf81e-e890-4137-90cc-63bc03c3d93b.png)
 ![Imagem3](https://user-images.githubusercontent.com/26689802/161475943-0629f701-abb3-48a1-9bfe-c8f73367f1b8.png)
