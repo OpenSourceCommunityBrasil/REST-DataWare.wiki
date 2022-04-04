@@ -12,4 +12,4 @@
 * Fórum Oficial:
 <br>http://www.resteasyobjects.com.br/
 
-* [YouTube](https://github.com/mobius1qwe/REST-DataWare/wiki/YouTube) dos colaboradores
+* [YouTube dos colaboradores](https://github.com/mobius1qwe/REST-DataWare/wiki/YouTube)
