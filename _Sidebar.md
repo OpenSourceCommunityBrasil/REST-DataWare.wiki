@@ -4,7 +4,7 @@
   - [Lazarus](https://github.com/mobius1qwe/REST-DataWare/wiki/Lazarus)
 - [Atualização](https://github.com/mobius1qwe/REST-DataWare/wiki/Atualiza%C3%A7%C3%A3o)
   - [Delphi](https://github.com/mobius1qwe/REST-DataWare/wiki/Delphi)
-  - Lazarus
+  - [Lazarus](https://github.com/mobius1qwe/REST-DataWare/wiki/LazarusUpd)
 - [Problemas Comuns](https://github.com/mobius1qwe/REST-DataWare/wiki/Problemas-Comuns)
 - [Links e Mídias Externas](https://github.com/mobius1qwe/REST-DataWare/wiki/Links-e-M%C3%ADdias-Externas)
 - [Ferramentas Úteis](https://github.com/mobius1qwe/REST-DataWare/wiki/Ferramentas-%C3%BAteis)
