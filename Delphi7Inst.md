@@ -49,4 +49,4 @@
 
 8. Feito todos esses passos, agora basta abrir o projeto **resteasyobjectsCORE.dpk** localizado na pasta: **\CORE\Packages\Delphi\D7**
 9. Compile e instale esse pacote e agora o RDW deverá funcionar no D7 sem problemas.
-10. Se achou algum erro, provavelmente já foi resolvido e você encontra a solução aqui.
+10. Se achou algum erro, provavelmente já foi resolvido e você encontra a solução [aqui](https://github.com/mobius1qwe/REST-DataWare/wiki/Problemas-Comuns).
