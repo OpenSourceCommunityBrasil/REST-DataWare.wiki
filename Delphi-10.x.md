@@ -1,6 +1,6 @@
 # Passos para a Atualização dos componentes do REST DataWare no Delphi 10.x:
 
-1. Abra sua IDE, abra o projeto de instalação dos componentes localizado na pasta: CORE\Packages\Delphi\D24\RestEasyObjectsCV.groupproj
+1. Abra sua IDE, abra o projeto de instalação dos componentes localizado na pasta: **CORE\Packages\Delphi\D24\RestEasyObjectsCV.groupproj**
 2. Botão direito sobre os pacotes instalados > Uninstall
 3. Confira se os paths estão configurados corretamentes para a última versão:
 ```
