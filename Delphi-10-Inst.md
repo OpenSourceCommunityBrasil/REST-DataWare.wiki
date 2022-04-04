@@ -1,6 +1,6 @@
 # Passos para a Instalação dos componentes do REST DataWare no Delphi 10.x:
 
-1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através do Link SVN ou Link Git
+1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através do [Link SVN](https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk) ou [Link Git](https://github.com/mobius1qwe/REST-DataWare)
 2. Abra sua IDE, vá no menu Tools > Options.
 3. Na próxima tela, navegue até Language > Delphi > Library
 4. Nesse próximo passo, você precisa repeti-lo para todas as plataformas em que for utilizar os componentes RDW, mas é bem simples. Vamos fazer um exemplo com a plataforma Windows 32-bit:
@@ -23,10 +23,10 @@ CORE\Source\MemDataSet
 ```
 6. Feito isso, clique em OK, repita esse passo 5 para todas as plataformas que você for utilizar os componentes REST DataWare, depois clique em Save.
 7. Reinicie a IDE.
-8. Abra o projeto de instalação dos componentes localizado na pasta: CORE\Packages\Delphi\D24\RestEasyObjectsCV.groupproj
+8. Abra o projeto de instalação dos componentes localizado na pasta: **CORE\Packages\Delphi\D24\RestEasyObjectsCV.groupproj**
 9. Ao abrir o projeto, instale na ordem:
-   1. RestDatawareCORE.bpl
-   2. RESTDWDriverFD.bpl
+   1. **RestDatawareCORE.bpl**
+   2. **RESTDWDriverFD.bpl**
    - (Opcional) RESTDWDriverRDW.bpl
    - (Opcional, somente se utilizar ZeosLib) RESTDWDriverZEOS.bpl
    - (Opcional, somente se utilizar UniDAC) RESTDWDriverUNIDAC.bpl
