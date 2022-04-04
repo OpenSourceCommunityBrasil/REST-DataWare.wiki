@@ -13,9 +13,9 @@ As seguintes versões foram testadas no processo de atualização:
 * Delphi XE6
 * Delphi XE7
 * Delphi XE8
-* Delphi 10.0 Seattle
-* Delphi 10.1.1 Berlin
-* Delphi 10.2.3 Tokyo
-* Delphi 10.3.3 Rio
-* Delphi 10.4.2 Sydney
-* Delphi 11.1 Alexandria
+* [Delphi 10.0 Seattle](https://github.com/mobius1qwe/REST-DataWare/wiki/Delphi-10.x)
+* [Delphi 10.1.1 Berlin](https://github.com/mobius1qwe/REST-DataWare/wiki/Delphi-10.x)
+* [Delphi 10.2.3 Tokyo](https://github.com/mobius1qwe/REST-DataWare/wiki/Delphi-10.x)
+* [Delphi 10.3.3 Rio](https://github.com/mobius1qwe/REST-DataWare/wiki/Delphi-10.x)
+* [Delphi 10.4.2 Sydney](https://github.com/mobius1qwe/REST-DataWare/wiki/Delphi-10.x)
+* [Delphi 11.1 Alexandria](https://github.com/mobius1qwe/REST-DataWare/wiki/Delphi-10.x)
