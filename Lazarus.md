@@ -2,4 +2,4 @@
 ### Utilize o menu ao lado para navegar até a versão do sistema operacional desejado ou clique nos links abaixo:
 
 * Linux
-* Windows
+* [Windows](https://github.com/mobius1qwe/REST-DataWare/wiki/Windows)
