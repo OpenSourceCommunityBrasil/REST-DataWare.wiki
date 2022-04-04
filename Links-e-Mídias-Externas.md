@@ -10,6 +10,6 @@
 * Facebook:
 <br>https://www.facebook.com/groups/RestDW/
 * Fórum Oficial:
-<br>http://www.resteasyobjects.com.br/
+<br>https://github.com/mobius1qwe/REST-DataWare/discussions
 
 * [YouTube dos colaboradores](https://github.com/mobius1qwe/REST-DataWare/wiki/YouTube)
