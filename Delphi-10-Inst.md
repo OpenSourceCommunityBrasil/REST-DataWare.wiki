@@ -31,6 +31,9 @@ CORE\Source\MemDataSet
    - (Opcional, somente se utilizar ZeosLib) RESTDWDriverZEOS.bpl
    - (Opcional, somente se utilizar UniDAC) RESTDWDriverUNIDAC.bpl
 
-10. Após instalar, a seguinte mensagem irá aparecer na tela, confirmando que tá tudo certo:
+10. Após instalar, as seguintes mensagens irão aparecer na tela, confirmando que tá tudo certo:
+<br>![Imagem2](https://user-images.githubusercontent.com/26689802/161484105-ac19d971-595f-4607-8da9-7cedfeb4dd16.png)
+![Imagem3](https://user-images.githubusercontent.com/26689802/161484112-4dddcb75-b815-4a5c-9204-f83a6b101adb.png)
+
 11. Agora basta fechar tudo, não precisa salvar, reinicie a IDE e você está pronto para utilizar o RDW nas suas aplicações!
 12. Se achou algum erro, provavelmente já foi resolvido e você encontra a solução aqui.
