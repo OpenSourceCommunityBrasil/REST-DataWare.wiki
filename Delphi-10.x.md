@@ -31,4 +31,4 @@
 <br>![Imagem2](https://user-images.githubusercontent.com/26689802/161475895-fc3cf81e-e890-4137-90cc-63bc03c3d93b.png)
 ![Imagem3](https://user-images.githubusercontent.com/26689802/161475943-0629f701-abb3-48a1-9bfe-c8f73367f1b8.png)
 10. Agora basta fechar tudo, não precisa salvar, reinicie a IDE e você está pronto para utilizar a nova versão do RDW nas suas aplicações!
-11. Se achou algum erro, provavelmente já foi resolvido e você encontra a solução aqui.
+11. Se achou algum erro, provavelmente já foi resolvido e você encontra a solução [aqui](https://github.com/mobius1qwe/REST-DataWare/wiki/Problemas-Comuns).
