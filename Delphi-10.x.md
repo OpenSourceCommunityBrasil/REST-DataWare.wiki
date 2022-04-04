@@ -3,20 +3,20 @@
 1. Abra sua IDE, abra o projeto de instalação dos componentes localizado na pasta: CORE\Packages\Delphi\D24\RestEasyObjectsCV.groupproj
 2. Botão direito sobre os pacotes instalados > Uninstall
 3. Confira se os paths estão configurados corretamentes para a última versão:
-
->* CORE\Source
->* CORE\Source\Connectors\FireDAC
->* CORE\Source\Connectors\RDWDriver
->* CORE\Source\DCP
->* CORE\Source\DCP\Hashes
->* CORE\Source\DCP\Ciphers
->* CORE\Source\DmDados
->* CORE\Source\libs
->* CORE\Source\libs\JSON
->* CORE\Source\libs\Synopse
->* CORE\Source\libs\Synopse\static
->* CORE\Source\MemDataSet
-
+```
+CORE\Source
+CORE\Source\Connectors\FireDAC
+CORE\Source\Connectors\RDWDriver
+CORE\Source\DCP
+CORE\Source\DCP\Hashes
+CORE\Source\DCP\Ciphers
+CORE\Source\DmDados
+CORE\Source\libs
+CORE\Source\libs\JSON
+CORE\Source\libs\Synopse
+CORE\Source\libs\Synopse\static
+CORE\Source\MemDataSet
+```
 4. Reinicie a IDE
 5. Vá na pasta onde você baixou o RDW, se você usou um aplicativo de controle de versão basta fazer um SVN Update, senão baixe novamente os arquivos do RDW ([Link SVN](https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk) ou [Link Git](https://github.com/mobius1qwe/REST-DataWare)) sobrescrevendo todos os existentes na pasta.
 6. Abra sua IDE, abra o projeto de instalação dos componentes localizado na pasta: **CORE\Packages\Delphi\D24\RestEasyObjectsCV.groupproj**
