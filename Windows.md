@@ -1,4 +1,4 @@
-Passos para a Instalação dos componentes do REST DataWare no Lazarus para Windows:
+# Passos para a Instalação dos componentes do REST DataWare no Lazarus para Windows:
 
 1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através do Link SVN ou Link Git
 1. Instale o Indy através do Online Package Manager do Lazarus:
