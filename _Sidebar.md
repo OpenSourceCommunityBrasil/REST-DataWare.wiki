@@ -1,5 +1,5 @@
 - [Instalação](https://github.com/mobius1qwe/REST-DataWare/wiki/Instala%C3%A7%C3%A3o)
-  - Delphi
+  - [Delphi](https://github.com/mobius1qwe/REST-DataWare/wiki/DelphiInst)
   - [Lazarus](https://github.com/mobius1qwe/REST-DataWare/wiki/Lazarus)
 - [Atualização](https://github.com/mobius1qwe/REST-DataWare/wiki/Atualiza%C3%A7%C3%A3o)
   - [Delphi](https://github.com/mobius1qwe/REST-DataWare/wiki/Delphi)
