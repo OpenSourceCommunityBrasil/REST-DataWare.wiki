@@ -7,7 +7,7 @@
 * [Problemas Comuns](https://github.com/mobius1qwe/REST-DataWare/wiki/Problemas-Comuns)
 
 ## Informações gerais sobre o componente
-* Componentes
+* [Componentes](https://github.com/mobius1qwe/REST-DataWare/wiki/Componentes)
 * Demos
 
 ## Saiba mais aqui
