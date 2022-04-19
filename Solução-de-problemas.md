@@ -1,4 +1,4 @@
-# Abaixo alguns problemas comuns que normalmente detectamos com o uso do RDW:
+# Abaixo alguns problemas já detectados e a solução deles
 
 - [HTTP/1.1 401 Unauthorized](https://github.com/mobius1qwe/REST-DataWare/wiki/erro-HTTP-401)
 - [Invalid Server Context](https://github.com/mobius1qwe/REST-DataWare/wiki/Invalid-Server-Context)
