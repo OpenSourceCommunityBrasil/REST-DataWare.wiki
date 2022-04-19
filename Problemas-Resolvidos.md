@@ -4,3 +4,4 @@
 - [Invalid Server Context](https://github.com/mobius1qwe/REST-DataWare/wiki/Invalid-Server-Context)
 - [Erro em TSynxxxx ou uDWAssets ou alguma unit dependente do Synopse](https://github.com/mobius1qwe/REST-DataWare/wiki/Erro-em-uDWAssets)
 - [Unsuported Media Type](https://github.com/mobius1qwe/REST-DataWare/wiki/Unsuported-Media-Type)
+- [No mapping for the Unicode character exists in the target multi-byte code page](https://github.com/mobius1qwe/REST-DataWare/wiki/No-mapping-for-the-Unicode-character-exists-in-the-target-multi-byte-code-page)
