@@ -4,7 +4,7 @@
 ## Primeiros passos: Instalação e configuração
 * [Instalação](https://github.com/mobius1qwe/REST-DataWare/wiki/Instala%C3%A7%C3%A3o)
 * [Atualização](https://github.com/mobius1qwe/REST-DataWare/wiki/Atualiza%C3%A7%C3%A3o)
-* [Problemas Comuns](https://github.com/mobius1qwe/REST-DataWare/wiki/Problemas-Comuns)
+* [Problemas Resolvidos](https://github.com/mobius1qwe/REST-DataWare/wiki/Problemas-Resolvidos)
 
 ## Informações gerais sobre o componente
 * [Componentes](https://github.com/mobius1qwe/REST-DataWare/wiki/Componentes)
