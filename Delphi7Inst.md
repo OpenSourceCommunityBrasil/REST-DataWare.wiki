@@ -24,7 +24,7 @@
       - **\Lib\Protocols\IndyProtocols70.dpk**
     2. Os pacotes abaixo você irá **compilar e em seguida instalar**:
        - **\Lib\Core\dclIndyCore70.dpk**
-       - **\Lib\Core\dclIndyProtocols70.dpk**
+       - **\Lib\Protocols\dclIndyProtocols70.dpk**
 7. Agora precisamos adicionar ao **LibraryPath** (Tools > Environment Options > Library) o caminho das pastas que serão usadas no processo:
 <br>![NewItem3](https://user-images.githubusercontent.com/26689802/161483458-d60c60cb-1006-4ac3-9ffc-587e9a166df6.png)
 
