@@ -5,4 +5,4 @@
 - [Erro em TSynxxxx ou uDWAssets ou alguma unit dependente do Synopse](https://github.com/mobius1qwe/REST-DataWare/wiki/Erro-em-uDWAssets)
 - [Unsuported Media Type](https://github.com/mobius1qwe/REST-DataWare/wiki/Unsuported-Media-Type)
 - [No mapping for the Unicode character exists in the target multi-byte code page](https://github.com/mobius1qwe/REST-DataWare/wiki/No-mapping-for-the-Unicode-character-exists-in-the-target-multi-byte-code-page)
-- [Erro de acentuação em CGI Apache Linux](https://github.com/mobius1qwe/REST-DataWare/wiki/Erro-de-acentua%C3%A7%C3%A3o-em-CGI-Apache-Linux)
+- [Erro de acentuação em CGI Apache Linux](https://github.com/mobius1qwe/REST-DataWare/wiki/Erro-de-acentua%C3%A7%C3%A3o-em-CGI-Apache-Linux) by José Farias
