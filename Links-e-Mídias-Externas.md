@@ -6,7 +6,7 @@
 * Grupo 2 Skype:
 <br>https://join.skype.com/DSBlFVlvttRa
 * Grupo Telegram:
-<br>https://t.me/restdataware
+<br>https://t.me/restdatawareoficial
 * Facebook:
 <br>https://www.facebook.com/groups/RestDW/
 * Fórum Oficial:
