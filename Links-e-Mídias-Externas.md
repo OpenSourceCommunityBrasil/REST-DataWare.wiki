@@ -7,8 +7,6 @@
 <br>https://join.skype.com/DSBlFVlvttRa
 * Grupo Telegram:
 <br>https://t.me/restdatawareoficial
-* Facebook:
-<br>https://www.facebook.com/groups/RestDW/
 * Fórum Oficial:
 <br>https://github.com/mobius1qwe/REST-DataWare/discussions
 
