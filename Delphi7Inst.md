@@ -1,6 +1,6 @@
 # Passos para a Instalação dos componentes do REST DataWare no Delphi 7:
 
-1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através do [Link Sourceforge](https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk) ou [Link GitHub](https://github.com/mobius1qwe/REST-DataWare)
+1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através do [Link Sourceforge](https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk) ou [Link GitHub](https://github.com/mobius1qwe/REST-DataWare.git/trunk)
 2. Abra o Delphi 7 e na opção Component > Install Packages procure pelo Indy como mostra na imagem e, em seguida, clique em Remove: 
 <br>![DefaultProjectOptions](https://user-images.githubusercontent.com/26689802/161482880-76123ff5-3a06-46a7-a76d-9d8eebb30c70.png)
 3. Feche o Delphi pois agora é necessário remover as referências físicas do Indy, vá até a pasta onde você instalou seu Delphi 7 e remova (ou renomeie) os seguintes arquivos:
