@@ -1,6 +1,6 @@
 # Passos para a Instalação dos componentes do REST DataWare no Lazarus para Windows:
 
-1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através do [Link Sourceforge](https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk) ou [Link GitHub](https://github.com/mobius1qwe/REST-DataWare)
+1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através do [Link Sourceforge](https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk) ou [Link GitHub](https://github.com/mobius1qwe/REST-DataWare.git/trunk)
 1. Instale o Indy através do Online Package Manager do Lazarus:
 <br>![NewItem](https://user-images.githubusercontent.com/26689802/161481635-ab38e4d0-a1c2-4fa0-a97d-03d7ced36f2e.png)
 1. Seguindo o passo anterior, instale o ZeosDB através do OPM (Online Package Manager).
