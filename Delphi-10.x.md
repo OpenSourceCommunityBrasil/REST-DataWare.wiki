@@ -18,7 +18,16 @@ CORE\Source\libs\Synopse\static
 CORE\Source\MemDataSet
 ```
 4. Reinicie a IDE
-5. Vá na pasta onde você baixou o RDW, se você usou um aplicativo de controle de versão basta fazer um SVN Update, senão baixe novamente os arquivos do RDW ([Link Sourceforge](https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk) ou [Link GitHub](https://github.com/mobius1qwe/REST-DataWare.git/trunk)) sobrescrevendo todos os existentes na pasta.
+5. Vá na pasta onde você baixou o RDW, se você usou um aplicativo de controle de versão basta fazer um SVN Update, senão baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. Copie o link e cole no tortoise, esses links já vão direcionar para a versão estável do código do componente:
+
+Link Sourceforge:
+```
+https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
+```
+Link GitHub:
+```
+https://github.com/mobius1qwe/REST-DataWare.git/trunk
+```
 6. Abra sua IDE, abra o projeto de instalação dos componentes localizado na pasta: **CORE\Packages\Delphi\D24\RestEasyObjectsCV.groupproj**
 7. Botão direito sobre o grupo e escolha a opção Clean ALL
 8. Agora basta reinstalar na ordem:
