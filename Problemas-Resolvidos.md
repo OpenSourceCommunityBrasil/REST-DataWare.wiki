@@ -12,4 +12,4 @@
 - [Unsuported Media Type](https://github.com/mobius1qwe/REST-DataWare/wiki/Unsuported-Media-Type)
 - [No mapping for the Unicode character exists in the target multi-byte code page](https://github.com/mobius1qwe/REST-DataWare/wiki/No-mapping-for-the-Unicode-character-exists-in-the-target-multi-byte-code-page)
 - [Erro de acentuação em CGI Apache Linux](https://github.com/mobius1qwe/REST-DataWare/wiki/Erro-de-acentua%C3%A7%C3%A3o-em-CGI-Apache-Linux) by José Farias
-- [problemas ao tentar gravar um campo grande usando o rdwclientsql]
+- [Problemas ao tentar gravar um campo grande usando o TRESTDWClientSql](https://github.com/mobius1qwe/REST-DataWare/wiki/problemas-ao-tentar-gravar-um-campo-grande-usando-o-rdwclientsql/_edit) by Gledston Prego ft Diogo Silva
