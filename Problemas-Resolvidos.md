@@ -1,8 +1,14 @@
 # Abaixo alguns problemas já detectados e a solução deles
 
-- [HTTP/1.1 401 Unauthorized](https://github.com/mobius1qwe/REST-DataWare/wiki/erro-HTTP-401)
+### Problemas comuns com Atualização do componente:
 - [Invalid Server Context](https://github.com/mobius1qwe/REST-DataWare/wiki/Invalid-Server-Context)
+- [Property MultiCORE doesn't exist](https://github.com/mobius1qwe/REST-DataWare/wiki/Property-MultiCORE-doesn't-exist)
+
+### Conflito de instalação:
 - [Erro em TSynxxxx ou uDWAssets ou alguma unit dependente do Synopse](https://github.com/mobius1qwe/REST-DataWare/wiki/Erro-em-uDWAssets)
+
+### Erros diversos durante o uso:
+- [HTTP/1.1 401 Unauthorized](https://github.com/mobius1qwe/REST-DataWare/wiki/erro-HTTP-401)
 - [Unsuported Media Type](https://github.com/mobius1qwe/REST-DataWare/wiki/Unsuported-Media-Type)
 - [No mapping for the Unicode character exists in the target multi-byte code page](https://github.com/mobius1qwe/REST-DataWare/wiki/No-mapping-for-the-Unicode-character-exists-in-the-target-multi-byte-code-page)
 - [Erro de acentuação em CGI Apache Linux](https://github.com/mobius1qwe/REST-DataWare/wiki/Erro-de-acentua%C3%A7%C3%A3o-em-CGI-Apache-Linux) by José Farias
