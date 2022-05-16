@@ -5,7 +5,7 @@ Os componentes do REST DataWare são compatíveis com as versões abaixo:
 * [Delphi 7](https://github.com/mobius1qwe/REST-DataWare/wiki/Delphi7Inst)
 * Delphi 2006
 * Delphi XE
-* Delphi XE2
+* [Delphi XE2](https://github.com/mobius1qwe/REST-DataWare/wiki/DelphiXE2Inst)
 * Delphi XE3
 * Delphi XE4
 * Delphi XE5
