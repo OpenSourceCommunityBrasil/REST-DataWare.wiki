@@ -8,6 +8,6 @@
 * Grupo Telegram:
 <br>https://t.me/restdatawareoficial
 * Fórum Oficial:
-<br>https://github.com/mobius1qwe/REST-DataWare/discussions
+<br>https://github.com/OpenSourceCommunityBrasil/REST-DataWare/discussions
 
-* [YouTube dos colaboradores](https://github.com/mobius1qwe/REST-DataWare/wiki/YouTube)
+* [YouTube dos colaboradores](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/YouTube)
