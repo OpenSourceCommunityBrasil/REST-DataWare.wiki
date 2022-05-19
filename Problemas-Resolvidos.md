@@ -13,3 +13,4 @@
 - [No mapping for the Unicode character exists in the target multi-byte code page](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/No-mapping-for-the-Unicode-character-exists-in-the-target-multi-byte-code-page)
 - [Erro de acentuação em CGI Apache Linux](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Erro-de-acentua%C3%A7%C3%A3o-em-CGI-Apache-Linux) by José Farias
 - [Problemas ao tentar gravar um campo grande usando o TRESTDWClientSql](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/problemas-ao-tentar-gravar-um-campo-grande-usando-o-rdwclientsql) by Gledston Prego ft Diogo Silva
+- [Erro DBWare: Type mismatch for field XXXX, expecting BCD actual FMTBcdField](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Erro-DBWare:-Type-mismatch-for-field-XXXX,-expecting-BCD-actual-FMTBcdField)
