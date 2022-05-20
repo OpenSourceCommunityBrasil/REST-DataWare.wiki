@@ -5,6 +5,7 @@
 - [Property MultiCORE doesn't exist](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Property-MultiCORE-doesn't-exist)
 
 ### Conflito de instalação:
+- [Versão Community não deixa instalar o REST DataWare?](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Vers%C3%A3o-community-n%C3%A3o-deixa-instalar-o-REST-DataWare%3F)
 - [Erro em TSynxxxx ou uDWAssets ou alguma unit dependente do Synopse](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Erro-em-uDWAssets)
 
 ### Erros diversos durante o uso:
