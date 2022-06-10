@@ -7,6 +7,6 @@ Com o parâmetro Params que existe em eventos Reply de ServerEvents ou ServerCon
 * AuthUsername: redundante talvez, mas na mão se também precisar fazer log
 
 # uso
-```
+```objectpascal
 wURI := Params.ItemsString['URI'].asString;
 ```
