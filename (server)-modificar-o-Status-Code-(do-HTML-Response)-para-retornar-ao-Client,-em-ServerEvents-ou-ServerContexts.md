@@ -6,7 +6,7 @@ Exemplo: ocorreu um erro e é necessário retornar um código de erro, como 500 
 # uso
 Em um evento OnReplyEvent de um Evento de um DWServerEvents, ou OnReplyRequest de um Evento de um DWServerContext:
 
-```
+```objectpascal
 // retornar um novo DWParam com nome 'StatusCode' 
 var cStatusCode: TJSONParam;
 cStatusCode := TJSONParam.Create(esUtf8);
