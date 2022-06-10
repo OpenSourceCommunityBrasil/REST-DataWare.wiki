@@ -8,7 +8,7 @@ obs: ServerContexts já têm um parâmetro ContentType com a mesma função, nes
 # uso
 Em um evento OnReplyEvent de um Evento de um DWServerEvents (ou OnReplyRequest de um Evento de um DWServerContext):
 
-```
+```objectpascal
 // retornar um novo DWParam com nome 'ContentType' 
 var cType: TJSONParam;
 cType := TJSONParam.Create(esUtf8);
