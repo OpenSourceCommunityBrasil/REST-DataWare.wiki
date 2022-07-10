@@ -8,7 +8,7 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 ```
 Link GitHub:
 ```
-https://github.com/mobius1qwe/REST-DataWare.git/trunk
+https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/trunk
 ```
 1. Instale o Indy através do Online Package Manager do Lazarus:
 <br>![NewItem](https://user-images.githubusercontent.com/26689802/161481635-ab38e4d0-a1c2-4fa0-a97d-03d7ced36f2e.png)
