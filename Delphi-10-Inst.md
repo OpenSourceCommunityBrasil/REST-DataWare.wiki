@@ -8,7 +8,7 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 ```
 Link GitHub:
 ```
-https://github.com/mobius1qwe/REST-DataWare.git/trunk
+https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/trunk
 ```
 2. Abra sua IDE, vá no menu Tools > Options.
 3. Na próxima tela, navegue até Language > Delphi > Library
