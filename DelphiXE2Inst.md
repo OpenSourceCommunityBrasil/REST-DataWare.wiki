@@ -8,7 +8,7 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 ```
 Link GitHub:
 ```
-https://github.com/mobius1qwe/REST-DataWare.git/trunk
+https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/trunk
 ```
 
 2. Abra o Delphi XE2 e no menu **Component > Install Packages...** procure pelos pacotes do Indy abaixo e remova-os:
