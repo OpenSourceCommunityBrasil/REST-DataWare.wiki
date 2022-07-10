@@ -8,7 +8,7 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 ```
 Link GitHub:
 ```
-https://github.com/mobius1qwe/REST-DataWare.git/trunk
+https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/trunk
 ```
 2. Abra o Delphi 7 e na opção Component > Install Packages procure pelo Indy como mostra na imagem e, em seguida, clique em Remove: 
 <br>![DefaultProjectOptions](https://user-images.githubusercontent.com/26689802/161482880-76123ff5-3a06-46a7-a76d-9d8eebb30c70.png)
