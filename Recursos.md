@@ -1,4 +1,4 @@
-# algumas soluções
+# Abaixo uma descrição detalhada dos recursos do RDW
 
 * [(1.4.3-2902) Infs internas da Requisição em endpoints ServerEvents ou ServerContexts ](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/(server)-Infs-internas-da-Requisi%C3%A7%C3%A3o-em-endpoints-ServerEvents-ou-ServerContexts)
 
