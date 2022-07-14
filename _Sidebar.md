@@ -5,10 +5,12 @@
 ## [Atualização](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Atualiza%C3%A7%C3%A3o)
   - [Delphi](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Delphi)
   - [Lazarus](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/LazarusUpd)
-
 ### [Problemas Resolvidos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos)
-### [Componentes](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Componentes)
-### [Demos](https://github.com/OpenSourceCommunityBrasil/RDWDemos)
-### [Recursos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Recursos)
-### [Links e Mídias Externas](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Links-e-M%C3%ADdias-Externas)
-###  [Ferramentas Úteis](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Ferramentas-%C3%BAteis)
+## Informações Gerais sobre o componente
+   - [Componentes](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Componentes)
+   - [Demos](https://github.com/OpenSourceCommunityBrasil/RDWDemos)
+   - [Recursos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Recursos)
+## Saiba mais aqui
+   - [Links e Mídias Externas](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Links-e-M%C3%ADdias-Externas)
+   - [Ferramentas Úteis](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Ferramentas-%C3%BAteis)
+   - [Configurar HTTPS no RDW](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Configurar-HTTPS-no-RDW)
