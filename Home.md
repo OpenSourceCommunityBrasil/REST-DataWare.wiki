@@ -14,3 +14,4 @@
 ## Saiba mais aqui
 * [Links e Mídias Externas](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Links-e-M%C3%ADdias-Externas)
 * [Ferramentas Úteis](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Ferramentas-%C3%BAteis)
+* Configurar HTTPS no RDW
