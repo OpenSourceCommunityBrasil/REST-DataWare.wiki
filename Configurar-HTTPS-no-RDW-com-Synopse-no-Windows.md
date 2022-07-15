@@ -14,8 +14,10 @@ Quando for solicitado o domínio, você irá informar um DNS da sua rede que ir�
 
 ## 2) Com o certificado gerado, agora precisamos converter ele no formato .p12 pra ser um certificado exportável para conseguir instalar na máquina local do sistema:
 para esse passo iremos utilizar o OpenSSL:
+
 2.1 instalar o OpenSSL:
 [https://slproweb.com/products/Win32OpenSSL.html](https://slproweb.com/products/Win32OpenSSL.html)
+
 2.2 executar o comando para converter os arquivos .pem para .p12 com chave e senha dentro do cmd:
 ```bash
 openssl pkcs12 -export -in cert.pem -inkey privkey.pem -out server.p12
