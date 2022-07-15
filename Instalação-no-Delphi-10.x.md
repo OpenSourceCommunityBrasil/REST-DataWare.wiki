@@ -52,7 +52,7 @@ CORE\Source\Database_Drivers\FireDAC
    3. **RESTDatawareIndySockets.bpl**
    - (Opcional, somente se utilizar ZeosLib) RESTDWDriverZEOS.bpl
    - (Opcional, somente se utilizar UniDAC) RESTDWDriverUNIDAC.bpl
-   - (Opcional, somente se for usar o RDW como serviço) RESTDataWareSHellServices.bpl
+   - (Opcional, somente se for usar CGI) RESTDataWareShellServices.bpl
 
 10. Após instalar, as seguintes mensagens irão aparecer na tela, confirmando que tá tudo certo:
 <br>![Imagem2](https://user-images.githubusercontent.com/26689802/161484105-ac19d971-595f-4607-8da9-7cedfeb4dd16.png)
