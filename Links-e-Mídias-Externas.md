@@ -9,5 +9,7 @@
 <br>https://t.me/restdatawareoficial
 * Fórum Oficial:
 <br>https://github.com/OpenSourceCommunityBrasil/REST-DataWare/discussions
+* Grupo do Facebook
+<br>http://www.facebook.com/groups/restdatawareoficial/
 
 * [YouTube dos colaboradores](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/YouTube)
