@@ -18,29 +18,22 @@ https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/branches/refactor
 5. Clique no local indicado pela seta e navegue através do ícone da pasta amarela até os seguintes diretórios dentro da pasta onde você baixou os arquivos do REST DataWare e adicione ao projeto pelo botão Add:
 ```
 * libPaths obrigatórios:
+CORE\Source
+CORE\Source\Includes
 CORE\Source\Basic
 CORE\Source\Basic\Crypto
-CORE\Source\Basic\Crypto\Ciphers
-CORE\Source\Basic\Crypto\Hashes
 CORE\Source\Basic\Dialogs
 CORE\Source\Basic\Mechanics
-CORE\Source\Basic\Synopse
 CORE\Source\Consts
-CORE\Source\Database_Drivers
-CORE\Source\Includes
 CORE\Source\libs
 CORE\Source\libs\JSON
-CORE\Source\Objects
-CORE\Source\Plugins
 CORE\Source\Plugins\DMDados
 CORE\Source\Plugins\Memdataset
-CORE\Source\ShellTools
-CORE\Source\Wizards
 
 * libPath próprio do motor do pooler:
 CORE\Source\Sockets\Indy
 
-* libPath próprio do motor de DBWare (RESTDWDataBase): ESCOLHA SOMENTE O QUE FOR USAR
+* libPath próprio do motor de DBWare (RESTDWDataBase): ESCOLHA SOMENTE O QUE ESTIVER INSTALADO
 CORE\Source\Database_Drivers\FireDAC
 CORE\Source\Database_Drivers\Zeos
 ```
