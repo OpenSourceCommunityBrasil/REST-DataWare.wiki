@@ -17,9 +17,11 @@ https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/branches/refactor
 
 5. Clique no local indicado pela seta e navegue através do ícone da pasta amarela até os seguintes diretórios dentro da pasta onde você baixou os arquivos do REST DataWare e adicione ao projeto pelo botão Add:
 ```
-* libPaths obrigatórios:
-CORE\Source
+* libPaths obrigatórios para a instalação:
 CORE\Source\Includes
+
+* libPaths obrigatórios para conseguir usar os componentes:
+CORE\Source
 CORE\Source\Basic
 CORE\Source\Basic\Crypto
 CORE\Source\Basic\Dialogs
