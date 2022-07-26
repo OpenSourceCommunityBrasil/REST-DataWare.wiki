@@ -17,7 +17,7 @@ https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/trunk
 
 5. Clique no local indicado pela seta e navegue através do ícone da pasta amarela até os seguintes diretórios dentro da pasta onde você baixou os arquivos do REST DataWare e adicione ao projeto pelo botão Add:
 ```
-libPaths obrigatórios:
+* libPaths obrigatórios:
 CORE\Source\Basic
 CORE\Source\Basic\Crypto
 CORE\Source\Basic\Crypto\Ciphers
@@ -37,21 +37,21 @@ CORE\Source\Plugins\Memdataset
 CORE\Source\ShellTools
 CORE\Source\Wizards
 
-libPath próprio do motor do pooler:
+* libPath próprio do motor do pooler:
 CORE\Source\Sockets\Indy
 
-libPath próprio do motor dos Data-Access Objects(DAO):
+* libPath próprio do motor de DBWare (RESTDWDataBase): ESCOLHA SOMENTE O QUE FOR USAR
 CORE\Source\Database_Drivers\FireDAC
+CORE\Source\Database_Drivers\Zeos
 ```
 6. Feito isso, clique em OK, repita esse passo 5 para todas as plataformas que você for utilizar os componentes REST DataWare, depois clique em Save.
 7. Reinicie a IDE.
 8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\DelphiRestEasyObjectsCV.groupproj`
 9. Ao abrir o grupo do projeto, instale na ordem:
    1. **RestDatawareCORE.bpl**
-   2. **RESTDWDriverFD.bpl**
-   3. **RESTDatawareIndySockets.bpl**
+   2. **RESTDatawareIndySockets.bpl**
+   - (Opcional, somente se utilizar DBWare FireDAC) RESTDWDriverFD.bpl
    - (Opcional, somente se utilizar ZeosLib) RESTDWDriverZEOS.bpl
-   - (Opcional, somente se utilizar UniDAC) RESTDWDriverUNIDAC.bpl
    - (Opcional, somente se for usar CGI) RESTDataWareShellServices.bpl
 
 10. Após instalar, as seguintes mensagens irão aparecer na tela, confirmando que tá tudo certo:
