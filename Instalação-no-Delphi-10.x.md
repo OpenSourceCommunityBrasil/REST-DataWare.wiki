@@ -4,11 +4,11 @@
 
 Link Sourceforge:
 ```
-https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
+https://svn.code.sf.net/p/rest-dataware-componentes/dataware/branch/unstable
 ```
 Link GitHub:
 ```
-https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/trunk
+https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/branches/refactor
 ```
 2. Abra sua IDE, vá no menu Tools > Options.
 3. Na próxima tela, navegue até Language > Delphi > Library
