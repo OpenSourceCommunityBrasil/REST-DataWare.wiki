@@ -1,4 +1,4 @@
-# Passos para a Instalação dos componentes do REST DataWare no Delphi 10.x:
+# Passos para a Instalação dos componentes do REST DataWare no Delphi (todas as versões):
 
 1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. Copie o link e cole no tortoise, esses links já vão direcionar para a versão estável do código do componente:
 
