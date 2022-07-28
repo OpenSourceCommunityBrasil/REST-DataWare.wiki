@@ -38,6 +38,9 @@ CORE\Source\Sockets\Indy
 * libPath próprio do motor de DBWare (RESTDWDataBase): ESCOLHA SOMENTE O QUE ESTIVER INSTALADO
 CORE\Source\Database_Drivers\FireDAC
 CORE\Source\Database_Drivers\Zeos
+
+* libPath de CGI
+CORE\Source\ShellTools\Delphi
 ```
 6. Feito isso, clique em OK, repita esse passo 5 para todas as plataformas que você for utilizar os componentes REST DataWare, depois clique em Save.
 7. Reinicie a IDE.
