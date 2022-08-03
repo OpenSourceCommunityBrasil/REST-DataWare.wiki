@@ -44,7 +44,7 @@ CORE\Source\ShellTools\Delphi
 ```
 6. Feito isso, clique em OK, repita esse passo 5 para todas as plataformas que você for utilizar os componentes REST DataWare, depois clique em Save.
 7. Reinicie a IDE.
-8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\DelphiRestEasyObjectsCV.groupproj`
+8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
 9. Ao abrir o grupo do projeto, instale na ordem:
    1. **RestDatawareCORE.bpl**
    2. **RESTDatawareIndySockets.bpl**
