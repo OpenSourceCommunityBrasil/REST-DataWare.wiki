@@ -20,4 +20,4 @@ As seguintes versões foram testadas no processo de atualização:
 * [Delphi 10.4.2 Sydney](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Delphi-10.x)
 * [Delphi 11.1 Alexandria](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Delphi-10.x)
 
-* [Atualizar da versão 1.4.x para a versão 2.0]()
+* [Atualizar da versão 1.4.x para a versão 2.0](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Atualiza%C3%A7%C3%A3o-da-vers%C3%A3o-1.4.x-para-a-vers%C3%A3o-2.0-Delphi)
