@@ -2,14 +2,15 @@
 
 1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. Copie o link e cole no tortoise, esses links já vão direcionar para a versão estável do código do componente:
 
-Link Sourceforge:
-```
-https://svn.code.sf.net/p/rest-dataware-componentes/dataware/branch/unstable
-```
 Link GitHub:
 ```
-https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/branches/refactor
+https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/trunk
 ```
+Link Sourceforge:
+```
+https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
+```
+
 2. Abra sua IDE, vá no menu Tools > Options.
 3. Na próxima tela, navegue até Language > Delphi > Library
 4. Nesse próximo passo, você precisa repeti-lo para todas as plataformas em que for utilizar os componentes RDW, mas é bem simples. Vamos fazer um exemplo com a plataforma Windows 32-bit:
@@ -30,14 +31,15 @@ CORE\Source\Consts
 CORE\Source\libs
 CORE\Source\libs\JSON
 CORE\Source\Plugins\DMDados
+CORE\Source\Plugins\JSONViewer
 CORE\Source\Plugins\Memdataset
+CORE\Source\Plugins\SQLEditor
 
 * libPath próprio do motor do pooler:
 CORE\Source\Sockets\Indy
 
-* libPath próprio do motor de DBWare (RESTDWDataBase): ESCOLHA SOMENTE O QUE ESTIVER INSTALADO
-CORE\Source\Database_Drivers\FireDAC
-CORE\Source\Database_Drivers\Zeos
+* libPath próprio do motor de DBWare (RESTDWDataBase)
+CORE\Source\Database_Drivers
 
 * libPath de CGI
 CORE\Source\ShellTools\Delphi
@@ -49,7 +51,7 @@ CORE\Source\ShellTools\Delphi
    1. **RESTDWCore.bpl**
    2. **RESTDWSocketIndy.bpl**
    - (Opcional, somente se utilizar DBWare FireDAC) **RESTDWDriverFD.bpl**
-   - (Opcional, somente se utilizar ZeosLib) **RESTDWDriverZEOS.bpl**
+   - (Opcional, somente se utilizar DBWare ZeosLib) **RESTDWDriverZEOS.bpl**
    - (Opcional, somente se for usar CGI) **RESTDWShellServices.bpl**
    - (Opcional, somente se quiser os guias rápidos) **RESTDWWizards.bpl**
 
