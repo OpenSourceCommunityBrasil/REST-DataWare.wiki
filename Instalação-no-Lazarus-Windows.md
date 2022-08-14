@@ -1,23 +1,36 @@
 # Passos para a Instalação dos componentes do REST DataWare no Lazarus para Windows:
 
-1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. Copie o link e cole no tortoise, esses links já vão direcionar para a versão estável do código do componente:
+Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. **Copie o link e cole no tortoise**, esses links já vão direcionar para a versão estável do código do componente:
 
-Link Sourceforge:
-```
-https://svn.code.sf.net/p/rest-dataware-componentes/dataware/branch/unstable
-```
 Link GitHub:
 ```
-https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/branches/refactor
+https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/trunk
 ```
-1. Instale o Indy através do Online Package Manager do Lazarus:
-<br>![NewItem](https://user-images.githubusercontent.com/26689802/161481635-ab38e4d0-a1c2-4fa0-a97d-03d7ced36f2e.png)
-1. Seguindo o passo anterior, instale o ZeosDB através do OPM (Online Package Manager).
-1. Feito isso, abra o projeto do conector Zeos dentro de: **CORE\Source\Connectors\ZEOS\Package\Lazarus\restdwdriverzeos.lpk**
-1. Clique em compile, aguarde o término da compilação e depois em use > install
-1. Feito isso, abra o projeto do conector RDW para Lazarus dentro de: **CORE\Source\Connectors\Lazarus\restdwlazdriver.lpk**
-1. Clique em compile, aguarde o término da compilação e depois em use > install
-1. Feito isso, abra o projeto do RDW dentro de: **CORE\Packages\Lazarus\resteasyobjectscore.lpk**
-<br>![NewItem1](https://user-images.githubusercontent.com/26689802/161481724-c250e352-0abe-4eef-ab7d-fc479941d25f.png)
-1. Clique em compile, aguarde o término da compilação e depois em use > install
-1. Ele irá mostrar uma mensagem dizendo que precisa recompilar a IDE, marque sim e o RDW estará instalado no Lazarus.
+Link Sourceforge:
+```
+https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
+```
+## 1) Instalar o pacote Principal:
+Instale o pacote principal localizado em **CORE\Packages\Lazarus\restdatawarecomponents.lpk**
+ - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
+
+## 2) Instalar o motor de dados:
+1. Instale o Indy através do Pacote da pasta extras localizado em **CORE\Extras\Indy10.rar**
+ - Extraia o pacote, dentro da pasta trunk\Lib\ abra o pacote indylaz.lpk e instale esse pacote
+1. Instale o conector indy localizado em **CORE\Packages\Lazarus\Connectors\Indy\RestDatawareIndySockets.lpk**
+ - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
+
+## 3) (Opcional) Instalar o pacote CGI:
+Instale o pacote localizado na pasta **CORE\Packages\Lazarus\ShellTools\restdatawareshellservices.lpk**
+
+## 4) (Opcional) Instalar o Driver DBWare:
+### Zeos:
+1. Instale o ZeosDB através do OPM (Online Package Manager).
+2. Feito isso, abra o projeto do conector Zeos dentro de: **CORE\Packages\Lazarus\Drivers\zeos\restdwdriverzeos.lpk**
+ - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
+
+### SQLDB:
+Instale o driver localizado em **CORE\Packages\Lazarus\Drivers\lazdriver\restdwlazdriver.lpk**
+ - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
+
+Após esses passos o RDW estará pronto pra ser utilizado no Lazarus. Caso encontre algum erro ou algum outro problema, provavelmente já foi resolvido e você encontra a solução [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos).
