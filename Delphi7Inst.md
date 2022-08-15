@@ -43,19 +43,51 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
       - **\Lib\Core**
       - **\Lib\Protocols**
 
-   2. Pastas do RDW para conseguir instalar o componente:
-      - CORE\Source
-      - CORE\Source\Connectors\RDWDriver
-      - CORE\Source\DCP
-      - CORE\Source\DCP\Hashes
-      - CORE\Source\DCP\Ciphers
-      - CORE\Source\DmDados
-      - CORE\Source\libs
-      - CORE\Source\libs\JSON
-      - CORE\Source\libs\Synopse
-      - CORE\Source\libs\Synopse\static
-      - CORE\Source\MemDataSet
+2. Pastas do RDW para conseguir instalar o componente:
+```
+* libPaths obrigatórios para a instalação:
+CORE\Source\Includes
 
-8. Feito todos esses passos, agora basta abrir o projeto **resteasyobjectsCORE.dpk** localizado na pasta: **\CORE\Packages\Delphi\D7**
-9. Compile e instale esse pacote e agora o RDW deverá funcionar no D7 sem problemas.
-10. Se achou algum erro, provavelmente já foi resolvido e você encontra a solução [aqui](https://github.com/mobius1qwe/REST-DataWare/wiki/Problemas-Resolvidos).
+* libPaths obrigatórios para conseguir usar os componentes:
+CORE\Source
+CORE\Source\Basic
+CORE\Source\Basic\Crypto
+CORE\Source\Basic\Dialogs
+CORE\Source\Basic\Mechanics
+CORE\Source\Consts
+CORE\Source\libs
+CORE\Source\libs\JSON
+CORE\Source\Plugins\DMDados
+CORE\Source\Plugins\JSONViewer
+CORE\Source\Plugins\Memdataset
+CORE\Source\Plugins\SQLEditor
+
+* libPath próprio do motor do pooler:
+CORE\Source\Sockets\Indy
+
+* libPath próprio do motor de DBWare (RESTDWDataBase)
+CORE\Source\Database_Drivers
+
+* libPath de CGI
+CORE\Source\ShellTools\Delphi
+```
+8. Feito todos esses passos, agora precisamos instalar os pacotes na ordem seguindo os passos:
+### Pacote principal
+  * abra o pacote **RESTDWCore.dpk** localizado na pasta: **\CORE\Packages\Delphi** e COMPILE
+  * abra o pacote **RESTDWCoreDesign.dpk** localizado na pasta: **\CORE\Packages\Delphi** e COMPILE e INSTALE
+
+### Motor de Dados
+  * abra o pacote **RESTDWSocketIndy.dpk** localizado na pasta: **\CORE\Packages\Delphi\Connectors\Indy** e COMPILE
+  * abra o pacote **RESTDWSocketIndyDesign.dpk** localizado na pasta: **\CORE\Packages\Delphi\Connectors\Indy** e COMPILE e INSTALE
+
+### CGI (Opcional)
+  * abra o pacote **RESTDWShellServices.bpl** localizado na pasta: **\CORE\Packages\Delphi\ShellTools** e COMPILE 
+  * abra o pacote **RESTDWShellServices.dpk** localizado na pasta: **\CORE\Packages\Delphi\ShellTools** e COMPILE e INSTALE
+
+### Driver DBWare (Opcional)
+  * ZEOS: abra o pacote **RESTDWDriverZEOS.dpk** localizado na pasta: **\CORE\Packages\Delphi\Drivers\Zeos** e COMPILE e INSTALE
+
+### Wizards (Opcional)
+   - (Opcional, somente se quiser os guias rápidos) **RESTDWWizards.bpl**
+
+9. Se achou algum erro, provavelmente já foi resolvido e você encontra a solução [aqui](https://github.com/mobius1qwe/REST-DataWare/wiki/Problemas-Resolvidos).
