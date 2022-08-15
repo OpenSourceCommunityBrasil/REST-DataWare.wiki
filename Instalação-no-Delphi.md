@@ -56,15 +56,15 @@ CORE\Source\ShellTools\Delphi
    3. Compilar somente: **RESTDWSocketIndy.bpl**
    4. Compilar e Instalar: **RESTDWSocketIndyDesign.bpl**
 
-### CGI (Opcional)
+### (Opcional) CGI
   * Compilar Somente: **RESTDWShellServices.bpl**
   * Compilar e Instalar: **RESTDWShellServicesDesign.bpl**
 
-### Driver DBWare (Opcional)
-  * Compilar e Instalar: **RESTDWDriverFD.bpl**
-  * Compilar e Instalar: **RESTDWDriverZEOS.bpl**
+### (Opcional) Driver DBWare. Somente o que for utilizar 
+  * FireDAC: Compilar e Instalar: **RESTDWDriverFD.bpl**
+  * Zeos: Compilar e Instalar: **RESTDWDriverZEOS.bpl**
 
-### Wizards (Opcional)
+### (Opcional) Wizards
   * Compilar e Instalar: **RESTDWWizards.bpl**
 
 10. Após instalar, as seguintes mensagens irão aparecer na tela, confirmando que tá tudo certo:
