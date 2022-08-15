@@ -48,22 +48,24 @@ CORE\Source\ShellTools\Delphi
 7. Reinicie a IDE.
 8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
 9. Ao abrir o grupo do projeto, instale na ordem:
-### Núcleo do componente
+### Núcleo do componente **Obrigatório**
    1. Compilar somente: **RESTDWCore.bpl**
    2. Compilar e Instalar: **RESTDWCoreDesign.bpl**
 
-### Motor de dados
+### Motor de dados **Obrigatório**
    3. Compilar somente: **RESTDWSocketIndy.bpl**
    4. Compilar e Instalar: **RESTDWSocketIndyDesign.bpl**
 
-### CGI
+### CGI (Opcional)
   * Compilar Somente: **RESTDWShellServices.bpl**
   * Compilar e Instalar: **RESTDWShellServicesDesign.bpl**
 
-### Driver DBWare
-   - (Opcional, somente se utilizar DBWare FireDAC) **RESTDWDriverFD.bpl**
-   - (Opcional, somente se utilizar DBWare ZeosLib) **RESTDWDriverZEOS.bpl**
-   - (Opcional, somente se quiser os guias rápidos) **RESTDWWizards.bpl**
+### Driver DBWare (Opcional)
+  * Compilar e Instalar: **RESTDWDriverFD.bpl**
+  * Compilar e Instalar: **RESTDWDriverZEOS.bpl**
+
+### Wizards (Opcional)
+  * Compilar e Instalar: **RESTDWWizards.bpl**
 
 10. Após instalar, as seguintes mensagens irão aparecer na tela, confirmando que tá tudo certo:
 <br>![Imagem2](https://user-images.githubusercontent.com/26689802/161484105-ac19d971-595f-4607-8da9-7cedfeb4dd16.png)
