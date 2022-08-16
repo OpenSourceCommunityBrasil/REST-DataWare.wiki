@@ -15,8 +15,7 @@ Instale o pacote principal localizado em **CORE\Packages\Lazarus\restdatawarecom
  - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
 
 ## 2) Instalar o motor de dados:
-1. Instale o Indy através do Pacote da pasta extras localizado em **CORE\Extras\Indy10.rar**
- - Extraia o pacote, dentro da pasta trunk\Lib\ abra o pacote indylaz.lpk e instale esse pacote
+1. Instale o Indy através do **Online Package Manager** (OPM).
 1. Instale o conector indy localizado em **CORE\Packages\Lazarus\Connectors\Indy\RestDatawareIndySockets.lpk**
  - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
 
