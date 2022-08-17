@@ -2,4 +2,4 @@
 Os componentes do REST DataWare são compatíveis com as versões abaixo:
 
 * [Delphi XE2](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/DelphiXE2Inst)
-* [Demais versões](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Delphi-10.x)
+* [Demais versões](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Delphi-10-Inst)
