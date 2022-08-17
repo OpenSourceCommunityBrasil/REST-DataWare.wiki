@@ -2,13 +2,9 @@
 
 1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. Copie o link e cole no tortoise, esses links já vão direcionar para a versão estável do código do componente:
 
-Link Sourceforge:
-```
-https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
-```
 Link GitHub:
 ```
-https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/trunk
+https://github.com/OpenSourceCommunityBrasil/REST-DataWare/releases/tag/v1.4.3-2905
 ```
 2. Abra sua IDE, vá no menu Tools > Options.
 3. Na próxima tela, navegue até Language > Delphi > Library
