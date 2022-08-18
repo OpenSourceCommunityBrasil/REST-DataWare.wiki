@@ -49,7 +49,9 @@ openssl pkcs12 -export -in cert.pem -inkey privkey.pem -out server.p12
 ```bash
 netsh http add sslcert ipport=0.0.0.0:PORTA certhash=IDENTIFICADOR_DO_CERTIFICADO appid={00313373-0000-0000-0000-AAAAAAAAAAAA}
 ```
-4.2 Agora basta executar seu servidor synopse em modo administrador que você já está trafegando em https.
+4.2 Na sua aplicação RDW, no ServiceSynPooler, faça `UseSSL := true;`
+
+4.3 Agora basta executar seu servidor synopse em modo administrador que você já está trafegando em https.
 
 # Atualizar o certificado após instalar:
 O certificado gerado é válido por 90 dias e precisará ser renovado, pra isso basta seguir os passos:
