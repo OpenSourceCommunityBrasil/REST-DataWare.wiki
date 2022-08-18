@@ -70,6 +70,10 @@ CORE\Source\Database_Drivers
 
 * libPath de CGI
 CORE\Source\ShellTools
+
+* libPath dos Wizards
+CORE\Source\Wizards
+CORE\Source\Wizards\templates
 ```
 8. Feito todos esses passos, agora precisamos instalar os pacotes na ordem seguindo os passos:
 ### Pacote principal
