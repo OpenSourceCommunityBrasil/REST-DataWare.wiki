@@ -69,7 +69,7 @@ CORE\Source\Sockets\Indy
 CORE\Source\Database_Drivers
 
 * libPath de CGI
-CORE\Source\ShellTools\Delphi
+CORE\Source\ShellTools
 ```
 8. Feito todos esses passos, agora precisamos instalar os pacotes na ordem seguindo os passos:
 ### Pacote principal
