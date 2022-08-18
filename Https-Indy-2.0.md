@@ -26,49 +26,55 @@ openssl pkcs12 -export -in cert.pem -inkey privkey.pem -out server.p12
 
 ⚠ Importante notar que os arquivos cert.pem e privkey.pem você encontra na pasta onde instalou o certbot em `certbot/archive/<seudominio>/`
 
-## 3) Agora que você possui um certificado .p12 exportável, precisamos instalar ele e obter a fingerprint
-3.1 instala o .p12 na máquina, não no usuário local. (duplo clique pra abrir o instalador)
+## 3) Exportar o certificado para extrair os arquivos necessários
 
-![image](https://user-images.githubusercontent.com/26689802/179061137-de051ce8-fc1c-41ae-9036-9e900914dd40.png)
+3.1 Vá no certlm e procure seu certificado, botão direito nele > Todas as tarefas > exportar...
 
-3.2 Marque o certificado como exportável para conseguir mudar de computador caso necessário:
+3.2 Marque as opções sempre que disponíveis:
+- [x] Inclua todos os certificados no caminho da certificação, se possível
+- [x] Exporte todas as propriedades estendidas
+- [x] Habilitar a privacidade do certificado
 
-![image](https://user-images.githubusercontent.com/26689802/179061305-90c72a9a-05fd-4f80-bf6e-36f918c0d891.png)
+3.3 Na tela de Senha, configure uma senha que pode ser igual ou diferente da utilizada para gerar seu certificado
 
-3.3 Abra o certlm.msc para verificar o identificador do seu certificado (Impressão Digital);
+⚠ Essa senha será utilizada para que o indy seja capaz de conversar com o arquivo exportado
 
-![image](https://user-images.githubusercontent.com/26689802/179061562-87a9a4a3-ef47-49f4-a289-6bdd7d1d56a0.png)
+3.4 Por último defina um local pra salvar seu arquivo .pfx exportado.
 
-3.4 Na parte de certificados pessoal ele irá aparecer, duplo clique nele para abrir a tela de detalhes do certificado
+## 4) Converter seu certificado no formato que o Indy entenda:
 
-![image](https://user-images.githubusercontent.com/26689802/179062266-64d81c7f-ba07-4a22-a8d5-c9eeeeb98e8f.png)
-
-## 4) Agora que temos o fingerprint do certificado, iremos vincular esse certificado à porta do RDW e ao GUID dele:
-
-4.1 Abra o CMD como administrador e digite o código abaixo substituindo o `IDENTIFICADOR_DO_CERTIFICADO`pelo fingerprint obtido no passo anterior e a `PORTA` pela porta que seu servidor RDW responde
+4.1 Abra o terminal do CMD ou PowerShell e converta esse seu certificado .pfx em um .crt através do seguinte comando:
 ```bash
-netsh http add sslcert ipport=0.0.0.0:PORTA certhash=IDENTIFICADOR_DO_CERTIFICADO appid={00313373-0000-0000-0000-AAAAAAAAAAAA}
+openssl pkcs12 -in certificado.pfx -nocerts -out cert.key -nodes
 ```
-4.2 Na sua aplicação RDW, no ServiceSynPooler, faça `UseSSL := true;`
+insira a senha definida por último quando solicitado.
 
-4.3 Agora basta executar seu servidor synopse em modo administrador que você já está trafegando em https.
-
-# Atualizar o certificado após instalar:
-O certificado gerado é válido por 90 dias e precisará ser renovado, pra isso basta seguir os passos:
-
-1) Gere os arquivos .pem novos:
-rode o cmd em modo administrador e execute o comando:
+4.2 Agora entre com o comando abaixo para exportar a chave privada, inserindo a senha definida no passo 3.3 quando solicitado:
 ```bash
-certbot renew
+openssl pkcs12 -in certificado.pfx -nokeys -out cert.crt
 ```
-⚠ siga as instruções do CMD informando o domínio (DNS) do seu certificado. Repita os passos 2 e 3 acima para converter o certificado .pem gerado em .p12 com senha e instalar esse novo certificado na máquina local
 
-2) Elimine o certificado anterior pra adicionar o novo.
-para isso precisará rodar o comando abaixo substituindo a `PORTA` pela porta utilizada pelo seu servidor
-```bash
-netsh http delete sslcert ipport=0.0.0.0:PORTA
+## 5) Configurar o ambiente e as DLLs:
+
+5.1 Com os arquivos exportados, você precisa configurar no seu IdServicePooler as seguintes propriedades:
+```Delphi
+  SSLCertFile := 'caminho completo do arquivo cert.crt do passo 4.2';
+  SSLPrivateKeyFile := 'caminho completo do arquivo cert.key do passo 4.1';
+  SSLPrivateKeyPassword := 'senha gerada no passo 3.3';
+  SSLMethod := sslvTLSv1_2;
+  SSLVersions := [sslvTLSv1_2];
 ```
-3) Basta repetir o passo 4 acima para vincular o novo certificado ao seu servidor RDW
+
+5.2 Com as DLLs disponíveis em **CORE\Extras** extraia os arquivos `ssleay32.dll` e `libeay32.dll` de acordo com os bits pras seguintes pastas:
+```
+32 bits
+arquivo: openssl-1.0.2u-win32.zip
+extrair para: C:\Windows\System32
+
+64 bits
+arquivo: openssl-1.0.2u-win64.zip
+extrair para: C:\Windows\SYSWOW64
+```
 
 # Problemas:
 
