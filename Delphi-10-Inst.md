@@ -4,7 +4,7 @@
 
 Link GitHub:
 ```
-https://github.com/OpenSourceCommunityBrasil/REST-DataWare/releases/tag/v1.4.3-2905
+https://github.com/mobius1qwe/REST-DataWare.git/tags/v1.4.3-2905
 ```
 2. Abra sua IDE, vá no menu Tools > Options.
 3. Na próxima tela, navegue até Language > Delphi > Library
