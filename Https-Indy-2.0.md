@@ -65,15 +65,13 @@ openssl pkcs12 -in certificado.pfx -nokeys -out cert.crt
   SSLVersions := [sslvTLSv1_2];
 ```
 
-5.2 Com as DLLs disponíveis em **CORE\Extras** extraia os arquivos `ssleay32.dll` e `libeay32.dll` de acordo com os bits pras seguintes pastas:
+5.2 Com as DLLs disponíveis em **CORE\Extras** extraia os arquivos `ssleay32.dll` e `libeay32.dll` de acordo com os bits pras pasta do executável do servidor:
 ```
 32 bits
 arquivo: openssl-1.0.2u-win32.zip
-extrair para: C:\Windows\System32
 
 64 bits
 arquivo: openssl-1.0.2u-win64.zip
-extrair para: C:\Windows\SYSWOW64
 ```
 
 # Problemas:
@@ -91,4 +89,16 @@ netstat -abon | findstr "80"
 
 ```bash
 tasklist /fi "pid eq ID_COMANDO_ANTERIOR"
+```
+
+2. "Could not load SSL Library"
+Jogue as .dlls para as pastas do windows de acordo com os bits:
+```
+32 bits
+arquivo: openssl-1.0.2u-win32.zip
+extrair para: C:\Windows\System32
+
+64 bits
+arquivo: openssl-1.0.2u-win64.zip
+extrair para: C:\Windows\SYSWOW64
 ```
