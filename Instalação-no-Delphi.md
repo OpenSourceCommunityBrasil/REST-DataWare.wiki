@@ -42,7 +42,7 @@ CORE\Source\Sockets\Indy
 CORE\Source\Database_Drivers
 
 * libPath de CGI
-CORE\Source\ShellTools\Delphi
+CORE\Source\ShellTools
 ```
 6. Feito isso, clique em OK, repita esse passo 5 para todas as plataformas que você for utilizar os componentes REST DataWare, depois clique em Save.
 7. Reinicie a IDE.
