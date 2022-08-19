@@ -1,0 +1,18 @@
+# Atualizar da versão 2.0+ pra uma mais nova do RDW:
+
+## 1) Desinstalar todos os componentes
+Abra o groupproj do projeto e desinstale todos os componentes
+
+## 2) Atualize os library paths:
+* Versão 2.0 -> 2.0.2:
+```
+Anterior
+* libPath de CGI
+CORE\Source\ShellTools\Delphi
+
+Atual
+* libPath de CGI
+CORE\Source\ShellTools
+```
+
+## 3) Siga os passos de instalação descritos [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/DelphiInst)
