@@ -7,9 +7,9 @@
 * [Problemas Resolvidos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos)
 
 ## Informações gerais sobre o componente
-* [Componentes](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Componentes)
-* [Demos](https://github.com/OpenSourceCommunityBrasil/RDWDemos)
+* [Documentação](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/index.html)
 * [Recursos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Recursos)
+* [Demos](https://github.com/OpenSourceCommunityBrasil/RDWDemos)
 
 ## Saiba mais aqui
 * [Links e Mídias Externas](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Links-e-M%C3%ADdias-Externas)
