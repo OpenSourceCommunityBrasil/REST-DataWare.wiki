@@ -12,3 +12,5 @@ Nome do Aquivo: "E:\Sistemas_10\_RestDataWare\REST-DataWare-master\CORE\Source\D
 Classe de componente "TRESTDWDriverZeos" já definida
 
 [Ignorar] [Ignorar tudo] [Abortar]
+
+Instalado conforme descrito na instalação
