@@ -38,13 +38,13 @@ CORE\Source\Plugins\SQLEditor
 * libPath próprio do motor do pooler:
 CORE\Source\Sockets\Indy
 
-* libPath próprio do motor de DBWare (RESTDWDataBase)
+* (Opcional) libPath próprio do motor de DBWare (RESTDWDataBase)
 CORE\Source\Database_Drivers
 
-* libPath de CGI
+* (Opcional) libPath de CGI
 CORE\Source\ShellTools
 
-* libPath dos Wizards
+* (Opcional) libPath dos Wizards
 CORE\Source\Wizards
 CORE\Source\Wizards\templates
 ```
