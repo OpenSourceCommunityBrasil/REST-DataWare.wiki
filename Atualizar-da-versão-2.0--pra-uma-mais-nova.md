@@ -14,5 +14,6 @@ Atual
 * libPath de CGI
 CORE\Source\ShellTools
 ```
+⚠ Se a sua versão não aparecer aqui, é bem provável que seu libpath já esteja correto.
 
 ## 3) Siga os passos de instalação descritos [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/DelphiInst)
