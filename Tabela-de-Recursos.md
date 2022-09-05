@@ -18,7 +18,14 @@ N/A = Não se aplica <br>
   </tr>
 </thead>
   <tr>
-    <td>API - JSON</td>
+    <td>API (JSON) Server</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
+    <td>API (JSON) Client</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -47,10 +54,10 @@ N/A = Não se aplica <br>
   </tr>
   <tr>
     <td>RAD</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
   </tr>
   <tr>
     <th>Autenticação</th>
