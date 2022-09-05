@@ -81,15 +81,8 @@ N/A = Não se aplica <br>
     <td align="center">🔵</td>
     <td align="center">🔵</td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <th>Sockets</th>
-    <th>Delphi 7</th>
-    <th>Delphi</th>
-    <th>Lazarus Windows</th>
-    <th>Lazarus Linux</th>
+    <td colspan="5" align="center">Sockets</td>
   </tr>
   <tr>
     <td>Indy</td>
@@ -98,15 +91,8 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <th>DataBase Drivers</th>
-    <th>Delphi 7</th>
-    <th>Delphi</th>
-    <th>Lazarus Windows</th>
-    <th>Lazarus Linux</th>
+    <td colspan="5" align="center">DataBase Drivers</td>
   </tr>
   <tr>
     <td>FireDAC</td>
@@ -150,15 +136,8 @@ N/A = Não se aplica <br>
     <td align="center">🔴</td>
     <td align="center">🔴</td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <th>ShellServices</th>
-    <th>Delphi 7</th>
-    <th>Delphi</th>
-    <th>Lazarus Windows</th>
-    <th>Lazarus Linux</th>
+    <td colspan="5" align="center">ShellServices</td>
   </tr>
   <tr>
     <td>CGI</td>
@@ -167,15 +146,8 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <th>Wizards</th>
-    <th>Delphi 7</th>
-    <th>Delphi</th>
-    <th>Lazarus Windows</th>
-    <th>Lazarus Linux</th>
+    <td colspan="5" align="center">Wizards</td>
   </tr>
   <tr>
     <td>IDE</td>
