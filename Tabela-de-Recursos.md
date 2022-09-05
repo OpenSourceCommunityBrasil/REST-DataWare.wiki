@@ -8,6 +8,7 @@ Legenda: <br>
 N/A = Não se aplica <br>
 
 <table>
+<thead>
   <tr>
     <th>CORE</th>
     <th>Delphi 7</th>
@@ -15,6 +16,7 @@ N/A = Não se aplica <br>
     <th>Lazarus Windows</th>
     <th>Lazarus Linux</th>
   </tr>
+</thead>
   <tr>
     <td>API - JSON</td>
     <td align="center">🟢</td>
