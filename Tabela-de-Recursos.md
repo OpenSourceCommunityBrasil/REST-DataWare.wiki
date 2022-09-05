@@ -165,7 +165,7 @@ N/A = Não se aplica <br>
   </tr>
   <tr>
     <td>IDE</td>
-    <td align="center">🟢</td>
+    <td align="center">🔴</td>
     <td align="center">🟢</td>
     <td align="center">🔴</td>
     <td align="center">🔴</td>
