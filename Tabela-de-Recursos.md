@@ -1,0 +1,173 @@
+# Tabela de recursos da versão 2.0:
+
+Legenda: <br>
+🟢 = funciona 100% <br>
+🟡 = funciona parcialmente <br>
+🔵 = necessita confirmação <br>
+🔴 = não funciona <br>
+N/A = Não se aplica <br>
+
+<table>
+  <tr>
+    <th>CORE</th>
+    <th>Delphi 7</th>
+    <th>Delphi</th>
+    <th>Lazarus Windows</th>
+    <th>Lazarus Linux</th>
+  </tr>
+  <tr>
+    <td>API</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
+    <td>WebPascal</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
+    <td>Binary Request</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
+    <td colspan="5" align="center">Autenticação</td>
+  </tr>
+  <tr>
+    <td>Basic</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
+    <td>JWT / Bearer</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
+    <td>OAuth</td>
+    <td align="center">🔵</td>
+    <td align="center">🔵</td>
+    <td align="center">🔵</td>
+    <td align="center">🔵</td>
+  </tr>
+  <tr>
+    <td>OAuth2</td>
+    <td align="center">🔵</td>
+    <td align="center">🔵</td>
+    <td align="center">🔵</td>
+    <td align="center">🔵</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Sockets</th>
+    <th>Delphi 7</th>
+    <th>Delphi</th>
+    <th>Lazarus Windows</th>
+    <th>Lazarus Linux</th>
+  </tr>
+  <tr>
+    <td>Indy</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>DataBase Drivers</th>
+    <th>Delphi 7</th>
+    <th>Delphi</th>
+    <th>Lazarus Windows</th>
+    <th>Lazarus Linux</th>
+  </tr>
+  <tr>
+    <td>FireDAC</td>
+    <td align="center">N/A</td>
+    <td align="center">🟢</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
+  </tr>
+  <tr>
+    <td>Zeos</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
+    <td>LazSQL</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
+    <td>UniDAC</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
+    <td>AnyDAC</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+  </tr>
+  <tr>
+    <td>MyDAC</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>ShellServices</th>
+    <th>Delphi 7</th>
+    <th>Delphi</th>
+    <th>Lazarus Windows</th>
+    <th>Lazarus Linux</th>
+  </tr>
+  <tr>
+    <td>CGI</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Wizards</th>
+    <th>Delphi 7</th>
+    <th>Delphi</th>
+    <th>Lazarus Windows</th>
+    <th>Lazarus Linux</th>
+  </tr>
+  <tr>
+    <td>IDE</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+  </tr>
+</table>
