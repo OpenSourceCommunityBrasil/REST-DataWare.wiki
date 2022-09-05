@@ -16,7 +16,7 @@ N/A = Não se aplica <br>
     <th>Lazarus Linux</th>
   </tr>
   <tr>
-    <td>API</td>
+    <td>API - JSON</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -31,6 +31,20 @@ N/A = Não se aplica <br>
   </tr>
   <tr>
     <td>Binary Request</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
+    <td>DBWare</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
+    <td>RAD</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
