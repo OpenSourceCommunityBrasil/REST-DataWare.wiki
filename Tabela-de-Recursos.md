@@ -60,6 +60,13 @@ N/A = Não se aplica <br>
     <td align="center">🟡</td>
   </tr>
   <tr>
+    <td>Service Notification</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+  </tr>
+  <tr>
     <th>Autenticação</th>
     <th>Delphi 7</th>
     <th>Delphi</th>
