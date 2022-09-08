@@ -1,12 +1,12 @@
 # Abaixo alguns problemas já detectados e a solução deles
 
 ### Problemas comuns com Atualização do componente:
-- [Invalid Server Context](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Invalid-Server-Context)
-- [Property MultiCORE doesn't exist](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Property-MultiCORE-doesn't-exist)
+- (1.4.3) [Invalid Server Context](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Invalid-Server-Context)
+- (1.4.3) [Property MultiCORE doesn't exist](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Property-MultiCORE-doesn't-exist)
 
 ### Conflito de instalação:
 - [Versão Community não deixa instalar o REST DataWare?](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Vers%C3%A3o-community-n%C3%A3o-deixa-instalar-o-REST-DataWare%3F)
-- [Erro em TSynxxxx ou uDWAssets ou alguma unit dependente do Synopse](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Erro-em-uDWAssets)
+- (1.4.3) [Erro em TSynxxxx ou uDWAssets ou alguma unit dependente do Synopse](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Erro-em-uDWAssets)
 - [bds32.exe - Ponto de entrada não encontrado](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/bds32.exe---Ponto-de-entrada-n%C3%A3o-encontrado)
 
 ### Erros diversos durante o uso:
