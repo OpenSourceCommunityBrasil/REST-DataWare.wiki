@@ -1,4 +1,4 @@
-# Tabela de recursos da versão 2.0:
+# Tabela de recursos do RDW
 
 Legenda: <br>
 🟢 = funciona 100% <br>
@@ -15,6 +15,7 @@ N/A = Não se aplica <br>
     <th>Delphi</th>
     <th>Lazarus Windows</th>
     <th>Lazarus Linux</th>
+    <th>Desde a versão</th>
   </tr>
 </thead>
   <tr>
@@ -23,6 +24,7 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <td>API (JSON) Client</td>
@@ -30,6 +32,7 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <td>WebPascal</td>
@@ -37,6 +40,7 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <td>Binary Request</td>
@@ -44,6 +48,15 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
+    <td align="center">2.0.3</td>
+  </tr>
+  <tr>
+    <td>SuperBinary Request</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">2.0.6</td>
   </tr>
   <tr>
     <td>DBWare</td>
@@ -51,6 +64,7 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <td>RAD</td>
@@ -58,6 +72,7 @@ N/A = Não se aplica <br>
     <td align="center">🟡</td>
     <td align="center">🟡</td>
     <td align="center">🟡</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <td>Service Notification</td>
@@ -65,6 +80,7 @@ N/A = Não se aplica <br>
     <td align="center">🔴</td>
     <td align="center">🔴</td>
     <td align="center">🔴</td>
+    <td align="center">-</td>
   </tr>
   <tr>
     <th>Autenticação</th>
@@ -72,6 +88,7 @@ N/A = Não se aplica <br>
     <th>Delphi</th>
     <th>Lazarus Windows</th>
     <th>Lazarus Linux</th>
+    <th>Desde a versão</th>
   </tr>
   <tr>
     <td>Basic</td>
@@ -79,6 +96,7 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <td>JWT / Bearer</td>
@@ -86,6 +104,7 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <td>OAuth</td>
@@ -93,6 +112,7 @@ N/A = Não se aplica <br>
     <td align="center">🔵</td>
     <td align="center">🔵</td>
     <td align="center">🔵</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <td>OAuth2</td>
@@ -100,6 +120,7 @@ N/A = Não se aplica <br>
     <td align="center">🔵</td>
     <td align="center">🔵</td>
     <td align="center">🔵</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <th>Sockets</th>
@@ -107,6 +128,7 @@ N/A = Não se aplica <br>
     <th>Delphi</th>
     <th>Lazarus Windows</th>
     <th>Lazarus Linux</th>
+    <th>Desde a versão</th>
   </tr>
   <tr>
     <td>Indy</td>
@@ -114,6 +136,15 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
+  </tr>
+  <tr>
+    <td>ICS</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
+    <td align="center">2.1.0</td>
   </tr>
   <tr>
     <th>DataBase Drivers</th>
@@ -121,6 +152,7 @@ N/A = Não se aplica <br>
     <th>Delphi</th>
     <th>Lazarus Windows</th>
     <th>Lazarus Linux</th>
+    <th>Desde a versão</th>
   </tr>
   <tr>
     <td>FireDAC</td>
@@ -128,6 +160,7 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">N/A</td>
     <td align="center">N/A</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <td>Zeos</td>
@@ -135,6 +168,7 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <td>LazSQL</td>
@@ -142,6 +176,7 @@ N/A = Não se aplica <br>
     <td align="center">N/A</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <td>UniDAC</td>
@@ -149,6 +184,7 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
+    <td align="center">2.0.4</td>
   </tr>
   <tr>
     <td>AnyDAC</td>
@@ -156,6 +192,7 @@ N/A = Não se aplica <br>
     <td align="center">🔴</td>
     <td align="center">🔴</td>
     <td align="center">🔴</td>
+    <td align="center">-</td>
   </tr>
   <tr>
     <td>MyDAC</td>
@@ -163,6 +200,7 @@ N/A = Não se aplica <br>
     <td align="center">🔴</td>
     <td align="center">🔴</td>
     <td align="center">🔴</td>
+    <td align="center">-</td>
   </tr>
   <tr>
     <th>ShellServices</th>
@@ -170,6 +208,7 @@ N/A = Não se aplica <br>
     <th>Delphi</th>
     <th>Lazarus Windows</th>
     <th>Lazarus Linux</th>
+    <th>Desde a versão</th>
   </tr>
   <tr>
     <td>CGI</td>
@@ -177,6 +216,7 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
+    <td align="center">2.0.4</td>
   </tr>
   <tr>
     <th>Wizards</th>
@@ -184,6 +224,7 @@ N/A = Não se aplica <br>
     <th>Delphi</th>
     <th>Lazarus Windows</th>
     <th>Lazarus Linux</th>
+    <th>Desde a versão</th>
   </tr>
   <tr>
     <td>IDE</td>
@@ -191,5 +232,6 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🔴</td>
     <td align="center">🔴</td>
+    <td align="center">2.0.3</td>
   </tr>
 </table>
