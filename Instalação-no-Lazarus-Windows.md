@@ -32,4 +32,8 @@ Instale o pacote localizado na pasta **CORE\Packages\Lazarus\ShellTools\restdata
 Instale o driver localizado em **CORE\Packages\Lazarus\Drivers\lazdriver\restdwlazdriver.lpk**
  - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
 
+### UniDAC:
+Instale o driver localizado em **CORE\Packages\Lazarus\Drivers\unidac\restdwdriverunidac.lpk**
+ - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
+
 Após esses passos o RDW estará pronto pra ser utilizado no Lazarus. Caso encontre algum erro ou algum outro problema, provavelmente já foi resolvido e você encontra a solução [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos).
