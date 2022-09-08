@@ -171,7 +171,7 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
-    <td>LazSQL</td>
+    <td>LazSQL (Lazdriver)</td>
     <td align="center">N/A</td>
     <td align="center">N/A</td>
     <td align="center">🟢</td>
