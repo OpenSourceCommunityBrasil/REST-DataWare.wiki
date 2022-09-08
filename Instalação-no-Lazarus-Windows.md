@@ -12,12 +12,12 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 ```
 ## 1) Instalar o pacote Principal:
 Instale o pacote principal localizado em **CORE\Packages\Lazarus\restdatawarecomponents.lpk**
- - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
+- Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
 
 ## 2) Instalar o motor de dados:
 1. Instale o Indy através do **Online Package Manager** (OPM).
 1. Instale o conector indy localizado em **CORE\Packages\Lazarus\Connectors\Indy\RestDatawareIndySockets.lpk**
- - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
+   - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
 
 ## 3) (Opcional) Instalar o pacote CGI:
 Instale o pacote localizado na pasta **CORE\Packages\Lazarus\ShellTools\restdatawareshellservices.lpk**
@@ -30,7 +30,7 @@ Instale o pacote localizado na pasta **CORE\Packages\Lazarus\ShellTools\restdata
 
 ### SQLDB:
 Instale o driver localizado em **CORE\Packages\Lazarus\Drivers\lazdriver\restdwlazdriver.lpk**
- - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
+- Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
 
 ### UniDAC:
  1. Instale o pacote UniDAC
