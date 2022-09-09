@@ -180,6 +180,14 @@ N/A = Não se aplica <br>
     <td align="center">-</td>
   </tr>
   <tr>
+    <td>Synopse mORMot2</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
     <th>DataBase Drivers</th>
     <th>Delphi 7</th>
     <th>Delphi</th>
