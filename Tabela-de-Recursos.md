@@ -165,7 +165,7 @@ N/A = Não se aplica <br>
   </tr>
   <tr>
     <td>fpHttp</td>
-    <td align="center">N/a</td>
+    <td align="center">N/A</td>
     <td align="center">N/A</td>
     <td align="center">⚪</td>
     <td align="center">⚪</td>
