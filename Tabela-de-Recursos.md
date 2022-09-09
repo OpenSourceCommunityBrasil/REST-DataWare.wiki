@@ -84,6 +84,22 @@ N/A = Não se aplica <br>
     <td align="center">-</td>
   </tr>
   <tr>
+    <td>GraphQL</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
+    <td>Swagger 3.0</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
     <th>Autenticação</th>
     <th>Delphi 7</th>
     <th>Delphi</th>
