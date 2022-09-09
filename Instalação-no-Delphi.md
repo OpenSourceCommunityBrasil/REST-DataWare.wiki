@@ -67,6 +67,7 @@ CORE\Source\Wizards\templates
 ### (Opcional) Driver DBWare. Somente o que for utilizar 
   * FireDAC: Compilar e Instalar: **RESTDWDriverFD.bpl**
   * Zeos: Compilar e Instalar: **RESTDWDriverZEOS.bpl**
+  * UniDAC: Compilar e Instalar: **RESTDWDriverUNIDAC.bpl**
 
 ### (Opcional) Wizards
   * Compilar e Instalar: **RESTDWWizards.bpl**
