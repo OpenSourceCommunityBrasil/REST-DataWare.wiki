@@ -1,10 +1,11 @@
 # Tabela de recursos do RDW
 
 Legenda: <br>
-🟢 = funciona 100% <br>
-🟡 = funciona parcialmente <br>
-🔵 = necessita confirmação <br>
-🔴 = não funciona <br>
+🟢 = Funciona 100% <br>
+🟡 = Funciona parcialmente <br>
+🔵 = Necessita confirmação <br>
+🔴 = Não funciona <br>
+⚪ = Não implementado / novo recurso <br>
 N/A = Não se aplica <br>
 
 <table>
@@ -145,6 +146,22 @@ N/A = Não se aplica <br>
     <td align="center">N/A</td>
     <td align="center">N/A</td>
     <td align="center">2.1.0</td>
+  </tr>
+  <tr>
+    <td>fpHttp</td>
+    <td align="center">N/a</td>
+    <td align="center">N/A</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
+    <td>netHttp</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
+    <td align="center">-</td>
   </tr>
   <tr>
     <th>DataBase Drivers</th>
