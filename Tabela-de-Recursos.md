@@ -257,7 +257,7 @@ N/A = Não se aplica <br>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
-    <td align="center">2.0.4</td>
+    <td align="center">2.0.6</td>
   </tr>
   <tr>
     <th>Wizards</th>
