@@ -1,5 +1,6 @@
 # Passos para a Instalação dos componentes do REST DataWare no Delphi (todas as versões):
 
+## Baixar os fontes:
 1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. Copie o link e cole no tortoise, esses links já vão direcionar para a versão estável do código do componente:
 
 Link GitHub:
@@ -11,6 +12,7 @@ Link Sourceforge:
 https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 ```
 
+## Configurar os paths de instalação:
 2. Abra sua IDE, vá no menu Tools > Options.
 3. Na próxima tela, navegue até Language > Delphi > Library
 4. Nesse próximo passo, você precisa repeti-lo para todas as plataformas em que for utilizar os componentes RDW, mas é bem simples. Vamos fazer um exemplo com a plataforma Windows 32-bit:
@@ -34,44 +36,67 @@ CORE\Source\Plugins\DMDados
 CORE\Source\Plugins\JSONViewer
 CORE\Source\Plugins\Memdataset
 CORE\Source\Plugins\SQLEditor
-
-* libPath próprio do motor do pooler:
-CORE\Source\Sockets\Indy
-
-* (Opcional) libPath próprio do motor de DBWare (RESTDWDataBase)
-CORE\Source\Database_Drivers
-
-* (Opcional) libPath de CGI
-CORE\Source\ShellTools
-
-* (Opcional) libPath dos Wizards
-CORE\Source\Wizards
-CORE\Source\Wizards\templates
 ```
 6. Feito isso, clique em OK, repita esse passo 5 para todas as plataformas que você for utilizar os componentes REST DataWare, depois clique em Save.
 7. Reinicie a IDE.
+
+## Instalação dos pacotes:
 8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
 9. Ao abrir o grupo do projeto, instale na ordem:
-### Núcleo do componente **Obrigatório**
+### Núcleo do componente Obrigatório
    1. Compilar somente: **RESTDWCore.bpl**
    2. Compilar e Instalar: **RESTDWCoreDesign.bpl**
 
-### Motor de dados **Obrigatório**
-   3. Compilar somente: **RESTDWSocketIndy.bpl**
-   4. Compilar e Instalar: **RESTDWSocketIndyDesign.bpl**
+### Motor de dados Obrigatório (Escolha o que for usar)
+### Indy
+ 1. Adicionar o Libpath do motor Indy para todas as plataformas que for usar:
+```
+CORE\Source\Sockets\Indy
+```
+ 1. Compilar somente: **RESTDWSocketIndy.bpl**
+ 1. Compilar e Instalar: **RESTDWSocketIndyDesign.bpl**
+
+### (2.1) ICS
+ 1. Baixar e instalar o pacote seguindo as instruções aqui: http://wiki.overbyte.eu/wiki/index.php/ICS_Download
+ 1. Adicionar os libpaths do ICS para todas as plataformas que for usar:
+```
+* do RDW:
+CORE\Source\Sockets\Ics
+
+* do ICS:
+ICS\Source
+ICS\Source\Extras
+```
+ 3. Compilar somente: **RESTDWSocketICS.bpl**
+ 4. Compilar e Instalar: **RESTDWSocketICSDesign.bpl**
 
 ### (Opcional) CGI
-  * Compilar Somente: **RESTDWShellServices.bpl**
-  * Compilar e Instalar: **RESTDWShellServicesDesign.bpl**
+ 1. Adicionar libPath do CGI para todas as plataformas que for usar:
+```
+CORE\Source\ShellTools
+```
+ 2. Compilar Somente: **RESTDWShellServices.bpl**
+ 3. Compilar e Instalar: **RESTDWShellServicesDesign.bpl**
 
 ### (Opcional) Driver DBWare. Somente o que for utilizar 
+ 1. Adicionar o LibPath dos DBWares para todas as plataformas que for usar:
+```
+CORE\Source\Database_Drivers
+```
+ 2. Instalar o driver de acordo com o componente que for utilizar para DBWare:
   * FireDAC: Compilar e Instalar: **RESTDWDriverFD.bpl**
   * Zeos: Compilar e Instalar: **RESTDWDriverZEOS.bpl**
   * UniDAC: Compilar e Instalar: **RESTDWDriverUNIDAC.bpl**
 
 ### (Opcional) Wizards
-  * Compilar e Instalar: **RESTDWWizards.bpl**
+ 1. Adicionar LibPath dos Wizards para todas as plataformas que for usar:
+```
+CORE\Source\Wizards
+CORE\Source\Wizards\templates
+```
+ 2. Compilar e Instalar: **RESTDWWizards.bpl**
 
+## Confirmação
 10. Após instalar, as seguintes mensagens irão aparecer na tela, confirmando que tá tudo certo:
 <br>![Imagem2](https://user-images.githubusercontent.com/26689802/161484105-ac19d971-595f-4607-8da9-7cedfeb4dd16.png)
 ![Imagem3](https://user-images.githubusercontent.com/26689802/161484112-4dddcb75-b815-4a5c-9204-f83a6b101adb.png)
