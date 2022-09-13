@@ -4,14 +4,15 @@
 Abra o groupproj do projeto e desinstale todos os componentes
 
 ## 2) Atualize os library paths:
-* Versão 2.0 -> 2.0.2:
-```
-Anterior
-* libPath de CGI
-CORE\Source\ShellTools\Delphi
 
-Atual
-* libPath de CGI
+### Versão 2.0 -> 2.0.2:
+* libPath de CGI anterior
+```
+CORE\Source\ShellTools\Delphi
+```
+
+* libPath de CGI atual
+```
 CORE\Source\ShellTools
 ```
 ⚠ Se a sua versão não aparecer aqui, é bem provável que seu libpath já esteja correto.
