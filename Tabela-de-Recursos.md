@@ -283,4 +283,28 @@ N/A = Não se aplica <br>
     <td align="center">🔴</td>
     <td align="center">2.0.3</td>
   </tr>
+  <tr>
+    <td>HTML Builder</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
+    <td>SQL Query Builder</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">2.0.0</td>
+  </tr>
+  <tr>
+    <td>Endpoint Builder</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">-</td>
+  </tr>
 </table>
