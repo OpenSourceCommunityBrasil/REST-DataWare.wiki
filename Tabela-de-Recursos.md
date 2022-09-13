@@ -76,20 +76,20 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
-    <td>Service Notification</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">-</td>
-  </tr>
-  <tr>
     <td>FailOver</td>
     <td align="center">🔵</td>
     <td align="center">🟢</td>
     <td align="center">🔵</td>
     <td align="center">🔵</td>
     <td align="center">2.0.6</td>
+  </tr>
+  <tr>
+    <td>Service Notification</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">-</td>
   </tr>
   <tr>
     <td>GraphQL</td>
