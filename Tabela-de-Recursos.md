@@ -61,11 +61,11 @@ N/A = Não se aplica <br>
   </tr>
   <tr>
     <td>DBWare</td>
-    <td align="center">🔵</td>
     <td align="center">🟢</td>
-    <td align="center">🔵</td>
-    <td align="center">🔵</td>
-    <td align="center">2.0.6</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <td>RAD</td>
@@ -85,11 +85,11 @@ N/A = Não se aplica <br>
   </tr>
   <tr>
     <td>FailOver</td>
+    <td align="center">🔵</td>
     <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">2.0.0</td>
+    <td align="center">🔵</td>
+    <td align="center">🔵</td>
+    <td align="center">2.0.6</td>
   </tr>
   <tr>
     <td>GraphQL</td>
