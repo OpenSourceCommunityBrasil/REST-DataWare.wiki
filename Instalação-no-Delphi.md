@@ -19,11 +19,13 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 <br>![Imagem1](https://user-images.githubusercontent.com/26689802/161483825-2ab39aed-d928-4ad8-b89e-6fa704d6df97.png)
 
 5. Clique no local indicado pela seta e navegue através do ícone da pasta amarela até os seguintes diretórios dentro da pasta onde você baixou os arquivos do REST DataWare e adicione ao projeto pelo botão Add:
-```
-* libPaths obrigatórios para a instalação:
-CORE\Source\Includes
 
+* libPaths obrigatórios para a instalação:
+```
+CORE\Source\Includes
+```
 * libPaths obrigatórios para conseguir usar os componentes:
+```
 CORE\Source
 CORE\Source\Basic
 CORE\Source\Basic\Crypto
@@ -47,7 +49,7 @@ CORE\Source\Plugins\SQLEditor
    1. Compilar somente: **RESTDWCore.bpl**
    2. Compilar e Instalar: **RESTDWCoreDesign.bpl**
 
-### Motor de dados Obrigatório (Escolha o que for usar)
+## Motor de dados Obrigatório (Escolha o que for usar)
 ### Indy
  1. Adicionar o Libpath do motor Indy para todas as plataformas que for usar:
 ```
@@ -59,11 +61,14 @@ CORE\Source\Sockets\Indy
 ### (2.1) ICS
  1. Baixar e instalar o pacote seguindo as instruções aqui: http://wiki.overbyte.eu/wiki/index.php/ICS_Download
  1. Adicionar os libpaths do ICS para todas as plataformas que for usar:
-```
-* do RDW:
-CORE\Source\Sockets\Ics
 
-* do ICS:
+* RDW:
+```
+CORE\Source\Sockets\Ics
+```
+
+* ICS:
+```
 ICS\Source
 ICS\Source\Extras
 ```
