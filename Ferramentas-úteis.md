@@ -6,6 +6,8 @@
 <br>https://app.prntscr.com/pt-br/download.html
 * Everything: Aplicativo de busca mais eficiente que o windows explorer
 <br>https://www.voidtools.com/
+* Revo Uninstaller: Aplicativo para desinstalar aplicativos limpando os rastros
+<br>https://www.revouninstaller.com/pt/revo-uninstaller-free-download/
 
 ## Linux:
 * Rabbit CVS:
