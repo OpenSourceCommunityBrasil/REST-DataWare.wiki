@@ -308,3 +308,4 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
 </table>
+[Recursos da 1.4.3](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/recursos)
