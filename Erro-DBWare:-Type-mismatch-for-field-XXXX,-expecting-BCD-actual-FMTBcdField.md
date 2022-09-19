@@ -1,3 +1,4 @@
+[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Problemas Resolvidos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos) \> Type mismatch for field
 ## Problema
 > Erro: Type mismatch for field XXXX, expecting BCD actual FMTBcdField
 
