@@ -20,14 +20,6 @@ N/A = Não se aplica <br>
   </tr>
 </thead>
   <tr>
-    <td>API (JSON) Server</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">2.0.0</td>
-  </tr>
-  <tr>
     <td>API (JSON) Client</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -36,7 +28,7 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
-    <td>WebPascal</td>
+    <td>API (JSON) Server</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -52,27 +44,11 @@ N/A = Não se aplica <br>
     <td align="center">2.0.3</td>
   </tr>
   <tr>
-    <td>SuperBinary Request</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">2.0.6</td>
-  </tr>
-  <tr>
     <td>DBWare</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
-    <td align="center">2.0.0</td>
-  </tr>
-  <tr>
-    <td>RAD</td>
-    <td align="center">🟡</td>
-    <td align="center">🟡</td>
-    <td align="center">🟡</td>
-    <td align="center">🟡</td>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
@@ -84,19 +60,27 @@ N/A = Não se aplica <br>
     <td align="center">2.0.6</td>
   </tr>
   <tr>
-    <td>Service Notification</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">-</td>
-  </tr>
-  <tr>
     <td>GraphQL</td>
     <td align="center">⚪</td>
     <td align="center">⚪</td>
     <td align="center">⚪</td>
     <td align="center">⚪</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
+    <td>RAD</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">2.0.0</td>
+  </tr>
+  <tr>
+    <td>Service Notification</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
     <td align="center">-</td>
   </tr>
   <tr>
@@ -106,6 +90,14 @@ N/A = Não se aplica <br>
     <td align="center">⚪</td>
     <td align="center">⚪</td>
     <td align="center">-</td>
+  </tr>
+  <tr>
+    <td>WebPascal</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <th>Autenticação</th>
@@ -156,12 +148,12 @@ N/A = Não se aplica <br>
     <th>Desde a versão</th>
   </tr>
   <tr>
-    <td>Indy</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">2.0.0</td>
+    <td>fpHttp</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">-</td>
   </tr>
   <tr>
     <td>ICS</td>
@@ -172,12 +164,12 @@ N/A = Não se aplica <br>
     <td align="center">2.1.0</td>
   </tr>
   <tr>
-    <td>fpHttp</td>
-    <td align="center">N/A</td>
-    <td align="center">N/A</td>
-    <td align="center">⚪</td>
-    <td align="center">⚪</td>
-    <td align="center">-</td>
+    <td>Indy</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
   </tr>
   <tr>
     <td>netHttp</td>
@@ -204,20 +196,20 @@ N/A = Não se aplica <br>
     <th>Desde a versão</th>
   </tr>
   <tr>
+    <td>AnyDAC</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
     <td>FireDAC</td>
     <td align="center">N/A</td>
     <td align="center">🟢</td>
     <td align="center">N/A</td>
     <td align="center">N/A</td>
     <td align="center">2.0.0</td>
-  </tr>
-  <tr>
-    <td>Zeos</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">🟢</td>
-    <td align="center">2.0.3</td>
   </tr>
   <tr>
     <td>LazSQL (Lazdriver)</td>
@@ -228,6 +220,14 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
+    <td>MyDAC</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">-</td>
+  </tr>
+  <tr>
     <td>UniDAC</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -236,20 +236,12 @@ N/A = Não se aplica <br>
     <td align="center">2.0.5</td>
   </tr>
   <tr>
-    <td>AnyDAC</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">-</td>
-  </tr>
-  <tr>
-    <td>MyDAC</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">-</td>
+    <td>Zeos</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">2.0.3</td>
   </tr>
   <tr>
     <th>ShellServices</th>
@@ -276,12 +268,12 @@ N/A = Não se aplica <br>
     <th>Desde a versão</th>
   </tr>
   <tr>
-    <td>IDE</td>
-    <td align="center">🔴</td>
-    <td align="center">🟢</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">2.0.3</td>
+    <td>Endpoint Builder</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">-</td>
   </tr>
   <tr>
     <td>HTML Builder</td>
@@ -292,19 +284,19 @@ N/A = Não se aplica <br>
     <td align="center">-</td>
   </tr>
   <tr>
+    <td>IDE</td>
+    <td align="center">🔴</td>
+    <td align="center">🟢</td>
+    <td align="center">🔴</td>
+    <td align="center">🔴</td>
+    <td align="center">2.0.3</td>
+  </tr>
+  <tr>
     <td>SQL Query Builder</td>
     <td align="center">🟡</td>
     <td align="center">🟡</td>
     <td align="center">🟡</td>
     <td align="center">🟡</td>
     <td align="center">2.0.0</td>
-  </tr>
-  <tr>
-    <td>Endpoint Builder</td>
-    <td align="center">⚪</td>
-    <td align="center">⚪</td>
-    <td align="center">⚪</td>
-    <td align="center">⚪</td>
-    <td align="center">-</td>
   </tr>
 </table>
