@@ -1,3 +1,4 @@
+[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Problemas Resolvidos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos) \> Erro em TSynxxxx 
 ## Problema
 > Erro em TSynxxxxx ou uDWAssets ou alguma unit dependente do Synopse
 
