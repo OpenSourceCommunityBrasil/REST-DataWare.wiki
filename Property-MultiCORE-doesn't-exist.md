@@ -1,3 +1,4 @@
+[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Problemas Resolvidos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos) \> Property MultiCORE doesn't exist
 ## Problema
 > "Error reading RESTServicePooler.MultiCORE: Property MultiCORE does not exist"
 ## Solução
