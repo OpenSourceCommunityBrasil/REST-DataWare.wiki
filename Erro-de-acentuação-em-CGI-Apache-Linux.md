@@ -1,3 +1,4 @@
+[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Problemas Resolvidos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos) \> Erro de acentuação em CGI
 ## Problema:
 > Os teste que estou fazendo é via Postman GET exemplo: `192.168.0.115/cgi-bin/servidor.cgi/clientes?nome=José Da Silva`
 > isso iria pesquisar no meu servidor mas está chegando lá o nome como "Jos"
