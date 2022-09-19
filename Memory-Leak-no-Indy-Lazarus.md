@@ -1,3 +1,4 @@
+[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Problemas Resolvidos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos) \> Memory leak no indy lazarus
 # Problema
 > No Lazarus, após fechar uma aplicação que utiliza o Indy, ocorrem memory leaks da IdStack e IdThread (normalmente).
 
