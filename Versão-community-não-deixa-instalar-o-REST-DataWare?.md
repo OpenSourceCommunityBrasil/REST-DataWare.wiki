@@ -1,3 +1,4 @@
+[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Problemas Resolvidos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos) \> Instalar na versão CE
 ## Problema
 > Não consigo instalar o RDW na minha máquina, uso 10.4.2 CE, aparece um aviso e quando tento instalar dá um monte de erro.
 
