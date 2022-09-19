@@ -1,3 +1,4 @@
+\> [Atualização](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Atualiza%C3%A7%C3%A3o) \> [Delphi](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Delphi) \> 2.0 -> 2.+
 # Atualizar da versão 2.0+ pra uma mais nova do RDW:
 
 ## 1) Desinstalar todos os componentes
