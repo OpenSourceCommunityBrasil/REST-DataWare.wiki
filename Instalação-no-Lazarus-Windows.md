@@ -1,3 +1,4 @@
+\> [Instalação](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o) \> [Lazarus](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Lazarus) \> Windows
 # Passos para a Instalação dos componentes do REST DataWare no Lazarus para Windows:
 
 Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. **Copie o link e cole no tortoise**, esses links já vão direcionar para a versão estável do código do componente:
