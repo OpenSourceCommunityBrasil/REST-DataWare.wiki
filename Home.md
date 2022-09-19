@@ -8,7 +8,7 @@
 
 ## Informações gerais sobre o componente
 * [Documentação](https://OpenSourceCommunityBrasil.github.io/REST-DataWare/index.html)
-* [Recursos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Recursos)
+* [Recursos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Tabela-de-Recursos)
 * [Exemplos](https://github.com/OpenSourceCommunityBrasil/RDWDemos)
 
 ## Saiba mais aqui
