@@ -1,3 +1,4 @@
+[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> Problemas Resolvidos
 # Abaixo alguns problemas já detectados e a solução deles
 
 ### Problemas comuns com Atualização do componente:
