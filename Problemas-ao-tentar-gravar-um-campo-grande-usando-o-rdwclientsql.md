@@ -1,3 +1,4 @@
+[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Problemas Resolvidos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos) \> Problemas ao tentar gravar campo grande
 ## Problema
 Valor de precisão inválido ao tentar gravar um XML grande no SqlServer com campo Text e RDWClientSQL
 > Tentando gravar um XML com ele verifiquei que se o arquivo tiver menos de 8000 mil caracteres ele grava
