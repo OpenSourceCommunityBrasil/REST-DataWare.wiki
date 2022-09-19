@@ -5,5 +5,3 @@
 * [(1.4.3-2902) modificar o ContentType (do HTML Response) para retornar ao Client, em ServerEvents ou ServerContexts ](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/(server)-modificar-o-ContentType-(do-HTML-Response)-para-retornar-ao-Client,-em-ServerEvents-ou-ServerContexts)
 
 * [(1.4.3-2902) modificar o Status Code (do HTML Response) para retornar ao Client, em ServerEvents ou ServerContexts ](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/(server)-modificar-o-Status-Code-(do-HTML-Response)-para-retornar-ao-Client,-em-ServerEvents-ou-ServerContexts)
-
-# [Tabela de Recursos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Tabela-de-Recursos)
