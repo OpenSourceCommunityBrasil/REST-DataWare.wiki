@@ -1,7 +1,7 @@
 [Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Instalação](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o) \> [Delphi](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/DelphiInst) \> Delphi 7
 # Passos para a Instalação dos componentes do REST DataWare no Delphi 7:
 
-### Baixe o código-fonte
+## 1) Baixe o código-fonte
 1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. Copie o link e cole no TortoiseSVN, esses links já vão direcionar para a versão estável do código do componente:
 
 Link GitHub:
@@ -16,7 +16,7 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 * [Última versão estável](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/releases/latest)
 * [Repositório](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/archive/refs/heads/master.zip)
 
-### Remover a versão anterior do Indy
+## 2) Remover a versão anterior do Indy
 2. Abra o Delphi 7 e na opção Component > Install Packages procure pelo Indy como mostra na imagem e, em seguida, clique em Remove: 
 <br>![DefaultProjectOptions](https://user-images.githubusercontent.com/26689802/161482880-76123ff5-3a06-46a7-a76d-9d8eebb30c70.png)
 3. Feche o Delphi pois agora é necessário remover as referências físicas do Indy, vá até a pasta onde você instalou seu Delphi 7 e remova (ou renomeie) os seguintes arquivos:
@@ -33,7 +33,7 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 
 4. Agora na pasta **Lib** e **Lib\Debug**, remova todos os arquivos que iniciarem com nome "id", exemplo: **"idBaseComponent.dcu"** e os arquivos que iniciarem por "indy".
 
-### Instalar a nova versão do Indy:
+## 3) Instalar a nova versão do Indy:
 5. Feito isso, agora precisamos instalar a versão nova do Indy. Para isso descompacte o arquivo **indy10.rar** localizado em **\CORE\Extras** dentro de onde você baixou seu RDW.
 6. Após descompactar, abra o Delphi 7 e agora vamos instalar o Indy10. Todos os arquivos estão dentro da pasta **Indy10\trunk**, que você descompactou. **É de extrema importância Seguir a ordem dos passos**.
    1. Os pacotes abaixo deverão ser **compilados** somente:
@@ -51,6 +51,7 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
       - **\Lib\Core**
       - **\Lib\Protocols**
 
+## 4) Definir os libpaths de instalação
 2. Pastas do RDW para conseguir instalar o componente:
 * libPaths obrigatórios para a instalação:
 ```
@@ -72,14 +73,14 @@ CORE\Source\Plugins\JSONViewer
 CORE\Source\Plugins\Memdataset
 CORE\Source\Plugins\SQLEditor
 ```
-## Instalação dos pacotes:
+## 5) Instalação dos pacotes:
 8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
 9. Ao abrir o grupo do projeto, instale na ordem:
-### Núcleo do componente Obrigatório
+### 5.1) Núcleo do componente Obrigatório
    1. Compilar somente: **RESTDWCore.bpl**
    2. Compilar e Instalar: **RESTDWCoreDesign.bpl**
 
-### Motor de dados Obrigatório (Escolha o que for usar)
+### 5.2) Motor de dados Obrigatório (Escolha o que for usar)
 ### Indy
  1. Adicionar o Libpath do motor Indy para todas as plataformas que for usar:
 ```
@@ -104,7 +105,7 @@ ICS\Source\Extras
  3. Compilar somente: **RESTDWSocketICS.bpl**
  4. Compilar e Instalar: **RESTDWSocketICSDesign.bpl**
 
-### (Opcional) CGI
+### 5.3) (Opcional) CGI
  1. Adicionar libPath do CGI para todas as plataformas que for usar:
 ```
 CORE\Source\ShellTools
@@ -112,7 +113,7 @@ CORE\Source\ShellTools
  2. Compilar Somente: **RESTDWShellServices.bpl**
  3. Compilar e Instalar: **RESTDWShellServicesDesign.bpl**
 
-### (Opcional) Driver DBWare. Somente o que for utilizar 
+### 5.4) (Opcional) Driver DBWare. Somente o que for utilizar 
  1. Adicionar o LibPath dos DBWares para todas as plataformas que for usar:
 ```
 CORE\Source\Database_Drivers
@@ -121,7 +122,7 @@ CORE\Source\Database_Drivers
   * Zeos: Compilar e Instalar: **RESTDWDriverZEOS.bpl**
   * UniDAC: Compilar e Instalar: **RESTDWDriverUNIDAC.bpl**
 
-### (Opcional) Wizards
+### 5.5) (Opcional) Wizards
  1. Adicionar LibPath dos Wizards para todas as plataformas que for usar:
 ```
 CORE\Source\Wizards
@@ -129,5 +130,5 @@ CORE\Source\Wizards\templates
 ```
  2. Compilar e Instalar: **RESTDWWizards.bpl**
 
-## Erros de instalação
+## 6) Erros de instalação
 10. Se achou algum erro, provavelmente já foi resolvido e você encontra a solução [aqui](https://github.com/mobius1qwe/REST-DataWare/wiki/Problemas-Resolvidos).
