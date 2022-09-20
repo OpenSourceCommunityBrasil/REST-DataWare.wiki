@@ -2,7 +2,7 @@
 # Abaixo alguns problemas já detectados e a solução deles
 
 ### Específicos do Delphi 7
- - [Gerar .dcr]()
+ - [Gerar .dcr](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Gerar-.dcr)
 
 ### Problemas comuns com Atualização do componente:
 - (1.4.3) [Invalid Server Context](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Invalid-Server-Context)
