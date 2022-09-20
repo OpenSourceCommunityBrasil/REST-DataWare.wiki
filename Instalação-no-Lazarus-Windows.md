@@ -11,7 +11,9 @@ Link Sourceforge:
 ```
 https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 ```
-⚠ Se você não usa controle de versão, pode baixar os arquivos [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/releases/latest)
+⚠ Se você não usa controle de versão, pode baixar os arquivos abaixo:
+* [Última versão estável](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/releases/latest)
+* [Repositório](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/archive/refs/heads/master.zip)
 
 ## 1) Instalar o pacote Principal:
 Instale o pacote principal localizado em **CORE\Packages\Lazarus\restdatawarecomponents.lpk**
