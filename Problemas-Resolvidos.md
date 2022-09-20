@@ -1,6 +1,9 @@
 [Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> Problemas Resolvidos
 # Abaixo alguns problemas já detectados e a solução deles
 
+### Específicos do Delphi 7
+ - [Gerar .dcr]()
+
 ### Problemas comuns com Atualização do componente:
 - (1.4.3) [Invalid Server Context](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Invalid-Server-Context)
 - (1.4.3) [Property MultiCORE doesn't exist](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Property-MultiCORE-doesn't-exist)
