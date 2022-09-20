@@ -28,16 +28,16 @@ Instale o pacote principal localizado em **CORE\Packages\Lazarus\restdatawarecom
 Instale o pacote localizado na pasta **CORE\Packages\Lazarus\ShellTools\restdatawareshellservices.lpk**
 
 ## 4) (Opcional) Instalar o Driver DBWare:
-### Zeos:
+### 4.1) Zeos:
 1. Instale o ZeosDB através do OPM (Online Package Manager).
 2. Feito isso, abra o projeto do conector Zeos dentro de: **CORE\Packages\Lazarus\Drivers\zeos\restdwdriverzeos.lpk**
    - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
 
-### SQLDB:
+### 4.2) SQLDB:
 Instale o driver localizado em **CORE\Packages\Lazarus\Drivers\lazdriver\restdwlazdriver.lpk**
 - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
 
-### UniDAC:
+### 4.3) UniDAC:
  1. Instale o pacote UniDAC
  1. Instale o driver localizado em **CORE\Packages\Lazarus\Drivers\unidac\restdwdriverunidac.lpk**
     - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
