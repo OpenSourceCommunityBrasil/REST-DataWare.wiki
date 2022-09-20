@@ -1,7 +1,7 @@
 [Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Instalação](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o) \> [Delphi](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/DelphiInst) \> Outras Versões
 # Passos para a Instalação dos componentes do REST DataWare no Delphi (todas as versões):
 
-## Baixar o código fonte:
+## 1) Baixar o código fonte:
 1. Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. Copie o link e cole no TortoiseSVN, esses links já vão direcionar para a versão estável do código do componente:
 
 Link GitHub:
@@ -16,7 +16,7 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 * [Última versão estável](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/releases/latest)
 * [Repositório](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/archive/refs/heads/master.zip)
 
-## Configurar os paths de instalação:
+## 2) Configurar os paths de instalação:
 2. Abra sua IDE, vá no menu Tools > Options.
 3. Na próxima tela, navegue até Language > Delphi > Library
 4. Nesse próximo passo, você precisa repeti-lo para todas as plataformas em que for utilizar os componentes RDW, mas é bem simples. Vamos fazer um exemplo com a plataforma Windows 32-bit:
@@ -46,14 +46,14 @@ CORE\Source\Plugins\SQLEditor
 6. Feito isso, clique em OK, repita esse passo 5 para todas as plataformas que você for utilizar os componentes REST DataWare, depois clique em Save.
 7. Reinicie a IDE.
 
-## Instalação dos pacotes:
+## 3) Instalação dos pacotes:
 8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
 9. Ao abrir o grupo do projeto, instale na ordem:
-### Núcleo do componente Obrigatório
+### 3.1) Núcleo do componente Obrigatório
    1. Compilar somente: **RESTDWCore.bpl**
    2. Compilar e Instalar: **RESTDWCoreDesign.bpl**
 
-## Motor de dados Obrigatório (Escolha o que for usar)
+### 3.2) Motor de dados Obrigatório (Escolha o que for usar)
 ### Indy
  1. Adicionar o Libpath do motor Indy para todas as plataformas que for usar:
 ```
@@ -79,7 +79,7 @@ ICS\Source\Extras
  3. Compilar somente: **RESTDWSocketICS.bpl**
  4. Compilar e Instalar: **RESTDWSocketICSDesign.bpl**
 
-### (Opcional) CGI
+### 3.3) (Opcional) CGI
  1. Adicionar libPath do CGI para todas as plataformas que for usar:
 ```
 CORE\Source\ShellTools
@@ -87,7 +87,7 @@ CORE\Source\ShellTools
  2. Compilar Somente: **RESTDWShellServices.bpl**
  3. Compilar e Instalar: **RESTDWShellServicesDesign.bpl**
 
-### (Opcional) Driver DBWare. Somente o que for utilizar 
+### 3.4) (Opcional) Driver DBWare. Somente o que for utilizar 
  1. Adicionar o LibPath dos DBWares para todas as plataformas que for usar:
 ```
 CORE\Source\Database_Drivers
@@ -97,7 +97,7 @@ CORE\Source\Database_Drivers
   * Zeos: Compilar e Instalar: **RESTDWDriverZEOS.bpl**
   * UniDAC: Compilar e Instalar: **RESTDWDriverUNIDAC.bpl**
 
-### (Opcional) Wizards
+### 3.5) (Opcional) Wizards
  1. Adicionar LibPath dos Wizards para todas as plataformas que for usar:
 ```
 CORE\Source\Wizards
@@ -105,7 +105,7 @@ CORE\Source\Wizards\templates
 ```
  2. Compilar e Instalar: **RESTDWWizards.bpl**
 
-## Confirmação
+## 4) Confirmação
 10. Após instalar, as seguintes mensagens irão aparecer na tela, confirmando que tá tudo certo:
 <br>![Imagem2](https://user-images.githubusercontent.com/26689802/161484105-ac19d971-595f-4607-8da9-7cedfeb4dd16.png)
 ![Imagem3](https://user-images.githubusercontent.com/26689802/161484112-4dddcb75-b815-4a5c-9204-f83a6b101adb.png)
