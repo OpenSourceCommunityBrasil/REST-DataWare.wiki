@@ -12,7 +12,9 @@ Link Sourceforge:
 ```
 https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 ```
-⚠ Se você não usa controle de versão, pode baixar os arquivos [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/releases/latest)
+⚠ Se você não usa controle de versão, pode baixar os arquivos abaixo:
+* [Última versão estável](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/releases/latest)
+* [Repositório](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/archive/refs/heads/master.zip)
 
 ### Remover a versão anterior do Indy
 2. Abra o Delphi 7 e na opção Component > Install Packages procure pelo Indy como mostra na imagem e, em seguida, clique em Remove: 
