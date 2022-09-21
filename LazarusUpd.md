@@ -1,3 +1,4 @@
+[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Atualização](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Atualiza%C3%A7%C3%A3o) \> Lazarus
 # Informações sobre Atualização dos componentes REST DataWare no Lazarus:
 
 # 1) Desinstalar os componentes do Lazarus ANTES de atualizar os fontes:
