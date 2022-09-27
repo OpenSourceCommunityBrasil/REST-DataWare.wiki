@@ -16,6 +16,18 @@ CORE\Source\ShellTools\Delphi
 ```
 CORE\Source\ShellTools
 ```
+
+### Versão <= 2.0.6 -> 2.0.7
+* libPath anterior:
+```
+CORE\Source\libs
+CORE\Source\libs\JSON
+```
+* libPath atual:
+```
+CORE\Source\utils
+CORE\Source\utils\JSON
+```
 ⚠ Se a sua versão não aparecer aqui, é bem provável que seu libpath já esteja correto.
 
 ## 3) Siga os passos de instalação descritos [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/DelphiInst)
