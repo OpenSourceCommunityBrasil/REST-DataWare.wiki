@@ -66,8 +66,8 @@ CORE\Source\Basic\Crypto
 CORE\Source\Basic\Dialogs
 CORE\Source\Basic\Mechanics
 CORE\Source\Consts
-CORE\Source\libs
-CORE\Source\libs\JSON
+CORE\Source\utils
+CORE\Source\utils\JSON
 CORE\Source\Plugins\DMDados
 CORE\Source\Plugins\JSONViewer
 CORE\Source\Plugins\Memdataset
