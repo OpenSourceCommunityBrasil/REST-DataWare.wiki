@@ -93,7 +93,7 @@ CORE\Source\ShellTools
 CORE\Source\Database_Drivers
 ```
  2. Instalar o driver de acordo com o componente que for utilizar para DBWare:
-  * FireDAC: Compilar e Instalar: **RESTDWDriverFD.bpl**
+  * FireDAC: Compilar e Instalar: **RESTDWDriverFireDAC.bpl**
   * Zeos: Compilar e Instalar: **RESTDWDriverZEOS.bpl**
   * UniDAC: Compilar e Instalar: **RESTDWDriverUNIDAC.bpl**
 
