@@ -74,24 +74,25 @@ CORE\Source\Plugins\Memdataset
 CORE\Source\Plugins\SQLEditor
 ```
 ## 5) Instalação dos pacotes:
-8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
-9. Ao abrir o grupo do projeto, instale na ordem:
+ Os pacotes estão na pasta `CORE\Packages\Delphi`
 ### 5.1) Núcleo do componente Obrigatório
-   1. Compilar somente: **RESTDWCore.bpl**
-   2. Compilar e Instalar: **RESTDWCoreDesign.bpl**
+   1. Compilar somente: **RESTDWCore.dpk**
+   2. Compilar e Instalar: **RESTDWCoreDesign.dpk**
 
 ### 5.2) Motor de dados Obrigatório (Escolha o que for usar)
+  Os pacotes estão na pasta `CORE\Packages\Delphi\Connectors`
 ### Indy
  1. Adicionar o Libpath do motor Indy para todas as plataformas que for usar:
 ```
 CORE\Source\Sockets\Indy
 ```
- 1. Compilar somente: **RESTDWSocketIndy.bpl**
- 1. Compilar e Instalar: **RESTDWSocketIndyDesign.bpl**
+ 2. Abra os pacotes localizados na pasta `CORE\Packages\Delphi\Connectors\Indy`
+ 3. Compilar somente: **RESTDWSocketIndy.dpk**
+ 4. Compilar e Instalar: **RESTDWSocketIndyDesign.dpk**
 
 ### (2.1) ICS
  1. Baixar e instalar o pacote seguindo as instruções aqui: http://wiki.overbyte.eu/wiki/index.php/ICS_Download
- 1. Adicionar os libpaths abaixo para todas as plataformas que for usar:
+ 2. Adicionar os libpaths abaixo para todas as plataformas que for usar:
 * RDW:
 ```
 CORE\Source\Sockets\Ics
@@ -102,25 +103,28 @@ CORE\Source\Sockets\Ics
 ICS\Source
 ICS\Source\Extras
 ```
- 3. Compilar somente: **RESTDWSocketICS.bpl**
- 4. Compilar e Instalar: **RESTDWSocketICSDesign.bpl**
+ 3. Abra os pacotes localizados na pasta `CORE\Packages\Delphi\Connectors\Ics`
+ 4. Compilar somente: **RESTDWSocketICS.dpk**
+ 5. Compilar e Instalar: **RESTDWSocketICSDesign.dpk**
 
 ### 5.3) (Opcional) CGI
  1. Adicionar libPath do CGI para todas as plataformas que for usar:
 ```
 CORE\Source\ShellTools
 ```
- 2. Compilar Somente: **RESTDWShellServices.bpl**
- 3. Compilar e Instalar: **RESTDWShellServicesDesign.bpl**
+ 3. Abra os pacotes localizados na pasta `CORE\Packages\Delphi\ShellTools`
+ 2. Compilar Somente: **RESTDWShellServices.dpk**
+ 3. Compilar e Instalar: **RESTDWShellServicesDesign.dpk**
 
 ### 5.4) (Opcional) Driver DBWare. Somente o que for utilizar 
  1. Adicionar o LibPath dos DBWares para todas as plataformas que for usar:
 ```
 CORE\Source\Database_Drivers
 ```
+ 1. Abra os pacotes localizados na pasta `CORE\Packages\Delphi\Drivers`
  2. Instalar o driver de acordo com o componente que for utilizar para DBWare:
-  * Zeos: Compilar e Instalar: **RESTDWDriverZEOS.bpl**
-  * UniDAC: Compilar e Instalar: **RESTDWDriverUNIDAC.bpl**
+  * Zeos: Compilar e Instalar: **RESTDWDriverZEOS.dpk**
+  * UniDAC: Compilar e Instalar: **RESTDWDriverUNIDAC.dpk**
 
 ### 5.5) (Opcional) Wizards
  1. Adicionar LibPath dos Wizards para todas as plataformas que for usar:
@@ -128,7 +132,8 @@ CORE\Source\Database_Drivers
 CORE\Source\Wizards
 CORE\Source\Wizards\templates
 ```
- 2. Compilar e Instalar: **RESTDWWizards.bpl**
+ 2. Abra os pacotes localizados na pasta `CORE\Packages\Delphi\Wizards`
+ 3. Compilar e Instalar: **RESTDWWizards.dpk**
 
 ## 6) Erros de instalação
 10. Se achou algum erro, provavelmente já foi resolvido e você encontra a solução [aqui](https://github.com/mobius1qwe/REST-DataWare/wiki/Problemas-Resolvidos).
