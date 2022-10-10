@@ -60,6 +60,7 @@ CORE\Source\Plugins\SQLEditor
 CORE\Source\Sockets\Indy
 ```
  1. Compilar somente: **RESTDWSocketIndy.bpl**
+ 1. Vai pedir pra incluir 3 arquivos do Indy, só clicar OK e continuar a instalação.
  1. Compilar e Instalar: **RESTDWSocketIndyDesign.bpl**
 
 ### (2.1) ICS
