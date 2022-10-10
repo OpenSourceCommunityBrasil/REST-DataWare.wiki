@@ -74,13 +74,12 @@ CORE\Source\Plugins\Memdataset
 CORE\Source\Plugins\SQLEditor
 ```
 ## 5) Instalação dos pacotes:
- Os pacotes estão na pasta `CORE\Packages\Delphi`
 ### 5.1) Núcleo do componente Obrigatório
-   1. Compilar somente: **RESTDWCore.dpk**
-   2. Compilar e Instalar: **RESTDWCoreDesign.dpk**
+ 1. Abra os pacotes localizados na pasta `CORE\Packages\Delphi`
+ 1. Compilar somente: **RESTDWCore.dpk**
+ 2. Compilar e Instalar: **RESTDWCoreDesign.dpk**
 
 ### 5.2) Motor de dados Obrigatório (Escolha o que for usar)
-  Os pacotes estão na pasta `CORE\Packages\Delphi\Connectors`
 ### Indy
  1. Adicionar o Libpath do motor Indy para todas as plataformas que for usar:
 ```
