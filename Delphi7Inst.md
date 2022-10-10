@@ -96,7 +96,8 @@ CORE\Source\Sockets\Indy
 ```
  2. Abra os pacotes localizados na pasta `CORE\Packages\Delphi\Connectors\Indy`
  3. Compilar somente: **RESTDWSocketIndy.dpk**
- 4. Compilar e Instalar: **RESTDWSocketIndyDesign.dpk**
+ 4. Vai pedir pra adicionar 3 pacotes do Indy, basta clicar OK que irá continuar.
+ 5. Compilar e Instalar: **RESTDWSocketIndyDesign.dpk**
 
 ### (2.1) ICS
  1. Baixar e instalar o pacote seguindo as instruções aqui: http://wiki.overbyte.eu/wiki/index.php/ICS_Download
