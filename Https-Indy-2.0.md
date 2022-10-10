@@ -66,7 +66,7 @@ openssl pkcs12 -in certificado.pfx -nokeys -out cert.crt
   SSLVersions := [sslvTLSv1_2];
 ```
 
-5.2 Com as DLLs disponíveis em **CORE\Extras** extraia os arquivos `ssleay32.dll` e `libeay32.dll` de acordo com os bits pras pasta do executável do servidor:
+5.2 Com as DLLs disponíveis em **CORE\Extras** extraia os arquivos `ssleay32.dll` e `libeay32.dll` de acordo com os bits para a pasta do executável do servidor:
 ```
 32 bits
 arquivo: openssl-1.0.2u-win32.zip
