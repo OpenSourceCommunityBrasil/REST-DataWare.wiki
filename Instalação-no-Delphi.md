@@ -65,7 +65,7 @@ CORE\Source\Sockets\Indy
 
 ### (2.1) ICS
  1. Baixar e instalar o pacote seguindo as instruções aqui: http://wiki.overbyte.eu/wiki/index.php/ICS_Download
- 1. Adicionar os libpaths do ICS para todas as plataformas que for usar:
+ 2. Adicionar os libpaths do ICS para todas as plataformas que for usar:
 
 * RDW:
 ```
@@ -78,6 +78,7 @@ ICS\Source
 ICS\Source\Extras
 ```
  3. Compilar somente: **RESTDWSocketICS.bpl**
+ 4. Vai pedir pra adicionar 2 dependências do ICS, só clicar em OK e aguardar terminar de compilar.
  4. Compilar e Instalar: **RESTDWSocketICSDesign.bpl**
 
 ### 3.3) (Opcional) CGI
