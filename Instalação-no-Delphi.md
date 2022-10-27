@@ -49,68 +49,84 @@ CORE\Source\Plugins\SQLEditor
 ## 3) Instalação dos pacotes:
 8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
 9. Ao abrir o grupo do projeto, instale na ordem:
-### 3.1) Núcleo do componente Obrigatório
-   1. Compilar somente: **RESTDWCore.bpl**
-   2. Compilar e Instalar: **RESTDWCoreDesign.bpl**
+<details>
+  <summary><h3>3.1) Núcleo do componente Obrigatório</h3></summary>
+   <ol>
+     <li>Compilar somente: <b>RESTDWCore.bpl</b></li>
+     <li>Compilar e Instalar: <b>RESTDWCoreDesign.bpl</b></li>
+   </ol>
+</details>
 
-### 3.2) Motor de dados Obrigatório (Escolha o que for usar)
-### Indy
- 1. Adicionar o Libpath do motor Indy para todas as plataformas que for usar:
-```
+<h2>3.2) Motor de dados Obrigatório (Escolha o que for usar)</h2>
+
+<details>
+  <summary><h3>3.2.1) Indy</h3></summary>
+  <ol>
+    <li>Adicionar o Libpath do motor Indy para todas as plataformas que for usar: </li>
+<pre>
 CORE\Source\Sockets\Indy
-```
- 1. Compilar somente: **RESTDWSocketIndy.bpl**
- 1. Vai pedir pra incluir 3 arquivos do Indy, só clicar OK e continuar a instalação.
- 1. Compilar e Instalar: **RESTDWSocketIndyDesign.bpl**
+</pre>
+    <li>Compilar somente: <b>RESTDWSocketIndy.bpl</b></li>
+    <li>Vai pedir pra incluir 3 arquivos do Indy, só clicar OK e continuar a instalação. </li>
+    <li>Compilar e Instalar: <b>RESTDWSocketIndyDesign.bpl</b></li>
+</ol>
+</details>
 
-### (2.1) ICS
- 1. Baixar e instalar o pacote seguindo as instruções aqui: http://wiki.overbyte.eu/wiki/index.php/ICS_Download
- 2. Adicionar os libpaths do ICS para todas as plataformas que for usar:
-
+<details>
+  <summary><h3>3.2.2) ICS (v2.1+)</h3></summary>
+  <ol>
+    <li>Baixar e instalar o pacote seguindo as instruções aqui: <a href="http://wiki.overbyte.eu/wiki/index.php/ICS_Download">Download ICS</a></li>
+    <li>Adicionar os libpaths do ICS para todas as plataformas que for usar:</li>
 * RDW:
-```
+<pre>
 CORE\Source\Sockets\Ics
-```
-
+</pre>
 * ICS:
-```
+<pre>
 ICS\Source
 ICS\Source\Extras
-```
- 3. Compilar somente: **RESTDWSocketICS.bpl**
- 4. Vai pedir pra adicionar 2 dependências do ICS, só clicar em OK e aguardar terminar de compilar.
- 4. Compilar e Instalar: **RESTDWSocketICSDesign.bpl**
+</pre>
+ <li>Compilar somente: <b>RESTDWSocketICS.bpl</b></li>
+ <li>Vai pedir pra adicionar 2 dependências do ICS, só clicar em OK e aguardar terminar de compilar.</li>
+ <li>Compilar e Instalar: <b>RESTDWSocketICSDesign.bpl</b></li>
+</ol>
+</details>
 
-### 3.3) (Opcional) CGI
- 1. Adicionar libPath do CGI para todas as plataformas que for usar:
-```
+<h2>3.3) Recursos Opcionais</h2>
+<details>
+  <summary><h3>3.3.1) CGI</h3></summary>
+  <ol>
+  <li>Adicionar libPath do CGI para todas as plataformas que for usar:
+<pre>
 CORE\Source\ShellTools
-```
- 2. Compilar Somente: **RESTDWShellServices.bpl**
- 3. Compilar e Instalar: **RESTDWShellServicesDesign.bpl**
-
-### 3.4) (Opcional) Driver DBWare. Somente o que for utilizar 
- 1. Adicionar o LibPath dos DBWares para todas as plataformas que for usar:
-```
+</pre>
+ <li>Compilar Somente: <b>RESTDWShellServices.bpl</b></li>
+ <li>Compilar e Instalar: <b>RESTDWShellServicesDesign.bpl</b></li>
+</ol></details><details>
+<summary><h3>3.3.2) Driver DBWare. Instale Somente o que for utilizar</h3></summary>
+ <ol>
+  <li>Adicionar o LibPath dos DBWares para todas as plataformas que for usar:</li>
+<pre>
 CORE\Source\Database_Drivers
-```
- 2. Instalar o driver de acordo com o componente que for utilizar para DBWare:
-  * FireDAC: Compilar e Instalar: **RESTDWDriverFireDAC.bpl**
-  * Zeos: Compilar e Instalar: **RESTDWDriverZEOS.bpl**
-  * UniDAC: Compilar e Instalar: **RESTDWDriverUNIDAC.bpl**
-
-### 3.5) (Opcional) Wizards
- 1. Adicionar LibPath dos Wizards para todas as plataformas que for usar:
-```
+</pre>
+ </li>Instalar o driver de acordo com o componente que for utilizar para DBWare:</li>
+  * FireDAC: Compilar e Instalar: <b>RESTDWDriverFireDAC.bpl</b>
+  * Zeos: Compilar e Instalar: <b>RESTDWDriverZEOS.bpl</b>
+  * UniDAC: Compilar e Instalar: <b>RESTDWDriverUNIDAC.bpl</b>
+</ol></details>
+<details>
+<summary><h3>3.3.3) Wizards</h3></summary>
+<ol>
+  <li>Adicionar LibPath dos Wizards para todas as plataformas que for usar:</li>
+  <pre>
 CORE\Source\Wizards
 CORE\Source\Wizards\templates
-```
- 2. Compilar e Instalar: **RESTDWWizards.bpl**
-
-## 4) Confirmação
-10. Após instalar, as seguintes mensagens irão aparecer na tela, confirmando que tá tudo certo:
-<br>![Imagem2](https://user-images.githubusercontent.com/26689802/161484105-ac19d971-595f-4607-8da9-7cedfeb4dd16.png)
-![Imagem3](https://user-images.githubusercontent.com/26689802/161484112-4dddcb75-b815-4a5c-9204-f83a6b101adb.png)
-
-11. Agora basta fechar tudo, não precisa salvar, reinicie a IDE e você está pronto para utilizar o RDW nas suas aplicações!
-12. Se achou algum erro, provavelmente já foi resolvido e você encontra a solução [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos).
+  </pre>
+  <li>Compilar e Instalar: <b>RESTDWWizards.bpl</b></li>
+</ol></details>
+<h2>4) Confirmação</h2>
+<ol start="10"><li>Após instalar, as seguintes mensagens irão aparecer na tela, confirmando que tá tudo certo:</li>
+<img alt="Imagem2" src="https://user-images.githubusercontent.com/26689802/161484105-ac19d971-595f-4607-8da9-7cedfeb4dd16.png" />
+<img alt="Imagem3" src="https://user-images.githubusercontent.com/26689802/161484112-4dddcb75-b815-4a5c-9204-f83a6b101adb.png" />
+<li>Agora basta fechar tudo, não precisa salvar, reinicie a IDE e você está pronto para utilizar o RDW nas suas aplicações!</li>
+<li>Se achou algum erro, provavelmente já foi resolvido e você encontra a solução <a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos">aqui</a></li>
