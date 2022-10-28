@@ -1,4 +1,8 @@
 [Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Instalação](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o) \> [Delphi](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/DelphiInst) \> Delphi 7
+
+# ⚠ Atenção ⚠
+ Esses passos são para uma instalação limpa do componente, se você possui uma versão anterior, siga os passos de [Atualização](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Delphi) antes!
+
 # Passos para a Instalação dos componentes do REST DataWare no Delphi 7:
 
 ## 1) Baixe o código-fonte
