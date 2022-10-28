@@ -2,6 +2,6 @@
 # Informações sobre instalação dos componentes REST DataWare no Lazarus:
 ### Utilize o menu ao lado para navegar até a versão do sistema operacional desejado ou clique nos links abaixo:
 
-* OPM
+* [OPM - Online Package Manager]()
 * Linux - Instalação Manual
 * [Windows - Instalação Manual](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o-no-Lazarus-Windows)
