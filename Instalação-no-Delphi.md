@@ -73,7 +73,7 @@ CORE\Source\Sockets\Indy
 </details>
 
 <details>
-  <summary><h3>3.2.2) ICS (v2.1+)</h3></summary>
+  <summary><h3>3.2.2) ICS (SOMENTE v2.1+)</h3></summary>
   <ol>
     <li>Baixar e instalar o pacote seguindo as instruções aqui: <a href="http://wiki.overbyte.eu/wiki/index.php/ICS_Download">Download ICS</a></li>
     <li>Adicionar os libpaths do ICS para todas as plataformas que for usar:</li>
@@ -102,18 +102,29 @@ CORE\Source\ShellTools
 </pre>
  <li>Compilar Somente: <b>RESTDWShellServices.bpl</b></li>
  <li>Compilar e Instalar: <b>RESTDWShellServicesDesign.bpl</b></li>
-</ol></details><details>
+</ol></details>
+
+<details>
 <summary><h3>3.3.2) Driver DBWare. Instale Somente o que for utilizar</h3></summary>
  <ol>
   <li>Adicionar o LibPath dos DBWares para todas as plataformas que for usar:</li>
 <pre>
 CORE\Source\Database_Drivers
 </pre>
- </li>Instalar o driver de acordo com o componente que for utilizar para DBWare:</li>
-  * FireDAC: Compilar e Instalar: <b>RESTDWDriverFireDAC.bpl</b>
-  * Zeos: Compilar e Instalar: <b>RESTDWDriverZEOS.bpl</b>
-  * UniDAC: Compilar e Instalar: <b>RESTDWDriverUNIDAC.bpl</b>
-</ol></details>
+</ol>
+  <h3>Instalar o driver de acordo com o componente que for utilizar para DBWare:</h3>
+  <details>
+  <summary>FireDAC:</summary>
+   <ol><li>Compilar e Instalar: <b>RESTDWDriverFireDAC.bpl</b></li></ol>
+</details><details>
+  <summary>UniDAC:</summary>
+   <ol><li>Compilar e Instalar: <b>RESTDWDriverUNIDAC.bpl</b></li></ol>
+</details><details>
+  <summary>Zeos:</summary>
+   <ol><li>Compilar e Instalar: <b>RESTDWDriverZEOS.bpl</b></li></ol>
+</details>
+</details>
+
 <details>
 <summary><h3>3.3.3) Wizards</h3></summary>
 <ol>
