@@ -73,7 +73,7 @@ CORE\Source\Sockets\Indy
 </details>
 
 <details>
-  <summary><h3>3.2.2) ICS (SOMENTE v2.1+)</h3></summary>
+  <summary><h3>3.2.2) ICS (⚠SOMENTE v2.1+)</h3></summary>
   <ol>
     <li>Baixar e instalar o pacote seguindo as instruções aqui: <a href="http://wiki.overbyte.eu/wiki/index.php/ICS_Download">Download ICS</a></li>
     <li>Adicionar os libpaths do ICS para todas as plataformas que for usar:</li>
