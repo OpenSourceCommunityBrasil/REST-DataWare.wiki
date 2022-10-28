@@ -137,8 +137,6 @@ CORE\Source\Wizards\templates
   <li>Compilar e Instalar: <b>RESTDWWizards.bpl</b> (10)</li>
 </ol></details>
 <h2>4) Confirmação</h2>
-<ol start="10"><li>Após instalar, as seguintes mensagens irão aparecer na tela, confirmando que tá tudo certo:</li>
-<img alt="Imagem2" src="https://user-images.githubusercontent.com/26689802/161484105-ac19d971-595f-4607-8da9-7cedfeb4dd16.png" />
-<img alt="Imagem3" src="https://user-images.githubusercontent.com/26689802/161484112-4dddcb75-b815-4a5c-9204-f83a6b101adb.png" />
+<ol start="10">
 <li>Agora basta fechar tudo, não precisa salvar, reinicie a IDE e você está pronto para utilizar o RDW nas suas aplicações!</li>
 <li>Se achou algum erro, provavelmente já foi resolvido e você encontra a solução <a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos">aqui</a></li>
