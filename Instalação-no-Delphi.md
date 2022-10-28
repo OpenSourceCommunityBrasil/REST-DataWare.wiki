@@ -52,13 +52,10 @@ CORE\Source\Plugins\SQLEditor
 ## 3) Instalação dos pacotes:
 8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
 9. Ao abrir o grupo do projeto, instale na ordem:
-<details>
-  <summary><h3>3.1) Núcleo do componente Obrigatório</h3></summary>
-   <ol>
-     <li>Compilar somente: <b>RESTDWCore.bpl</b></li>
-     <li>Compilar e Instalar: <b>RESTDWCoreDesign.bpl</b></li>
-   </ol>
-</details>
+
+### 3.1) Núcleo do componente Obrigatório
+ 1. Compilar somente: **RESTDWCore.bpl**
+ 2. Compilar e Instalar: **RESTDWCoreDesign.bpl**
 
 <h2>3.2) Motor de dados Obrigatório (Escolha o que for usar)</h2>
 
@@ -108,14 +105,14 @@ CORE\Source\ShellTools
 </ol></details>
 
 <details>
-<summary><h3>3.3.2) Driver DBWare. Instale Somente o que for utilizar</h3></summary>
+<summary><h3>3.3.2) Driver DBWare.</h3></summary>
  <ol>
   <li>Adicionar o LibPath dos DBWares para todas as plataformas que for usar:</li>
 <pre>
 CORE\Source\Database_Drivers
 </pre>
 </ol>
-  <h3>Instalar o driver de acordo com o componente que for utilizar para DBWare:</h3>
+  <h3>Instalar o driver de acordo com o componente que for utilizar:</h3>
   <details>
   <summary>FireDAC:</summary>
    <ol><li>Compilar e Instalar: <b>RESTDWDriverFireDAC.bpl</b></li></ol>
@@ -132,10 +129,10 @@ CORE\Source\Database_Drivers
 <summary><h3>3.3.3) Wizards</h3></summary>
 <ol>
   <li>Adicionar LibPath dos Wizards para todas as plataformas que for usar:</li>
-  <pre>
+<pre>
 CORE\Source\Wizards
 CORE\Source\Wizards\templates
-  </pre>
+</pre>
   <li>Compilar e Instalar: <b>RESTDWWizards.bpl</b></li>
 </ol></details>
 <h2>4) Confirmação</h2>
