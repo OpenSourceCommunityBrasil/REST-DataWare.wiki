@@ -51,11 +51,12 @@ CORE\Source\Plugins\SQLEditor
 
 ## 3) Instalação dos pacotes:
 8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
+<br>![image](https://user-images.githubusercontent.com/26689802/198421039-d530bf6c-b9af-4be0-80fe-dd48a8f2724f.png)
 9. Ao abrir o grupo do projeto, instale na ordem:
 
 ### 3.1) Núcleo do componente Obrigatório
- 1. Compilar somente: **RESTDWCore.bpl**
- 2. Compilar e Instalar: **RESTDWCoreDesign.bpl**
+ 1. Compilar somente: **RESTDWCore.bpl** (1)
+ 2. Compilar e Instalar: **RESTDWCoreDesign.bpl** (3)
 
 <h2>3.2) Motor de dados Obrigatório (Escolha o que for usar)</h2>
 
@@ -66,9 +67,9 @@ CORE\Source\Plugins\SQLEditor
 <pre>
 CORE\Source\Sockets\Indy
 </pre>
-    <li>Compilar somente: <b>RESTDWSocketIndy.bpl</b></li>
+    <li>Compilar somente: <b>RESTDWSocketIndy.bpl</b> (3)</li>
     <li>Vai pedir pra incluir 3 arquivos do Indy, só clicar OK e continuar a instalação. </li>
-    <li>Compilar e Instalar: <b>RESTDWSocketIndyDesign.bpl</b></li>
+    <li>Compilar e Instalar: <b>RESTDWSocketIndyDesign.bpl</b> (6)</li>
 </ol>
 </details>
 
@@ -100,8 +101,8 @@ ICS\Source\Extras
 <pre>
 CORE\Source\ShellTools
 </pre>
- <li>Compilar Somente: <b>RESTDWShellServices.bpl</b></li>
- <li>Compilar e Instalar: <b>RESTDWShellServicesDesign.bpl</b></li>
+ <li>Compilar Somente: <b>RESTDWShellServices.bpl</b> (2)</li>
+ <li>Compilar e Instalar: <b>RESTDWShellServicesDesign.bpl</b> (5)</li>
 </ol></details>
 
 <details>
@@ -115,13 +116,13 @@ CORE\Source\Database_Drivers
   <h3>Instalar o driver de acordo com o componente que for utilizar:</h3>
   <details>
   <summary>FireDAC:</summary>
-   <ol><li>Compilar e Instalar: <b>RESTDWDriverFireDAC.bpl</b></li></ol>
+   <ol><li>Compilar e Instalar: <b>RESTDWDriverFireDAC.bpl</b> (7)</li></ol>
 </details><details>
   <summary>UniDAC:</summary>
-   <ol><li>Compilar e Instalar: <b>RESTDWDriverUNIDAC.bpl</b></li></ol>
+   <ol><li>Compilar e Instalar: <b>RESTDWDriverUNIDAC.bpl</b> (9)</li></ol>
 </details><details>
   <summary>Zeos:</summary>
-   <ol><li>Compilar e Instalar: <b>RESTDWDriverZEOS.bpl</b></li></ol>
+   <ol><li>Compilar e Instalar: <b>RESTDWDriverZEOS.bpl</b> (8)</li></ol>
 </details>
 </details>
 
@@ -133,7 +134,7 @@ CORE\Source\Database_Drivers
 CORE\Source\Wizards
 CORE\Source\Wizards\templates
 </pre>
-  <li>Compilar e Instalar: <b>RESTDWWizards.bpl</b></li>
+  <li>Compilar e Instalar: <b>RESTDWWizards.bpl</b> (10)</li>
 </ol></details>
 <h2>4) Confirmação</h2>
 <ol start="10"><li>Após instalar, as seguintes mensagens irão aparecer na tela, confirmando que tá tudo certo:</li>
