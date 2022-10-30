@@ -27,20 +27,24 @@ openssl pkcs12 -export -in cert.pem -inkey privkey.pem -out server.p12
 
 ⚠ Importante notar que os arquivos cert.pem e privkey.pem você encontra na pasta onde instalou o certbot em `certbot/archive/<seudominio>/`
 
+2.4 Instale o certificado gerado na máquina local, marcando a chave como exportável
+
 ## 3) Exportar o certificado para extrair os arquivos necessários
 
 3.1 Vá no certlm e procure seu certificado, botão direito nele > Todas as tarefas > exportar...
 
-3.2 Marque as opções sempre que disponíveis:
+3.2 Marque a opção de exportar a chave privada
+
+3.3 Marque as opções sempre que disponíveis:
 - [x] Inclua todos os certificados no caminho da certificação, se possível
 - [x] Exporte todas as propriedades estendidas
 - [x] Habilitar a privacidade do certificado
 
-3.3 Na tela de Senha, configure uma senha que pode ser igual ou diferente da utilizada para gerar seu certificado
+3.4 Na tela de Senha, configure uma senha que pode ser igual ou diferente da utilizada para gerar seu certificado
 
 ⚠ Essa senha será utilizada para que o indy seja capaz de conversar com o arquivo exportado
 
-3.4 Por último defina um local pra salvar seu arquivo .pfx exportado.
+3.5 Por último defina um local pra salvar seu arquivo .pfx exportado.
 
 ## 4) Converter seu certificado no formato que o Indy entenda:
 
