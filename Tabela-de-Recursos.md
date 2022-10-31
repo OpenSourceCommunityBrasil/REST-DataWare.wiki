@@ -206,11 +206,19 @@ N/A = Não se aplica <br>
   </tr>
   <tr>
     <td>AnyDAC</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">-</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">2.1.0</td>
+  </tr>
+  <tr>
+    <td>ApolloDB</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
+    <td align="center">2.1.0</td>
   </tr>
   <tr>
     <td>FireDAC</td>
@@ -230,11 +238,11 @@ N/A = Não se aplica <br>
   </tr>
   <tr>
     <td>MyDAC</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">🔴</td>
-    <td align="center">-</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">2.1.0</td>
   </tr>
   <tr>
     <td>UniDAC</td>
@@ -307,6 +315,14 @@ N/A = Não se aplica <br>
     <td align="center">🟡</td>
     <td align="center">🟡</td>
     <td align="center">2.0.0</td>
+  </tr>
+  <tr>
+    <td>WebPascal IDE Builder</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">-</td>
   </tr>
 </table>
 
