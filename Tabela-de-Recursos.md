@@ -293,14 +293,6 @@ N/A = Não se aplica <br>
     <td align="center">-</td>
   </tr>
   <tr>
-    <td>HTML Builder</td>
-    <td align="center">⚪</td>
-    <td align="center">⚪</td>
-    <td align="center">⚪</td>
-    <td align="center">⚪</td>
-    <td align="center">-</td>
-  </tr>
-  <tr>
     <td>IDE</td>
     <td align="center">🔴</td>
     <td align="center">🟢</td>
