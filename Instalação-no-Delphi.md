@@ -49,7 +49,7 @@ CORE\Source\Plugins\SQLEditor
 6. Feito isso, clique em OK, repita esse passo 5 para todas as plataformas que você for utilizar os componentes REST DataWare, depois clique em Save.
 7. Reinicie a IDE.
 
-## 3) Instalação dos pacotes:
+## 3) Instalação dos pacotes: ⚠ SIGA TODOS OS PASSOS OBRIGATÓRIOS!
 8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
 <br>![image](https://user-images.githubusercontent.com/26689802/198421039-d530bf6c-b9af-4be0-80fe-dd48a8f2724f.png)
 9. Ao abrir o grupo do projeto, instale na ordem:
