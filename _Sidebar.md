@@ -1,10 +1,10 @@
 # [Wiki](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki)
-## [Instalação](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o)
-  - [Delphi](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/DelphiInst)
-  - [Lazarus](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Lazarus)
 ## [Atualização](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Atualiza%C3%A7%C3%A3o)
   - [Delphi](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Delphi)
   - [Lazarus](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/LazarusUpd)
+## [Instalação](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o)
+  - [Delphi](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/DelphiInst)
+  - [Lazarus](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Lazarus)
 ### [Problemas Resolvidos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos)
 ## Informações Gerais sobre o componente
 * [Documentação](https://OpenSourceCommunityBrasil.github.io/REST-DataWare/index.html)
