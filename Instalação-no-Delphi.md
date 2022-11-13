@@ -56,7 +56,7 @@ CORE\Source\Plugins\SQLEditor
 
 ### 3.1) Núcleo do componente Obrigatório
  1. Compilar somente: **RESTDWCore.bpl** (1)
- 2. Compilar e Instalar: **RESTDWCoreDesign.bpl** (3)
+ 2. Compilar e Instalar: **RESTDWCoreDesign.bpl** (4)
 
 <h2>3.2) Motor de dados Obrigatório (Escolha o que for usar)</h2>
 
