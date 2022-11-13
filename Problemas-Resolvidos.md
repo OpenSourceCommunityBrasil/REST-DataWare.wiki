@@ -12,7 +12,7 @@
 - [Versão Community não deixa instalar o REST DataWare?](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Vers%C3%A3o-community-n%C3%A3o-deixa-instalar-o-REST-DataWare%3F)
 - (1.4.3) [Erro em TSynxxxx ou uDWAssets ou alguma unit dependente do Synopse](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Erro-em-uDWAssets)
 - (2.0+) [bds32.exe - Ponto de entrada não encontrado](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/bds32.exe---Ponto-de-entrada-n%C3%A3o-encontrado)
-- [Cannot Load Package "RESTDWCore". It Contains Unit "XXXXXX" which is Also contained in package "RestDatawareCORE".](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Cannot-Load-Package)
+- (2.0+) [Cannot Load Package "RESTDWCore". It Contains Unit "XXXXXX" which is Also contained in package "RestDatawareCORE".](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Cannot-Load-Package)
 
 ### Erros diversos durante o uso:
 - [HTTP/1.1 401 Unauthorized](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/erro-HTTP-401)
