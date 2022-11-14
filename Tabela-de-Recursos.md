@@ -69,6 +69,22 @@ N/A = Não se aplica <br>
     <td align="center">-</td>
   </tr>
   <tr>
+    <td>IPv6 Client</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">2.1.0</td>
+  </tr>
+  <tr>
+    <td>IPv6 Server</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">2.1.0</td>
+  </tr>
+  <tr>
     <td>RAD</td>
     <td align="center">🟡</td>
     <td align="center">🟡</td>
