@@ -42,3 +42,5 @@ CORE\Extras\indy10\trunk\Lib\System
 CORE\Extras\indy10\trunk\Lib\Core
 CORE\Extras\indy10\trunk\Lib\Protocols
 ```
+
+## 5) Agora só [continuar](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/DelphiInst) o processo de instalação
