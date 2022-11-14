@@ -63,6 +63,7 @@ CORE\Source\Plugins\SQLEditor
 <details>
   <summary><h3>3.2.1) Indy</h3></summary>
   <ol>
+    <li>Confira <a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o-do-Indy">aqui</a> se você precisa atualizar o Indy e como fazê-lo: </li>
     <li>Adicionar o Libpath do motor Indy para todas as plataformas que for usar: </li>
 <pre>
 CORE\Source\Sockets\Indy
