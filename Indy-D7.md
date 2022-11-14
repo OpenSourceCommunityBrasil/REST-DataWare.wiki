@@ -62,3 +62,5 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 \Lib\Core
 \Lib\Protocols
 ```
+
+## 4) Agora só [continuar](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/DelphiInst) o processo de instalação
