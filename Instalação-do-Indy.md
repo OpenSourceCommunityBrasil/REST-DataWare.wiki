@@ -11,7 +11,7 @@
 * Delphi 2009
 * Delphi 2010
 * Delphi XE
-* Delphi XE2
+* [Delphi XE2](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Indy-Xe2)
 * Delphi XE3
 * Delphi XE4
 * [Delphi XE5](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Indy-Xe5)
