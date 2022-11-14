@@ -4,6 +4,6 @@
 
 * [Delphi 7]()
 * [Delphi XE2]()
-* [Delphi XE5]()
+* [Delphi XE5](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Indy-Xe5)
 
 ⚠ Se a sua versão não aparecer na lista, provavelmente não precisa atualizar o Indy!
