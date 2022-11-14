@@ -23,24 +23,24 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 Abra o Delphi XE5 e na opção Component > Install Packages procure pelo Indy como mostra na imagem e, em seguida, clique em Remove em cada um deles: 
 <br>![image](https://user-images.githubusercontent.com/26689802/201775401-9625946d-2f7c-45c0-a8de-1121e9a3f833.png)
 
-## 3) Instalar a nova versão do Indy:
-<br>3.1. Abra o Delphi XE5 e agora vamos instalar o Indy10. Todos os arquivos estão no pacote localizado em `CORE\Extras\indy10\trunk\Lib\Indy190.groupproj`, que você descompactou. **É de extrema importância Seguir a ordem dos passos**.
-
-<br>3.3. ⚠ Mude o Target Platforms para Win32 se caso pra você aparecer IndyXXXX190.so!
-<br>3.4. Após abrir instale na ordem:
-
-<br>3.4.1 Compilar somente: **IndySystem190.bpl**
-<br>3.4.2 Compilar somente: **IndyCore190.bpl**
-<br>3.4.3 Compilar somente: **IndyProtocols190.bpl**
-<br>3.4.4 Compilar e Instalar: **dclIndyCore190.bpl**
-<br>3.4.5 Compilar e Instalar: **dclIndyProtocols.bpl**
-
-## 4) Definindo LibraryPath do Indy
+## 3) Definindo LibraryPath do Indy
 Agora precisamos adicionar ao **LibraryPath** (Tools > Environment Options > Library) o caminho das pastas que serão usadas no processo:
 ```
 CORE\Extras\indy10\trunk\Lib\System
 CORE\Extras\indy10\trunk\Lib\Core
 CORE\Extras\indy10\trunk\Lib\Protocols
 ```
+
+## 4) Instalar a nova versão do Indy:
+<br>4.1. Abra o Delphi XE5 e agora vamos instalar o Indy10. Todos os arquivos estão no pacote localizado em `CORE\Extras\indy10\trunk\Lib\Indy190.groupproj`, que você descompactou. **É de extrema importância Seguir a ordem dos passos**.
+
+<br>4.2. ⚠ Mude o Target Platforms para Win32 se caso pra você aparecer IndyXXXX190.so!
+<br>4.3. Após abrir instale na ordem:
+
+4.3.1 Compilar somente: **IndySystem190.bpl**
+<br>4.3.2 Compilar somente: **IndyCore190.bpl**
+<br>4.3.3 Compilar somente: **IndyProtocols190.bpl**
+<br>4.3.4 Compilar e Instalar: **dclIndyCore190.bpl**
+<br>4.3.5 Compilar e Instalar: **dclIndyProtocols190.bpl**
 
 ## 5) Agora só [continuar](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/DelphiInst) o processo de instalação
