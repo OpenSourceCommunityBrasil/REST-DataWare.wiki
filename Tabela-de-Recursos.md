@@ -21,7 +21,7 @@ N/A = Não se aplica <br>
   </tr>
 </thead>
   <tr>
-    <td><a href="">API (JSON) Client</a></td>
+    <td>API (JSON) Client</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -29,7 +29,7 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
-    <td><a href="">API (JSON) Server</a></td>
+    <td><a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/API">API (JSON) Server</a></td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -37,7 +37,7 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
-    <td><a href="">API (Stream/bin) Client</a></td>
+    <td>API (Stream/bin) Client</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -45,7 +45,7 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
-    <td><a href="">API (Stream/bin) Server</a></td>
+    <td>API (Stream/bin) Server</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -61,7 +61,7 @@ N/A = Não se aplica <br>
     <td align="center">2.0.3</td>
   </tr>
   <tr>
-    <td><a href="">DBWare</a></td>
+    <td>DBWare</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -125,7 +125,7 @@ N/A = Não se aplica <br>
     <td align="center">-</td>
   </tr>
   <tr>
-    <td><a href="">URI Params</a></td>
+    <td>URI Params</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -142,7 +142,7 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
-    <td><a href="">WebPascal</a></td>
+    <td>WebPascal</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
