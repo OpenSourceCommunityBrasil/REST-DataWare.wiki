@@ -21,7 +21,7 @@ N/A = Não se aplica <br>
   </tr>
 </thead>
   <tr>
-    <td>API (JSON) Client</td>
+    <td><a href="">API (JSON) Client</a></td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -29,7 +29,7 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
-    <td>API (JSON) Server</td>
+    <td><a href="">API (JSON) Server</a></td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -37,7 +37,23 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
-    <td>Binary Request</td>
+    <td><a href="">API (Stream/bin) Client</a></td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
+  </tr>
+  <tr>
+    <td><a href="">API (Stream/bin) Server</a></td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Binary-Request">Binary Request</a></td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -45,7 +61,7 @@ N/A = Não se aplica <br>
     <td align="center">2.0.3</td>
   </tr>
   <tr>
-    <td>DBWare</td>
+    <td><a href="">DBWare</a></td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -53,7 +69,7 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
-    <td>FailOver</td>
+    <td><a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/FailOver">FailOver</a></td>
     <td align="center">🔵</td>
     <td align="center">🟢</td>
     <td align="center">🔵</td>
@@ -69,7 +85,7 @@ N/A = Não se aplica <br>
     <td align="center">-</td>
   </tr>
   <tr>
-    <td>IPv6 Client</td>
+    <td><a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/IPv6">IPv6 Client</a></td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -77,7 +93,7 @@ N/A = Não se aplica <br>
     <td align="center">2.1.0</td>
   </tr>
   <tr>
-    <td>IPv6 Server</td>
+    <td><a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/IPv6">IPv6 Server</a></td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -85,7 +101,7 @@ N/A = Não se aplica <br>
     <td align="center">2.1.0</td>
   </tr>
   <tr>
-    <td>RAD</td>
+    <td><a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/RAD">RAD</a></td>
     <td align="center">🟡</td>
     <td align="center">🟡</td>
     <td align="center">🟡</td>
@@ -109,7 +125,16 @@ N/A = Não se aplica <br>
     <td align="center">-</td>
   </tr>
   <tr>
-    <td>URI Params</td>
+    <td><a href="">URI Params</a></td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">2.0.0</td>
+  </tr>
+
+  <tr>
+    <td><a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/URL-Flex%C3%ADvel">URL Flexível</a></td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -117,7 +142,7 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
-    <td>WebPascal</td>
+    <td><a href="">WebPascal</a></td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
