@@ -9,7 +9,7 @@
 
 Link GitHub:
 ```
-https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/trunk
+https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git
 ```
 Link Sourceforge:
 ```
