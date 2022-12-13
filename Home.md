@@ -1,3 +1,4 @@
+View this page on other languages: [EN](https://translated.turbopages.org/proxy_u/pt-en.en.ebea9991-6398ae50-f0588005-74722d776562/https/github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) | [ES](https://translated.turbopages.org/proxy_u/pt-es.en.297355f7-6398ae1c-2822e0b4-74722d776562/https/github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) | [CN](https://translated.turbopages.org/proxy_u/pt-zh.en.ae32c55a-6398ae69-ecbfc1d6-74722d776562/https/github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki)
 # Bem-Vindo à Wiki dos componentes REST DataWare. 
 ### Utilize o menu ao lado para navegar ou utilize os links abaixo:
 
