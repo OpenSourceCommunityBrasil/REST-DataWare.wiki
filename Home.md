@@ -17,3 +17,4 @@ View this page on another language: [EN](https://translated.turbopages.org/proxy
 * [Links e Mídias Externas](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Links-e-M%C3%ADdias-Externas)
 * [Ferramentas Úteis](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Ferramentas-%C3%BAteis)
 * [Configurar HTTPS no RDW](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Configurar-HTTPS-no-RDW)
+* [Como Contribuir](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Como-Contribuir)
