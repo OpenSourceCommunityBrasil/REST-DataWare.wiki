@@ -22,4 +22,3 @@
  7) O PR só pode ser feito com a última versão dos fontes, se for feito baseado em versão antiga será desconsiderado.
  8) Precisa se atentar à versão que o PR está atendendo, se for uma alteração para correção de um erro da versão corrente, deverá ser feito no branch `master`, caso seja uma implementação nova que necessite de um novo versionamento, deverá ser feito no branch `dev`.
  9) Atente-se para a identação do código: procure manter o padrão atual de identação do código sempre.
- 10) 
