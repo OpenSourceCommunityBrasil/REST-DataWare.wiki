@@ -20,12 +20,22 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 * [Repositório](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/archive/refs/heads/master.zip)
 
 ## 2) Configurar os paths de instalação:
-2. Abra sua IDE, vá no menu Tools > Options.
-3. Na próxima tela, navegue até Language > Delphi > Library
-4. Nesse próximo passo, você precisa repeti-lo para todas as plataformas em que for utilizar os componentes RDW, mas é bem simples. Vamos fazer um exemplo com a plataforma Windows 32-bit:
-<br>![Imagem1](https://user-images.githubusercontent.com/26689802/161483825-2ab39aed-d928-4ad8-b89e-6fa704d6df97.png)
 
-5. Clique no local indicado pela seta e navegue através do ícone da pasta amarela até os seguintes diretórios dentro da pasta onde você baixou os arquivos do REST DataWare e adicione ao projeto pelo botão Add:
+<details>
+  <summary><h3>2.1) Delphi 7</h3></summary>
+<ol>
+<li> Abra sua IDE, vá no menu Tools > Environment Options > Library.
+<br> <img src="https://user-images.githubusercontent.com/26689802/208332264-6ca76b44-0a47-4eff-aa7f-f47cc42a83cf.png" /></li>
+</ol></details>
+<details>
+  <summary><h3>2.2) Demais Delphis</h3></summary>
+<ol>
+<li> Abra sua IDE, vá no menu Tools > Options.</li>
+<li> Na próxima tela, navegue até Language > Delphi > Library </li>
+<li> Nesse próximo passo, você precisa repeti-lo para todas as plataformas em que for utilizar os componentes RDW, mas é bem simples. Vamos fazer um exemplo com a plataforma Windows 32-bit:
+<br><img src="https://user-images.githubusercontent.com/26689802/161483825-2ab39aed-d928-4ad8-b89e-6fa704d6df97.png" /></li>
+<li> Clique no local indicado pela seta e navegue através do ícone da pasta amarela até os seguintes diretórios dentro da pasta onde você baixou os arquivos do REST DataWare e adicione ao projeto pelo botão Add: </li>
+</ol></details>
 
 * libPaths obrigatórios para a instalação:
 ```
@@ -46,8 +56,8 @@ CORE\Source\Plugins\JSONViewer
 CORE\Source\Plugins\Memdataset
 CORE\Source\Plugins\SQLEditor
 ```
-6. Feito isso, clique em OK, repita esse passo 5 para todas as plataformas que você for utilizar os componentes REST DataWare, depois clique em Save.
-7. Reinicie a IDE.
+1. Feito isso, clique em OK, repita esse passo 5 para todas as plataformas que você for utilizar os componentes REST DataWare, depois clique em Save.
+1. Reinicie a IDE.
 
 ## 3) Instalação dos pacotes: ⚠ SIGA TODOS OS PASSOS OBRIGATÓRIOS!
 8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
