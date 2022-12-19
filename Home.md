@@ -1,4 +1,7 @@
-View this page on another language: [enUS](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=pt-BR&_x_tr_pto=wapp) | [esES](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=pt-BR&_x_tr_pto=wapp) | [znCN](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=zh-CN&_x_tr_hl=pt-BR&_x_tr_pto=wapp) | [deDE](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=de&_x_tr_hl=pt-BR&_x_tr_pto=wapp)
+View this page on another language: 
+[de-DE](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=de&_x_tr_hl=pt-BR&_x_tr_pto=wapp) |
+[id-ID](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=id&_x_tr_hl=pt-BR&_x_tr_pto=wapp) |
+[en-US](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=pt-BR&_x_tr_pto=wapp) | [es-ES](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=pt-BR&_x_tr_pto=wapp) | [zn-CN](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=zh-CN&_x_tr_hl=pt-BR&_x_tr_pto=wapp)
 # Bem-Vindo à Wiki dos componentes REST DataWare. 
 ### Utilize o menu ao lado para navegar ou utilize os links abaixo:
 
