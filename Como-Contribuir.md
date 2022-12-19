@@ -14,11 +14,13 @@
 
 ### Contribuição com código
  1) Toda alteração de código precisa ser enviada através de Pull Request(PR). Caso o PR contenha mais de um commit, cada commit deverá ter comentário explicando o que foi alterado. O PR final deverá conter somente um resumo das alterações
- 2) As mensagens para o usuário final deverão ser em inglês e devidamente encapsuladas em constantes que ficarão na uRESTDWConsts
- 3) O código precisa ser em Object Pascal o mais simples possível que atenda tanto Delphis velhos como o 7 quanto Delphis mais novos e Lazarus
- 4) O código precisa ser testado em Delphi e Lazarus antes de enviar o PR com o ajuste.
- 5) Caso o PR corrija alguma tarefa (issue) basta informar no comentário do commit o número da issue com a palavra-chave Fixed, por exemplo: `Fixed #1`
- 6) Não existe PR para alterações na Wiki, os PRs são apenas para alterações no código-fonte da suíte de componentes.
- 7) O PR só pode ser feito com a última versão dos fontes, se for feito baseado em versão antiga será desconsiderado.
- 8) Precisa se atentar à versão que o PR está atendendo, se for uma alteração para correção de um erro da versão corrente, deverá ser feito no branch `master`, caso seja uma implementação nova que necessite de um novo versionamento, deverá ser feito no branch `dev`.
- 9) Atente-se para a identação do código: procure manter o padrão atual de identação do código sempre.
+ 2) Todas as mensagens, units, métodos, funções, enumerados, classes e nomes, exceto comentários, devem ser padronizados obrigatoriamente em inglês.
+ 3) As mensagens para o usuário final deverão ser em inglês e devidamente encapsuladas em constantes que ficarão na `uRESTDWConsts`
+ 4) O código precisa ser em Object Pascal o mais simples possível que atenda tanto Delphis velhos como o 7 quanto Delphis mais novos e Lazarus
+ 5) O código precisa ser testado em Delphi e Lazarus antes de enviar o PR com o ajuste.
+ 6) Caso o PR corrija alguma tarefa (issue) basta informar no comentário do commit o número da issue com a palavra-chave Fixed, por exemplo: `Fixed #1`
+ 7) Não existe PR para alterações na Wiki, os PRs são apenas para alterações no código-fonte da suíte de componentes.
+ 8) O PR só pode ser feito com a última versão dos fontes, se for feito baseado em versão antiga será desconsiderado.
+ 9) Precisa se atentar à versão que o PR está atendendo, se for uma alteração para correção de um erro da versão corrente, deverá ser feito no branch `master`, caso seja uma implementação nova que necessite de um novo versionamento, deverá ser feito no branch `dev`.
+ 10) Atente-se para a identação do código: procure manter o padrão atual de identação do código sempre.
+ 11) Qualquer nova unit precisa seguir o padrão `uRESTDW` + nome da unit, por exemplo, a unit teste ficaria `uRESTDWTest`, seguindo o padrão do item 2
