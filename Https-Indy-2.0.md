@@ -10,7 +10,7 @@
 ```bash
 openssl pkcs12 -in certificado.pfx -nocerts -out cert.key -nodes
 ```
-insira a senha definida por último quando solicitado.
+⚠ insira a senha definida por último quando solicitado.
 
 2.2 Agora entre com o comando abaixo para exportar a chave privada, inserindo a senha definida no passo 3.3 quando solicitado:
 ```bash
@@ -21,9 +21,9 @@ openssl pkcs12 -in certificado.pfx -nokeys -out cert.crt
 
 3.1 Com os arquivos exportados, você precisa configurar no seu IdServicePooler as seguintes propriedades:
 ```Delphi
-  SSLCertFile := 'caminho completo do arquivo cert.crt do passo 4.2';
-  SSLPrivateKeyFile := 'caminho completo do arquivo cert.key do passo 4.1';
-  SSLPrivateKeyPassword := 'senha gerada no passo 3.3';
+  SSLCertFile := 'caminho completo do arquivo cert.crt do passo 2.2';
+  SSLPrivateKeyFile := 'caminho completo do arquivo cert.key do passo 2.1';
+  SSLPrivateKeyPassword := 'senha gerada no passo 2.1';
   SSLMethod := sslvTLSv1_2;
   SSLVersions := [sslvTLSv1_2];
 ```
