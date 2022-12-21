@@ -2,7 +2,7 @@
 # Como gerar um Certificado Let's Encrypt?
 ## 1) Primeiro passo é gerar o certificado ou usar um certificado existente, nesse tutorial mostramos como fazer usando o Let's Encrypt gratuito:
 1.1 Instalar o certbot na máquina de destino:
-[https://dl.eff.org/certbot-beta-installer-win32.exe](https://dl.eff.org/certbot-beta-installer-win32.exe)
+[32bit](https://dl.eff.org/certbot-beta-installer-win32.exe) | [64bit](https://dl.eff.org/certbot-beta-installer-win_amd64.exe)
 
 1.2 gerar os arquivos .pem:
 roda o cmd em modo administrador e executa o comando:
