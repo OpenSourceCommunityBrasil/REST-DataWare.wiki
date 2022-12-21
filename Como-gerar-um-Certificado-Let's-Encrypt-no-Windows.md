@@ -45,6 +45,16 @@ openssl pkcs12 -export -in cert.pem -inkey privkey.pem -out server.p12
 
 3.5 Por último defina um local pra salvar seu arquivo .pfx exportado.
 
+# Atualizar o certificado após instalar:
+O certificado gerado é válido por 90 dias e precisará ser renovado, pra isso basta seguir os passos:
+
+1) Gere os arquivos .pem novos:
+rode o cmd em modo administrador e execute o comando:
+```bash
+certbot renew
+```
+⚠ siga as instruções do CMD informando o domínio (DNS) do seu certificado. Repita os passos 2 e 3 acima para converter o certificado .pem gerado em .p12 com senha e instalar esse novo certificado na máquina local
+
 # Problemas:
 
 1. não foi possível instalar o certbot
