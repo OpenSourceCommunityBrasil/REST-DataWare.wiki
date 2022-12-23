@@ -15,3 +15,8 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 - **GETMIMEType**: A função é agora uma class function da classe `TRESTDWMIMETypes` presente na unit `uRESTDWMIMETypes`.
 - **TRESTDWDriverFD**: todos os drivers foram renomeados e modificados, precisa remover o controle antigo e adicionar o novo no padrão RESTDW + componente DAC + Driver, por exemplo: `RESTDWFireDACDriver`, `RESTDWZeosDriver`.
 - **PoolerList**: Dependende do motor de dados agora, seria `RESTDWIdPoolerList` ou `RESTDWIcsPoolerList`.
+
+### Outras modificações
+- Limpeza interna dos fontes pra reduzir total de linhas.
+- Padronização de mensagens.
+- Otimizações de código para novos recursos.
