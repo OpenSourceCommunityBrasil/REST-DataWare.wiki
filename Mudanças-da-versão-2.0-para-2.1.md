@@ -5,7 +5,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 
 ### Novos recursos:
 - Novo Service Pooler: `RESTDWIcsServicePooler`.
-- Novos Drivers: `RESTDWFireDACDriver`, `RESTDWZeosDriver`, `RESTDWUniDACDriver`, `RESTDWAnyDACDriver`, `RESTDWInterbaseDriver`, `RESTDWApolloDBDriver`, `RESTDWMyDACDriver`.
+- Novos Drivers: `RESTDWFireDACDriver`, `RESTDWZeosDriver`, `RESTDWUniDACDriver`, `RESTDWAnyDACDriver`, `RESTDWInterbaseDriver`, `RESTDWApolloDBDriver`, `RESTDWMyDACDriver`, `RESTDWLazarusDriver.
 - Novos ícones para todos os itens.
 - Novo Memtable.
 - Novas units dedicadas pra binário e JSON.
