@@ -56,7 +56,7 @@ CORE\Source\Plugins\JSONViewer
 CORE\Source\Plugins\Memdataset
 CORE\Source\Plugins\SQLEditor
 ```
-1. Feito isso, clique em OK, repita esse passo 5 para todas as plataformas que você for utilizar os componentes REST DataWare, depois clique em Save.
+1. Feito isso, clique em OK, repita esse passo 2.2 para todas as plataformas que você for utilizar os componentes REST DataWare, depois clique em Save.
 1. Reinicie a IDE.
 
 ## 3) Instalação dos pacotes: ⚠ SIGA TODOS OS PASSOS OBRIGATÓRIOS!
