@@ -10,11 +10,13 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 - Novo Memtable.
 - Novas units dedicadas pra binário e JSON.
 - Novo PhysLink para FireDAC, conectando as queries FireDAC diretamente ao servidor RDW.
+- Nomes padronizados em todas as units do pacote, tanto Lazarus quanto Delphi
 
 ### Impactos em sistemas existentes:
 - **GETMIMEType**: A função é agora uma class function da classe `TRESTDWMIMETypes` presente na unit `uRESTDWMIMETypes`.
 - **TRESTDWDriverFD**: todos os drivers foram renomeados e modificados, precisa remover o controle antigo e adicionar o novo no padrão RESTDW + componente DAC + Driver, por exemplo: `RESTDWFireDACDriver`, `RESTDWZeosDriver`.
 - **PoolerList**: Dependende do motor de dados agora, seria `RESTDWIdPoolerList` ou `RESTDWIcsPoolerList`.
+- Lazarus precisa modificar as dependências no pacote para o novo padrão, o Lazarus é case-sensitive e todos os pacotes foram renomeados e padronizados. Com isso vai dar erro de dependência, só remover a dependência e adicionar o pacote com o nome certo.
 
 ### Outras modificações
 - Limpeza interna dos fontes pra reduzir total de linhas.
