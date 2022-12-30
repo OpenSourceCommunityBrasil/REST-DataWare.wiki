@@ -249,8 +249,8 @@ N/A = Não se aplica <br>
     <td>AnyDAC</td>
     <td align="center">🟡</td>
     <td align="center">🟡</td>
-    <td align="center">🟡</td>
-    <td align="center">🟡</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
     <td align="center">2.1.0</td>
   </tr>
   <tr>
@@ -270,6 +270,14 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
+    <td>InterBase</td>
+    <td align="center">🟡</td>
+    <td align="center">🟢</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
+    <td align="center">2.1.0</td>
+  </tr>
+  <tr>
     <td>LazSQL (Lazdriver)</td>
     <td align="center">N/A</td>
     <td align="center">N/A</td>
@@ -281,8 +289,8 @@ N/A = Não se aplica <br>
     <td>MyDAC</td>
     <td align="center">🟡</td>
     <td align="center">🟡</td>
-    <td align="center">🟡</td>
-    <td align="center">🟡</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
     <td align="center">2.1.0</td>
   </tr>
   <tr>
@@ -294,12 +302,20 @@ N/A = Não se aplica <br>
     <td align="center">2.0.5</td>
   </tr>
   <tr>
-    <td>Zeos</td>
+    <td>Zeos 7</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">2.0.3</td>
+  </tr>
+  <tr>
+    <td>Zeos 8</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟡</td>
+    <td align="center">🟡</td>
+    <td align="center">2.1.0</td>
   </tr>
   <tr>
     <th>ShellServices</th>
