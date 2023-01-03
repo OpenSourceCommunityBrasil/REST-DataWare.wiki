@@ -60,9 +60,9 @@ CORE\Source\Plugins\SQLEditor
 1. Reinicie a IDE.
 
 ## 3) Instalação dos pacotes: ⚠ SIGA TODOS OS PASSOS OBRIGATÓRIOS!
-8. Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
-<br>![image](https://user-images.githubusercontent.com/26689802/198421039-d530bf6c-b9af-4be0-80fe-dd48a8f2724f.png)
-9. Ao abrir o grupo do projeto, instale na ordem:
+ Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
+<br>![image](https://user-images.githubusercontent.com/26689802/198421039-d530bf6c-b9af-4be0-80fe-dd48a8f2724f.png)<br>
+ Ao abrir o grupo do projeto, instale na ordem:
 
 ### 3.1) Núcleo do componente Obrigatório
  1. Compilar somente: **RESTDWCore.bpl** (1)
@@ -148,7 +148,7 @@ CORE\Source\Wizards\templates
   <li>Compilar e Instalar: <b>RESTDWWizards.bpl</b> (10)</li>
 </ol></details>
 <h2>4) Confirmação</h2>
-<ol start="10"><li>Após instalar o mínimo necessário pra usar, vai ficar uma imagem parecida com isso aqui:</li>
+<ol><li>Após instalar o mínimo necessário pra usar, vai ficar uma imagem parecida com isso aqui:</li>
 <img src="https://user-images.githubusercontent.com/26689802/198422220-092c4eff-05dd-40e0-a387-c06786b0b445.png"/>
 <li>Agora basta fechar tudo, não precisa salvar, reinicie a IDE e você está pronto para utilizar o RDW nas suas aplicações!</li>
 <li>Se achou algum erro, provavelmente já foi resolvido e você encontra a solução <a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos">aqui</a></li>
