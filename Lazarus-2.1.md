@@ -1,4 +1,4 @@
-[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Instalação](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o) \> [Lazarus](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Lazarus) \> 2.0
+[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Instalação](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o) \> [Lazarus](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Lazarus) \> 2.1
 
 # ⚠Atenção!!⚠ Esses passos são para uma instalação limpa do componente!
  caso já possua uma versão instalada precisa seguir [esses passos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/LazarusUpd) para atualização antes de continuar aqui.
