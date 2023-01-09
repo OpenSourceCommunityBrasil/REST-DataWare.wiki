@@ -5,5 +5,5 @@
 * [OPM - Online Package Manager](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Lazarus-OPM)
 
 Instalação Manual:
-* [2.1](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Lazarus-2.1)
+* [2.1 (alpha)](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Lazarus-2.1)
 * [2.0](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o-no-Lazarus)
