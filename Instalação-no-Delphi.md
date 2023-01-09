@@ -84,26 +84,6 @@ CORE\Source\Sockets\Indy
 </ol>
 </details>
 
-<details>
-  <summary><h3>3.2.2) ICS (⚠SOMENTE v2.1+)</h3></summary>
-  <ol>
-    <li>Baixar e instalar o pacote seguindo as instruções aqui: <a href="http://wiki.overbyte.eu/wiki/index.php/ICS_Download">Download ICS</a></li>
-    <li>Adicionar os libpaths do ICS para todas as plataformas que for usar:</li>
-* RDW:
-<pre>
-CORE\Source\Sockets\Ics
-</pre>
-* ICS:
-<pre>
-ICS\Source
-ICS\Source\Extras
-</pre>
- <li>Compilar somente: <b>RESTDWSocketICS.bpl</b></li>
- <li>Vai pedir pra adicionar 2 dependências do ICS, só clicar em OK e aguardar terminar de compilar.</li>
- <li>Compilar e Instalar: <b>RESTDWSocketICSDesign.bpl</b></li>
-</ol>
-</details>
-
 <h2>3.3) Recursos Opcionais</h2>
 <details>
   <summary><h3>3.3.1) CGI</h3></summary>
