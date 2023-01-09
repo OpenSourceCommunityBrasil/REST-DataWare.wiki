@@ -1,4 +1,4 @@
-[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Home) > Mudanças da versão 2.0 para 2.1
+[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Home) \> [Principais mudanças entre as versões](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Principais-mudan%C3%A7as-entre-as-vers%C3%B5es) \> 2.0 para 2.1
 
 ### Instalação
 Os passos de instalação foram atualizados e você encontra [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Atualiza%C3%A7%C3%A3o)
