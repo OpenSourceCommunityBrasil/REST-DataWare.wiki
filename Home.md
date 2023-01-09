@@ -11,7 +11,7 @@ View this page on another language:
 * [Problemas Resolvidos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos)
 
 ## Informações gerais sobre o componente
-* # [Principais mudanças da versão 1.4.3 para a versão 2.0+](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Principais-mudan%C3%A7as-da-vers%C3%A3o-1.4.3-para-a-2.0-)
+* # [Principais mudanças entre as versões](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Principais-mudan%C3%A7as-entre-as-vers%C3%B5es)
 * [Documentação](https://OpenSourceCommunityBrasil.github.io/REST-DataWare/index.html)
 * [Recursos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Tabela-de-Recursos)
 * [Exemplos](https://github.com/OpenSourceCommunityBrasil/RDWDemos)
