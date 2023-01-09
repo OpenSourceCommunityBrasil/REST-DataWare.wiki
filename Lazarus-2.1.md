@@ -57,7 +57,7 @@ Instale o pacote localizado na pasta <b>CORE\Packages\Lazarus\ShellTools\RESTDWS
  <details>
  <summary><h4>3.2.3) Zeos:</h4></summary>
  <ol><li>Instale o ZeosDB através do OPM (Online Package Manager).</li>
- <li>Feito isso, abra o projeto do conector Zeos dentro de: **CORE\Packages\Lazarus\Drivers\zeos\RESTDWZeosDriver.lpk**
+ <li>Feito isso, abra o projeto do conector Zeos dentro de: <b>CORE\Packages\Lazarus\Drivers\zeos\RESTDWZeosDriver.lpk</b>
  <br>- Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.</li></ol>
  </details>
 </details>
