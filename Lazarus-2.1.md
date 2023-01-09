@@ -28,27 +28,38 @@ indisponível no momento
 Instale o pacote principal localizado em **CORE\Packages\Lazarus\RESTDataWareComponents.lpk**
 - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
 
-## 2) Instalar o motor de dados:
-1. Instale o Indy através do **Online Package Manager** (OPM).
-1. Instale o conector indy localizado em **CORE\Packages\Lazarus\Connectors\Indy\RESTDWIndySockets.lpk**
-   - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
+<h2>2) Instalar o motor de dados:</h2>
+<details>
+<summary>2.1) Indy</summary>
+<ol><li>Instale o Indy através do <b>Online Package Manager</b> (OPM).</li>
+<li>Instale o conector indy localizado em <b>CORE\Packages\Lazarus\Connectors\Indy\RESTDWIndySockets.lpk</b>
+<br>- Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.</li>
+</details>
 
-## 3) (Opcional) Instalar o pacote CGI:
-Instale o pacote localizado na pasta **CORE\Packages\Lazarus\ShellTools\RESTDWShellServices.lpk**
+## 3) Recursos Opcionais:
 
-## 4) (Opcional) Instalar os Drivers DBWare (escolha o que for usar):
-### 4.1) Lazarus/SQLDB:
-Instale o driver localizado em **CORE\Packages\Lazarus\Drivers\lazdriver\RESTDWLazarusDriver.lpk**
-- Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
-
-### 4.2) UniDAC:
- 1. Instale o pacote UniDAC
- 1. Instale o driver localizado em **CORE\Packages\Lazarus\Drivers\unidac\RESTDWUnidacDriver.lpk**
-    - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
-
-### 4.3) Zeos:
-1. Instale o ZeosDB através do OPM (Online Package Manager).
-2. Feito isso, abra o projeto do conector Zeos dentro de: **CORE\Packages\Lazarus\Drivers\zeos\RESTDWZeosDriver.lpk**
-   - Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.
+<details>
+<summary><h3>3.1) CGI:<h3></summary>
+Instale o pacote localizado na pasta <b>CORE\Packages\Lazarus\ShellTools\RESTDWShellServices.lpk</b>
+</details><details>
+<summary><h3>3.2) Drivers DBWare (escolha o que for usar):</h3></summary>
+ <details>
+ <summary><h4>3.2.1) Lazarus/SQLDB:<h4></summary>
+ <ol><li>Instale o driver localizado em <b>CORE\Packages\Lazarus\Drivers\lazdriver\RESTDWLazarusDriver.lpk</b>
+ <br>- Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.</li></ol>
+ </details>
+ <details>
+ <summary><h4>3.2.2) UniDAC:</h4></summary>
+ <ol><li>Instale o pacote UniDAC</li>
+ <li>Instale o driver localizado em <b>CORE\Packages\Lazarus\Drivers\unidac\RESTDWUnidacDriver.lpk</b>
+ <br>- Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.</li></ol>
+ </details> 
+ <details>
+ <summary><h4>3.2.3) Zeos:</h4></summary>
+ <ol><li>Instale o ZeosDB através do OPM (Online Package Manager).</li>
+ <li>Feito isso, abra o projeto do conector Zeos dentro de: **CORE\Packages\Lazarus\Drivers\zeos\RESTDWZeosDriver.lpk**
+ <br>- Abra, clique em compile, aguarde o término e então em use > install. Vai pedir pra reiniciar o Lazarus, confirme e aguarde.</li></ol>
+ </details>
+</details>
 
 Após esses passos o RDW estará pronto pra ser utilizado no Lazarus. Caso encontre algum erro ou algum outro problema, provavelmente já foi resolvido e você encontra a solução [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos).
