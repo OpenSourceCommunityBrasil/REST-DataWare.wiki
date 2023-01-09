@@ -1,6 +1,9 @@
-[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Instalação](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o) \> [Lazarus](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Lazarus) \> Windows
-# Passos para a Instalação dos componentes do REST DataWare no Lazarus para Windows:
+[Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Instalação](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o) \> [Lazarus](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Lazarus) \> 2.0
 
+# ⚠Atenção!!⚠ Esses passos são para uma instalação limpa do componente!
+ caso já possua uma versão instalada precisa seguir [esses passos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/LazarusUpd) para atualização antes de continuar aqui.
+
+# 1) Passos para a Instalação dos componentes do REST DataWare no Lazarus:
 Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. **Copie o link e cole no [TortoiseSVN](https://tortoisesvn.net/downloads.html)**, esses links já vão direcionar para a versão estável do código do componente:
 
 Link GitHub:
@@ -11,7 +14,7 @@ Link Sourceforge:
 ```
 https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 ```
-⚠ Se você não usa controle de versão, pode baixar os arquivos abaixo:
+⚠ Se você não usa controle de versão, pode baixar os arquivos através dos links abaixo:
 * [Última versão estável](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/releases/latest)
 * [Repositório](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/archive/refs/heads/master.zip)
 
