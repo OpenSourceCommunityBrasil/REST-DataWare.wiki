@@ -86,6 +86,7 @@ CORE\Source\Sockets\Indy
 
 <details>
   <summary><h3>3.2.2) ICS</h3></summary>
+<h2>⚠!! ATENÇÃO !!⚠ ICS funciona somente para as versões do Delphi acima da 2010!</h2>
   <ol>
     <li>Baixar e instalar o pacote seguindo as instruções aqui: <a href="http://wiki.overbyte.eu/wiki/index.php/ICS_Download">Download ICS</a></li>
     <li>Adicionar os libpaths do ICS para todas as plataformas que for usar:</li>
