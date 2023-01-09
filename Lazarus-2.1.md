@@ -6,10 +6,10 @@
 # 1) Passos para a Instalação dos componentes do REST DataWare no Lazarus:
 <details>
 <summary> Windows</summary>
-Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. <b>Copie o link e cole no <a href="https://tortoisesvn.net/downloads.html">TortoiseSVN</a></b>, esses links já vão direcionar para a versão estável do código do componente:
+Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. <b>Copie o link e cole no <a href="https://tortoisesvn.net/downloads.html">TortoiseSVN</a></b>, esses links já vão direcionar para a versão 2.1 do código do componente:
 </details><details>
 <summary> Linux</summary>
-Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. <b>Copie o link e cole no <a href="http://wiki.rabbitvcs.org/wiki/download">RabbitCVS</a></b>, esses links já vão direcionar para a versão estável do código do componente:
+Baixe os arquivos do REST DataWare em uma pasta qualquer do seu sistema através dos repositórios abaixo. <b>Copie o link e cole no <a href="http://wiki.rabbitvcs.org/wiki/download">RabbitCVS</a></b>, esses links já vão direcionar para a versão 2.1 do código do componente:
 </details>
 
 Link GitHub:
