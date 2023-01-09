@@ -11,4 +11,4 @@
 
  1. Feito isso basta clicar no "Save and rebuild IDE" logo abaixo para confirmar as alterações, o Lazarus irá reiniciar.
 
-# 2) Agora que removeu os pacotes anteriores, você pode partir para o passo de instalação descrito [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Lazarus)
+# 2) Agora que removeu os pacotes anteriores, você pode partir para os passos de instalação descritos [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Lazarus)
