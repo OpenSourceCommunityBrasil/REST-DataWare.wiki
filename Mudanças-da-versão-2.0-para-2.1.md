@@ -5,8 +5,13 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 
 ### Novos recursos:
 - Novo Service Pooler: `RESTDWIcsServicePooler`.
-- Novos Drivers: `RESTDWFireDACDriver`, `RESTDWZeosDriver`, `RESTDWUniDACDriver`, `RESTDWAnyDACDriver`, `RESTDWInterbaseDriver`, `RESTDWApolloDBDriver`, `RESTDWMyDACDriver`, `RESTDWLazarusDriver`.
-- Novos ícones para todos os itens.
+- Refatoração dos drivers com nova nomenclatura.
+- Novos Drivers: 
+  - `RESTDWAnyDACDriver`
+  - `RESTDWApolloDBDriver`
+  - `RESTDWInterbaseDriver`
+  - `RESTDWMyDACDriver`.
+- Novos ícones para todos os pacotes Delphi e Lazarus.
 - Novo Memtable.
 - Novas units dedicadas pra binário e JSON.
 - Novo PhysLink para FireDAC, conectando as queries FireDAC diretamente ao servidor RDW.
@@ -15,7 +20,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 - **GETMIMEType**: A função é agora uma class function da classe `TRESTDWMIMETypes` presente na unit `uRESTDWMIMETypes`.
 - **TRESTDWDriverFD**: todos os drivers foram renomeados e modificados, precisa remover o controle antigo e adicionar o novo no padrão RESTDW + componente DAC + Driver, por exemplo: `RESTDWFireDACDriver`, `RESTDWZeosDriver`.
 - **PoolerList**: Dependende do motor de dados agora, seria `RESTDWIdPoolerList` ou `RESTDWIcsPoolerList`.
-- Lazarus precisa modificar as dependências no pacote para o novo padrão, o Lazarus é case-sensitive e todos os pacotes foram renomeados e padronizados. Com isso vai dar erro de dependência, só remover a dependência e adicionar o pacote com o nome certo.
+- Lazarus precisa modificar as dependências no pacote para o novo padrão, o Lazarus é case-sensitive e todos os pacotes foram renomeados e padronizados. Com isso vai dar erro de dependência, só remover a dependência anterior e adicionar o pacote com o nome certo.
   - restdatawarecomponents -> RESTDataWareComponents
   - RestDatawareIndySockets -> RESTDWIndySockets
   - RESTDWDriverZEOS -> RESTDWZeosDriver
