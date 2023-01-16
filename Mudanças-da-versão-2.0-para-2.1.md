@@ -74,6 +74,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
     <td align="center">🟢</td>
   </tr>
 </table>
+
 - Novos ícones para todos os pacotes Delphi e Lazarus.
 - Novo Memtable.
 - Novas units dedicadas pra binário e JSON.
