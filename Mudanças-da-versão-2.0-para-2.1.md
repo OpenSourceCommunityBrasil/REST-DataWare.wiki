@@ -6,11 +6,74 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 ### Novos recursos:
 - Novo Service Pooler: `RESTDWIcsServicePooler`.
 - Refatoração dos drivers com nova nomenclatura.
-- Novos Drivers: 
-  - `RESTDWAnyDACDriver`
-  - `RESTDWApolloDBDriver`
-  - `RESTDWInterbaseDriver`
-  - `RESTDWMyDACDriver`.
+- Novos Drivers:
+<table>
+<thead>
+  <tr>
+    <th>Driver</th>
+    <th>Delphi 7</th>
+    <th>Delphi</th>
+    <th>Lazarus Windows</th>
+    <th>Lazarus Linux</th>
+  </tr>
+</thead>
+  <tr>
+    <td>RESTDWAnyDACDriver</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
+  </tr>
+  <tr>
+    <td>RESTDWApolloDBDriver</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
+  </tr>
+  <tr>
+    <td>RESTDWFireDACDriver</td>
+    <td align="center">N/A</td>
+    <td align="center">🟢</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
+  </tr>
+  <tr>
+    <td>RESTDWInterbaseDriver</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
+  </tr>
+  <tr>
+    <td>RESTDWLazarusDriver</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
+    <td>RESTDWMyDACDriver</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">N/A</td>
+    <td align="center">N/A</td>
+  </tr>
+  <tr>
+    <td>RESTDWUniDACCDriver</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
+    <td>RESTDWZeosDriver</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+</table>
 - Novos ícones para todos os pacotes Delphi e Lazarus.
 - Novo Memtable.
 - Novas units dedicadas pra binário e JSON.
