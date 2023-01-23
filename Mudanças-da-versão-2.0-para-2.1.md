@@ -93,6 +93,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
   - restdatawaredriverunidac -> RESTDWUnidacDriver
 - Units renomeadas:
   - uRESTDWLazDriver -> uRESTDWLazarusDriver
+- ClientSQL: Várias propriedades do novo ClientSQL foram removidas ou renomeadas, se você utilizava comandos diretamente no componente, recomendável copiar as informações antes de abrir o projeto na nova versão, ou abrir o .dfm pelo notepad++ e guardar as informações do ClientSQL anteriores para analisar na nova versão onde inserir.
 
 ### Outras modificações
 - Limpeza interna dos fontes pra reduzir total de linhas.
