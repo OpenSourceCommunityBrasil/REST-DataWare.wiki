@@ -22,7 +22,7 @@ indisponível no momento
 ```
 ⚠ Se você não usa controle de versão, pode baixar os arquivos através dos links abaixo:
 * Última versão estável
-* [Repositório](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/archive/refs/heads/master.zip)
+* [Repositório](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/archive/refs/heads/2.1.zip)
 
 ## 1) Instalar o pacote Principal:
 Instale o pacote principal localizado em **CORE\Packages\Lazarus\RESTDataWareComponents.lpk**
