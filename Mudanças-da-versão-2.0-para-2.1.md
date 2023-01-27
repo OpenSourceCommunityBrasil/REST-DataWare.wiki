@@ -100,3 +100,48 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 - Padronização de mensagens.
 - Otimizações de código para novos recursos.
 - Nomes padronizados em todas as units do pacote, tanto Lazarus quanto Delphi
+
+## Estatísticas de comparação
+2.0.8-29:
+```
+github.com/AlDanial/cloc v 1.96  T=1.32 s (117.8 files/s, 113345.8 lines/s)
+-----------------------------------------------------------------------------------
+Language                         files          blank        comment           code
+-----------------------------------------------------------------------------------
+Pascal                             118           6043           6836         126493
+Delphi Form                         10              4           8278           1171
+XML                                  8              0              0            948
+YAML                                 3              1              1            144
+Markdown                             2             41              0            111
+Windows Resource File                7              0              0             60
+Text                                 6              5              0             11
+DOS Batch                            1              0              0              6
+SVG                                  1              0              0              1
+-----------------------------------------------------------------------------------
+SUM:                               156           6094          15115         128945
+-----------------------------------------------------------------------------------
+43819008 bytes (41,79 MB)
+```
+
+2.1.0:
+```
+github.com/AlDanial/cloc v 1.96  T=1.38 s (140.4 files/s, 105485.2 lines/s)
+-----------------------------------------------------------------------------------
+Language                         files          blank        comment           code
+-----------------------------------------------------------------------------------
+Pascal                             153           6876           9762         117864
+XML                                 10              0              0           1375
+Delphi Form                         10              4           8278           1182
+YAML                                 3              1              1            144
+Markdown                             2             41              0            111
+Windows Resource File               13              0              0             92
+DOS Batch                            1              4              0             18
+Text                                 1              5              0              7
+SVG                                  1              0              0              1
+-----------------------------------------------------------------------------------
+SUM:                               194           6931          18041         120794
+-----------------------------------------------------------------------------------
+43896832 bytes (41,86 MB)
+```
+- 8151 linhas de código a menos
+- 77824 bytes (76 KB) de arquivos a mais
