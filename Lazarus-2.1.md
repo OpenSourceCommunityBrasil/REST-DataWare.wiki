@@ -21,7 +21,7 @@ Link Sourceforge:
 indisponível no momento
 ```
 ⚠ Se você não usa controle de versão, pode baixar os arquivos através dos links abaixo:
-* [Última versão estável](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/releases/latest)
+* Última versão estável
 * [Repositório](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/archive/refs/heads/master.zip)
 
 ## 1) Instalar o pacote Principal:
