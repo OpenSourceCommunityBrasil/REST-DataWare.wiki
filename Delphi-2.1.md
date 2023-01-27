@@ -16,7 +16,7 @@ Link Sourceforge:
 indisponível no momento
 ```
 ⚠ Se você não usa controle de versão, pode baixar os arquivos abaixo:
-* [Última versão estável]()
+* Última versão estável
 * [Repositório](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/archive/refs/heads/2.1.zip)
 
 ## 2) Configurar os paths de instalação:
