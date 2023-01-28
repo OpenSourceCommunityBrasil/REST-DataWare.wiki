@@ -6,7 +6,7 @@ View this page on another language:
 ### Utilize o menu ao lado para navegar ou utilize os links abaixo:
 
 ## Primeiros passos: Instalação e configuração
-* [Versões compatíveis]()
+* [Versões compatíveis](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Vers%C3%B5es-Compat%C3%ADveis)
 * [Atualização](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Atualiza%C3%A7%C3%A3o)
 * [Instalação](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Instala%C3%A7%C3%A3o)
 * [Problemas Resolvidos](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos)
