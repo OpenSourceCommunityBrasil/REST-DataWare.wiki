@@ -8,7 +8,7 @@ Legenda: <br>
 🔴 = Não funciona <br>
 
 <details>
-  <summary>Delphi</summary>
+  <summary><h3>Delphi</h3></summary>
 <table>
 <thead>
   <tr>
@@ -45,7 +45,7 @@ Legenda: <br>
 [1] Delphi 2010 tem um problema estrutural onde não se pode atualizar o Indy que vem com ele senão ele acusa erro de DataSnap.
 </details>
 <details>
-  <summary>Lazarus</summary>
+  <summary><h3>Lazarus</h3></summary>
 <table>
 <thead>
   <tr>
