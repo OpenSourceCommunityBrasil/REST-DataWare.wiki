@@ -9,7 +9,7 @@
 * Delphi 2007
 * Delphi 2007 for .Net
 * Delphi 2009
-* Delphi 2010
+* [Delphi 2010](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Indy-2010)
 * Delphi XE
 * [Delphi XE2](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Indy-Xe2)
 * Delphi XE3
