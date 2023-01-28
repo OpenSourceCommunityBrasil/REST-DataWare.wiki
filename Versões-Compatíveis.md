@@ -55,10 +55,10 @@ Legenda: <br>
     <th>2.1</th>
   </tr>
 </thead>
-<tr><td>1.6</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
-<tr><td>1.8</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
-<tr><td>2.0</td><td>🟢</td><td>🟢</td><td>🟢</td></tr>
-<tr><td>2.2</td><td>🟢</td><td>🟢</td><td>🟢</td></tr>
-<tr><td>2.3</td><td>🔵</td><td>🔵</td><td>🔵</td></tr>
+<tr><td>Lazarus 1.6</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
+<tr><td>Lazarus 1.8</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
+<tr><td>Lazarus 2.0</td><td>🟢</td><td>🟢</td><td>🟢</td></tr>
+<tr><td>Lazarus 2.2</td><td>🟢</td><td>🟢</td><td>🟢</td></tr>
+<tr><td>Lazarus 2.3</td><td>🔵</td><td>🔵</td><td>🔵</td></tr>
 </table>  
 </details>
