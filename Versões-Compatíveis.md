@@ -7,6 +7,8 @@ Legenda: <br>
 🟡 = Funciona parcialmente <br>
 🔴 = Não funciona <br>
 
+<details>
+  <summary>Delphi</summary>
 <table>
 <thead>
   <tr>
@@ -41,3 +43,22 @@ Legenda: <br>
 </table>
 
 [1] Delphi 2010 tem um problema estrutural onde não se pode atualizar o Indy que vem com ele senão ele acusa erro de DataSnap.
+</details>
+<details>
+  <summary>Lazarus</summary>
+<table>
+<thead>
+  <tr>
+    <th></th>
+    <th>1.4.3</th>
+    <th>2.0</th>
+    <th>2.1</th>
+  </tr>
+</thead>
+<tr><td>1.6</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
+<tr><td>1.8</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
+<tr><td>2.0</td><td>🟢</td><td>🟢</td><td>🟢</td></tr>
+<tr><td>2.2</td><td>🟢</td><td>🟢</td><td>🟢</td></tr>
+<tr><td>2.3</td><td>🔵</td><td>🔵</td><td>🔵</td></tr>
+</table>  
+</details>
