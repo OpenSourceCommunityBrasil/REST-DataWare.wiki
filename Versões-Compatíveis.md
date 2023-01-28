@@ -25,7 +25,7 @@ Legenda: <br>
 <tr><td>Delphi 2007</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi 2007 for .Net</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi 2009</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
-<tr><td>Delphi 2010</td><td>🟢</td><td>🟡[1]</td><td>🟡[1]</td></tr>
+<tr><td>Delphi 2010</td><td>🟢</td><td>🔴[1]</td><td>🟡[1]</td></tr>
 <tr><td>Delphi XE</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi XE2</td><td>🟢</td><td>🟢</td><td>🟢</td></tr>
 <tr><td>Delphi XE3</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
