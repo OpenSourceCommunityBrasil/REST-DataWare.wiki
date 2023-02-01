@@ -1,14 +1,14 @@
 [Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki) \> [Links e mídias externas](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Links-e-M%C3%ADdias-Externas) \> YouTube dos colaboradores
 # Canais do YouTube de colaboradores:
 ## Desenvolvedores:
-Anderson Fiori (CORE, FMX): https://www.youtube.com/channel/UChknSXS26srvFHW1ZJ9zqcQ
-<br>Gilberto Rocha da Silva (Pai da criança): https://www.youtube.com/c/XyberSportGames
+Anderson Fiori (CORE, FMX): https://www.youtube.com/@andersonfiori7230
+<br>Gilberto Rocha da Silva (Pai da criança): https://www.youtube.com/@XyberSportGames
 
 ## Apoiadores:
-André Dataprime (Flutter): https://www.youtube.com/channel/UCRMv_7Dw3C6oy3UX5Q8VjOg
+André Dataprime (Flutter): https://www.youtube.com/@andrealbernaz6488
 
 ## Divulgadores:
-Héber Mazutti (Delphi Mobile): https://www.youtube.com/c/99Coders
+Héber Mazutti (Delphi Mobile): https://www.youtube.com/@99coders
 
 ## Wiki e suporte no telegram:
-Mobius One: https://www.youtube.com/channel/UCoBJHTXwpxPHAApCPj6Xwjg
+Mobius One: https://www.youtube.com/@mobius1qwe
