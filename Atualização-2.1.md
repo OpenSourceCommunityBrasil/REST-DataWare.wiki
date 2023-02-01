@@ -20,7 +20,7 @@
 
 <details>
 <summary><h3>Versão 2.0+</h3></summary>
- <h1>Atualizar da versão 2.0+ pra uma mais nova do RDW:</h1>
+ <h1>Atualizar da versão 2.0+ pra 2.1 no Delphi:</h1>
 
 ## 1) ⚠ Desinstalar todos os componentes Antes de atualizar os fontes ⚠
 Abra o groupproj do projeto e desinstale todos os componentes
