@@ -18,7 +18,7 @@ CORE\Source\ShellTools\Delphi
 CORE\Source\ShellTools
 ```
 
-### Versão <= 2.0.6 -> 2.0.7
+### Versão <= 2.0.6 -> 2.0.7+
 * libPath anterior:
 ```
 CORE\Source\libs
@@ -28,13 +28,6 @@ CORE\Source\libs\JSON
 ```
 CORE\Source\utils
 CORE\Source\utils\JSON
-```
-
-### Versão <= 2.0.8 -> 2.1
-* Acrescentar
-```
-CORE\Source\Sockets\Ics
-CORE\Source\Database_Drivers\FireDACPhysLink
 ```
 
 ⚠ Se a sua versão não aparecer aqui, é bem provável que seu libpath já esteja correto.
