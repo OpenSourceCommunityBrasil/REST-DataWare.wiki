@@ -99,7 +99,8 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 - Limpeza interna dos fontes pra reduzir total de linhas.
 - Padronização de mensagens.
 - Otimizações de código para novos recursos.
-- Nomes padronizados em todas as units do pacote, tanto Lazarus quanto Delphi
+- Nomes padronizados em todas as units do pacote, tanto Lazarus quanto Delphi.
+- Redução de dependências do pacote e desacoplamento das dependências de drivers.
 
 ## Estatísticas de comparação
 2.0.8-29:
