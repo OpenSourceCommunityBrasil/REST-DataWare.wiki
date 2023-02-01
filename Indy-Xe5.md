@@ -20,8 +20,22 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 1.2. Descompacte o arquivo **indy10.rar** localizado em **\CORE\Extras** dentro de onde você baixou seu RDW.
 
 ## 2) Remover a versão anterior do Indy
-Abra o Delphi XE5 e na opção Component > Install Packages procure pelo Indy como mostra na imagem e, em seguida, clique em Remove em cada um deles: 
+2.1 Abra o Delphi XE5 e na opção Component > Install Packages procure pelo Indy como mostra na imagem e, em seguida, clique em Remove em cada um deles: 
 <br>![image](https://user-images.githubusercontent.com/26689802/201775401-9625946d-2f7c-45c0-a8de-1121e9a3f833.png)
+
+2.2 Feche o Delphi e agora remova os arquivos físicos do Indy nas pastas abaixo da instalação de sua IDE:
+```
+Studio\12.0\Bin
+Studio\12.0\Bin64
+Studio\12.0\source\Indy
+Studio\12.0\source\Indy10
+Studio\12.0\source\Indyimpl
+Studio\12.0\lib\win32\debug
+Studio\12.0\lib\win32\release
+Studio\12.0\lib\win64\debug
+Studio\12.0\lib\win64\release
+```
+⚠ Os arquivos do Indy começam por Indy ou Id alguma coisa.
 
 ## 3) Definindo LibraryPath do Indy
 Agora precisamos adicionar ao **LibraryPath** (Tools > Environment Options > Library) o caminho das pastas que serão usadas no processo:
