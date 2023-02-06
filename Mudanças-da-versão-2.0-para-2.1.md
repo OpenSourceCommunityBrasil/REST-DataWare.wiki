@@ -101,6 +101,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 - Otimizações de código para novos recursos.
 - Nomes padronizados em todas as units do pacote, tanto Lazarus quanto Delphi.
 - Redução de dependências do pacote e desacoplamento das dependências de drivers.
+- Correção de diversos [bugs](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/issues?q=is%3Aissue+is%3Aclosed+label%3A%22version%3A+2.0%22+milestone%3A%222.1%22) da versão anterior
 
 ## Estatísticas de comparação
 2.0.8-29:
