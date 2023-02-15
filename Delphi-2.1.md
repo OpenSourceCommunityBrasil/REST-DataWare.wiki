@@ -139,7 +139,13 @@ CORE\Source\Database_Drivers\FireDACPhysLink
    <ol><li>Compilar e Instalar: <b>RESTDWUniDACDriver.bpl</b> (11)</li></ol>
 </details><details>
   <summary>Zeos:</summary>
-   <ol><li>Compilar e Instalar: <b>RESTDWZEOSDriver.bpl</b> (12)</li></ol>
+   <ol>
+    <li>Adicionar o libpath do PhysLink:</li>
+<pre>
+CORE\Source\Database_Drivers\ZeosPhysLink
+</pre>
+    <li>Compilar e Instalar: <b>RESTDWZEOSDriver.bpl</b> (12)</li>
+   </ol>
 </details>
 </details>
 
