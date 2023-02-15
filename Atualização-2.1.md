@@ -29,3 +29,11 @@ Abra o groupproj do projeto e desinstale todos os componentes
 
 ## 3) Siga [esses](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Delphi-2.1) passos para instalar o componente.
 </details>
+<summary><h3>Versão 2.1+</h3></summary>
+ <h1>Atualizar da versão 2.1+ pra 2.1 (mais recente) no Delphi:</h1>
+
+## 1) ⚠ Desinstalar todos os componentes Antes de atualizar os fontes ⚠
+Abra o groupproj do projeto e desinstale todos os componentes
+
+## 2) Siga [esses](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Delphi-2.1) passos para instalar o componente.
+</details>
