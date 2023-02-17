@@ -5,9 +5,6 @@ Anderson Fiori (CORE, FMX): https://www.youtube.com/@andersonfiori7230
 <br>Gilberto Rocha da Silva (Pai da criança): https://www.youtube.com/@XyberSportGames
 <br>Roniery: https://www.youtube.com/@RSC_SISTEMAS
 
-## Apoiadores:
-André Dataprime (Flutter): https://www.youtube.com/@andrealbernaz6488
-
 ## Divulgadores:
 Héber Mazutti (Delphi Mobile): https://www.youtube.com/@99coders
 
