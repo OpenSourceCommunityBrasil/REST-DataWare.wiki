@@ -7,6 +7,8 @@ Link GitHub:
 ```
 https://github.com/OpenSourceCommunityBrasil/REST-DataWare.git/tags/v1.4.3-2905
 ```
+⚠ Se você não usa controle de versão baixe o [arquivo zipado](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/archive/refs/tags/v1.4.3-2905.zip)
+
 2. Abra sua IDE, vá no menu Tools > Options.
 3. Na próxima tela, navegue até Language > Delphi > Library
 4. Nesse próximo passo, você precisa repeti-lo para todas as plataformas em que for utilizar os componentes RDW, mas é bem simples. Vamos fazer um exemplo com a plataforma Windows 32-bit:
