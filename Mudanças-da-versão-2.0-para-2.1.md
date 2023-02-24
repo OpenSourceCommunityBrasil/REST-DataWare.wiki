@@ -78,7 +78,9 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 - Novos ícones para todos os pacotes Delphi e Lazarus.
 - Novo Memtable.
 - Novas units dedicadas pra binário e JSON.
-- Novo PhysLink para FireDAC, conectando as queries FireDAC diretamente ao servidor RDW.
+- Novo PhysLink para FireDAC, conectando as queries FireDAC diretamente ao servidor REST DataWare.
+- Novo PhysLink para Zeos, conectando ZQuery diretamente ao servidor REST DataWare.
+- Compatibilidade com Zeos v8. No lazarus possui um pacote separado: `RESTDWZeos8Driver`.
 
 ### Impactos em sistemas existentes:
 - **GETMIMEType**: A função é agora uma class function da classe `TRESTDWMIMETypes` presente na unit `uRESTDWMIMETypes`.
