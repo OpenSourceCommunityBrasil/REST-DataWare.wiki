@@ -132,3 +132,4 @@ CORE\Source\Wizards\templates
 <img src="https://user-images.githubusercontent.com/26689802/198422220-092c4eff-05dd-40e0-a387-c06786b0b445.png"/>
 <li>Agora basta fechar tudo, não precisa salvar, reinicie a IDE e você está pronto para utilizar o RDW nas suas aplicações!</li>
 <li>Se achou algum erro, provavelmente já foi resolvido e você encontra a solução <a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos">aqui</a></li>
+<li>Agora que já instalou basta seguir alguns exemplos <a href="https://github.com/OpenSourceCommunityBrasil/RDWDemos">aqui</a>.</li>
