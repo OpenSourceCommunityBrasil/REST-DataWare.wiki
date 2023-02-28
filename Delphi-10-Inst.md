@@ -45,4 +45,4 @@ CORE\Source\MemDataSet
 
 11. Agora basta fechar tudo, não precisa salvar, reinicie a IDE e você está pronto para utilizar o RDW nas suas aplicações!
 12. Se achou algum erro, provavelmente já foi resolvido e você encontra a solução [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos).
-13. <li>Agora que já instalou basta seguir alguns exemplos [aqui](https://github.com/OpenSourceCommunityBrasil/RDWDemos).
+13. Agora que já instalou basta seguir alguns exemplos [aqui](https://github.com/OpenSourceCommunityBrasil/RDWDemos).
