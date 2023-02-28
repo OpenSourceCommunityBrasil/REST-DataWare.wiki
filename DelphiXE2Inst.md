@@ -67,4 +67,6 @@ CORE\Source\MemDataSet
 10. Feito isso, basta instalar o pacote e a mensagem abaixo deverá aparecer informando que o RDW foi instalado corretamente e agora só reiniciar a IDE que seu ambiente já tá configurado:
 <br> ![image](https://user-images.githubusercontent.com/26689802/168662023-56a39b81-28ef-4dff-bc04-52e944295298.png)
 
-11. Se achou algum erro, provavelmente já foi resolvido e você encontra a solução [aqui](https://github.com/mobius1qwe/REST-DataWare/wiki/Problemas-Resolvidos).
+11. Se achou algum erro, provavelmente já foi resolvido e você encontra a solução [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Problemas-Resolvidos).
+
+12. Agora que já instalou basta seguir alguns exemplos [aqui](https://github.com/OpenSourceCommunityBrasil/RDWDemos).
