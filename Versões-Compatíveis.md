@@ -42,7 +42,9 @@ Legenda: <br>
 <tr><td>Delphi 11 Alexandria</td><td>🟢</td><td>🟢</td><td>🟢</td></tr>
 </table>
 
-[1] Delphi 2010 tem um problema estrutural onde não se pode atualizar o Indy que vem com ele senão ele acusa erro de DataSnap.
+<ul><li>[1]
+ - Delphi 2010 tem um problema estrutural onde não se pode atualizar o Indy que vem com ele senão ele acusa erro de DataSnap.
+<br> - Porém o ICS pode ser instalado sem erros uma vez que não depende do Indy. </li>
 </details>
 <details>
   <summary><h3>Lazarus</h3></summary>
