@@ -22,8 +22,8 @@ Legenda: <br>
 <tr><td>Delphi 8</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi 2005</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi 2006</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
-<tr><td>Delphi 2007</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
-<tr><td>Delphi 2007 for .Net</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
+<tr><td>Delphi 2007</td><td>🟢</td><td>🔵</td><td>🟢</td></tr>
+<tr><td>Delphi 2007 for .Net</td><td>🟢</td><td>🔵</td><td>🟢</td></tr>
 <tr><td>Delphi 2009</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi 2010</td><td>🟢</td><td>🔴[1]</td><td>🟡[1]</td></tr>
 <tr><td>Delphi XE</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
