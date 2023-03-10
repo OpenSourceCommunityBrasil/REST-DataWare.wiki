@@ -81,6 +81,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 - Novo PhysLink para FireDAC, conectando as queries FireDAC diretamente ao servidor REST DataWare.
 - Novo PhysLink para Zeos, conectando ZQuery diretamente ao servidor REST DataWare.
 - Compatibilidade com Zeos v8. No lazarus possui um pacote separado: `RESTDWZeos8Driver`.
+- O pacote agora não depende mais de library path pra instalar, mas ainda precisa definir o library path pra aplicações existentes funcionarem.
 
 ### Impactos em sistemas existentes:
 - **GETMIMEType**: A função é agora uma class function da classe `TRESTDWMIMETypes` presente na unit `uRESTDWMIMETypes`.
