@@ -19,7 +19,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 </thead>
   <tr>
     <td>RESTDWAnyDACDriver</td>
-    <td align="center">🟢</td>
+    <td align="center">N/A</td>
     <td align="center">🟢</td>
     <td align="center">N/A</td>
     <td align="center">N/A</td>
