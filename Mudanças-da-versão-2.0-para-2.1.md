@@ -81,7 +81,6 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 - Novo PhysLink para FireDAC, conectando as queries FireDAC diretamente ao servidor REST DataWare.
 - Novo PhysLink para Zeos, conectando ZQuery diretamente ao servidor REST DataWare.
 - Compatibilidade com Zeos v8. No lazarus possui um pacote separado: `RESTDWZeos8Driver`.
-- O pacote agora não depende mais de library path pra instalar, mas ainda precisa definir o library path pra aplicações existentes funcionarem.
 
 ### Impactos em sistemas existentes:
 - **GETMIMEType**: A função é agora uma class function da classe `TRESTDWMIMETypes` presente na unit `uRESTDWMIMETypes`.
@@ -96,7 +95,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
   - restdatawaredriverunidac -> RESTDWUnidacDriver
 - Units renomeadas:
   - uRESTDWLazDriver -> uRESTDWLazarusDriver
-- ClientSQL: Várias propriedades do novo ClientSQL foram removidas ou renomeadas, se você utilizava comandos diretamente no componente, recomendável copiar as informações antes de abrir o projeto na nova versão, ou abrir o .dfm pelo notepad++ e guardar as informações do ClientSQL anteriores para analisar na nova versão onde inserir.
+- **ClientSQL**: Várias propriedades do novo ClientSQL foram removidas ou renomeadas, se você utilizava comandos diretamente no componente, recomendável copiar as informações antes de abrir o projeto na nova versão, ou abrir o .dfm pelo notepad++ e guardar as informações do ClientSQL anteriores para analisar na nova versão onde inserir.
  - **uRESTDWComponentBase**, **uRESTDWBasicComponent** e **uRESTDWAbout** foram todas fundidas e viraram somente **uRESTDWAbout**
  - **uRESTDWEcodingBase** foi removida e o conteúdo dela foi pra **uRESTDWConsts**
 
@@ -106,6 +105,8 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 - Otimizações de código para novos recursos.
 - Nomes padronizados em todas as units do pacote, tanto Lazarus quanto Delphi.
 - Redução de dependências do pacote e desacoplamento das dependências de drivers.
+- O pacote agora não depende mais de library path pra instalar, mas ainda precisa definir o library path pra aplicações existentes funcionarem.
+- Removida necessidade de instalar o Indy10 da pasta Extras, o indy do repositório oficial é 100% compatível.
 - Correção de diversos [bugs](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/issues?q=is%3Aissue+is%3Aclosed+label%3A%22version%3A+2.0%22+milestone%3A%222.1%22) da versão anterior
 
 ## Estatísticas de comparação
