@@ -60,7 +60,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
     <td align="center">🟢</td>
   </tr>
   <tr>
-    <td>RESTDWUniDACCDriver</td>
+    <td>RESTDWUniDACDriver</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
