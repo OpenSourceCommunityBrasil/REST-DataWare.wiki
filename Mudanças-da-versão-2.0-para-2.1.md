@@ -1,9 +1,9 @@
 [Home](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Home) \> [Principais mudanças entre as versões](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Principais-mudan%C3%A7as-entre-as-vers%C3%B5es) \> 2.0 para 2.1
 
-### Instalação
+# Instalação
 Os passos de instalação foram atualizados e você encontra [aqui](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Atualiza%C3%A7%C3%A3o)
 
-### Novos recursos:
+# Novos recursos:
 - Novo Service Pooler: `RESTDWIcsServicePooler`.
 - Refatoração dos drivers com nova nomenclatura.
 - Novos Drivers:
@@ -82,7 +82,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 - Novo PhysLink para Zeos, conectando ZQuery diretamente ao servidor REST DataWare.
 - Compatibilidade com Zeos v8. No lazarus possui um pacote separado: `RESTDWZeos8Driver`.
 
-### Impactos em sistemas existentes:
+# Impactos em sistemas existentes:
 - **GETMIMEType**: A função é agora uma class function da classe `TRESTDWMIMETypes` presente na unit `uRESTDWMIMETypes`.
 - **TRESTDWDriverFD**: todos os drivers foram renomeados e modificados, precisa remover o controle antigo e adicionar o novo no padrão RESTDW + componente DAC + Driver, por exemplo: `RESTDWFireDACDriver`, `RESTDWZeosDriver`.
 - **PoolerList**: Dependende do motor de dados agora, seria `RESTDWIdPoolerList` ou `RESTDWIcsPoolerList`.
@@ -99,7 +99,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
  - **uRESTDWComponentBase**, **uRESTDWBasicComponent** e **uRESTDWAbout** foram todas fundidas e viraram somente **uRESTDWAbout**
  - **uRESTDWEcodingBase** foi removida e o conteúdo dela foi pra **uRESTDWConsts**
 
-### Outras modificações
+# Outras modificações
 - Limpeza interna dos fontes pra reduzir total de linhas.
 - Padronização de mensagens.
 - Otimizações de código para novos recursos.
@@ -109,7 +109,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 - Removida necessidade de instalar o Indy10 da pasta Extras, o indy do repositório oficial é 100% compatível.
 - Correção de diversos [bugs](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/issues?q=is%3Aissue+is%3Aclosed+label%3A%22version%3A+2.0%22+milestone%3A%222.1%22) da versão anterior
 
-## Estatísticas de comparação
+# Estatísticas de comparação
 2.0.8-29:
 ```
 github.com/AlDanial/cloc v 1.96  T=1.32 s (117.8 files/s, 113345.8 lines/s)
