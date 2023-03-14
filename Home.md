@@ -18,6 +18,7 @@ View this page on another language:
 * [Exemplos](https://github.com/OpenSourceCommunityBrasil/RDWDemos)
 
 ## Saiba mais aqui
+* [Informações extras do projeto](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Informa%C3%A7%C3%B5es-extras-do-projeto)
 * [Links e Mídias Externas](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Links-e-M%C3%ADdias-Externas)
 * [Ferramentas Úteis](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Ferramentas-%C3%BAteis)
 * [Configurar HTTPS no RDW](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Configurar-HTTPS-no-RDW)
