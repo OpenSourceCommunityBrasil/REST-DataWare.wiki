@@ -45,7 +45,7 @@
 <summary>DCPcrypt</summary>
 <pre>
 {******************************************************************************}
-{* DWDCPcrypt v2.1 written by David Barton (crypto@cityinthesky.co.uk) **********}
+{* DCPcrypt v2.1 written by David Barton (crypto@cityinthesky.co.uk) **********}
 {******************************************************************************}
 {* Block cipher component definitions *****************************************}
 {******************************************************************************}
