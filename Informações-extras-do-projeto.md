@@ -26,7 +26,7 @@
 <tr><td>XyberX (Gilberto Rocha)</td><td>Admin - Criador e Administrador  do pacote</td></tr>
 </table>
 
-* Os nomes constantes aqui foram devidamente aprovados pelos proprietários.
+* Os nomes constantes aqui foram devidamente aprovados pelos proprietários e podem ser removidos a qualquer momento se for de desejo deles.
 
 <table>
 <tr><th>Membros que já participaram no passado:</th></tr>
