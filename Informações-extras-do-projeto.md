@@ -16,19 +16,16 @@
 <tr><th>Membros atuais</th><th>Função</th></tr>
 <tr><td>Alberto Brito</td><td>Dev</td></tr>
 <tr><td>Anderson Fiori</td><td>Dev, Tester e Admin.</td></tr>
-<tr><td>Daniel Alexandre</td><td>Dev</td></tr>
-<tr><td>Delcio</td><td>Dev</td></tr>
 <tr><td>Eliocarlos Costa</td><td>Dev, Tester</td></tr>
-<tr><td>Eloy</td><td>Dev</td></tr>
 <tr><td>Fernando Banhos</td><td>Dev</td></tr>
 <tr><td>Gledston Prego</td><td>Tester</td></tr>
 <tr><td>Guilherme Discher</td><td>Dev</td></tr>
 <tr><td>Gustavo</td><td>Dev</td></tr>
 <tr><td>Mobius One</td><td>Dev, Admin - Gerencia de Organização dos Projetos</td></tr>
 <tr><td>Roniery</td><td>Dev</td></tr>
-<tr><td>Tatiane</td><td>Tester</td></tr>
 <tr><td>XyberX (Gilberto Rocha)</td><td>Admin - Criador e Administrador  do pacote</td></tr>
 </table>
+* Os nomes constantes aqui foram devidamente aprovados pelos proprietários.
 
 <table>
 <tr><th>Membros que já participaram no passado:</th></tr>
