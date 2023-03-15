@@ -25,6 +25,7 @@
 <tr><td>Roniery</td><td>Dev</td></tr>
 <tr><td>XyberX (Gilberto Rocha)</td><td>Admin - Criador e Administrador  do pacote</td></tr>
 </table>
+
 * Os nomes constantes aqui foram devidamente aprovados pelos proprietários.
 
 <table>
