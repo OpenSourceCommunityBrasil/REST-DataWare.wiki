@@ -115,37 +115,65 @@ CORE\Source\ShellTools
 
 <details>
 <summary><h3>3.3.2) Driver DBWare</h3></summary>
- <ol>
-  <li>Adicionar o LibPath dos DBWares para todas as plataformas que for usar:</li>
+<h5>Adicionar o LibPath dos DBWares para todas as plataformas que for usar:</h5>
 <pre>
 CORE\Source\Database_Drivers
 </pre>
-</ol>
-  <h3>Instalar o driver de acordo com o componente que for utilizar:</h3>
-  <details>
-  <summary>FireDAC:</summary>
-   <ol>
+
+<h3>Instalar o driver de acordo com o componente que for utilizar:</h3>
+<details>
+<summary>3.3.2.1) AnyDAC (Delphi < XE2):</summary>
+  <ol>
+    <li> instalar os componentes AnyDAC seguindo as instruções do fabricante</li>
+    <li>Compilar e Instalar: <b>RESTDWAnyDACDriver.bpl</b> ()</li>
+  </ol>
+</details><details>
+<summary>3.3.2.2) ApolloDB:</summary>
+  <ol>
+    <li>Instalar os componentes ApolloDB seguindo as instruções do fabricante</li>
+    <li>Compilar e Instalar: <b>RESTDWApolloDBDriver.bpl</b> ()</li>
+  </ol>
+</details><details>
+<summary>3.3.2.3) FireDAC (Delphi > XE):</summary>
+  <ol>
     <li>Adicionar o libpath do PhysLink:</li>
 <pre>
 CORE\Source\Database_Drivers\FireDACPhysLink
 </pre>
     <li>Compilar e Instalar: <b>RESTDWFireDACDriver.bpl</b> (9)</li>
-   </ol>
+  </ol>
 </details><details>
-  <summary>MyDAC:</summary>
-   <ol><li>Compilar e Instalar: <b>RESTDWMyDACDriver.bpl</b> (10)</li></ol>
+<summary>3.3.2.4) IBDAC:</summary>
+  <ol>
+	<li>Instalar o pacote IBDAC da Devart antes e definir os libpaths corretamente</li>
+    <li>Compilar e Instalar: <b>RESTDWIBDACDriver.bpl</b> ()</li>
+  </ol>
 </details><details>
-  <summary>UniDAC:</summary>
-   <ol><li>Compilar e Instalar: <b>RESTDWUniDACDriver.bpl</b> (11)</li></ol>
+<summary>3.3.2.5) Interbase:</summary>
+  <ol>
+    <li>Compilar e Instalar: <b>RESTDWInterbaseDriver.bpl</b> ()</li>
+  </ol>
 </details><details>
-  <summary>Zeos:</summary>
-   <ol>
+<summary>3.3.2.6) MyDAC:</summary>
+  <ol>
+    <li>Instalar o pacote MyDAC da Devart antes e definir os libpaths corretamente</li>
+    <li>Compilar e Instalar: <b>RESTDWMyDACDriver.bpl</b> (10)</li>
+  </ol>
+</details><details>
+<summary>3.3.2.7) UniDAC:</summary>
+  <ol>
+    <li>Instalar o pacote UniDAC da Devart antes e definir os libpaths corretamente</li>  
+    <li>Compilar e Instalar: <b>RESTDWUniDACDriver.bpl</b> (11)</li>
+  </ol>
+</details><details>
+<summary>3.3.2.8) Zeos:</summary>
+  <ol>
     <li>Adicionar o libpath do PhysLink:</li>
 <pre>
 CORE\Source\Database_Drivers\ZeosPhysLink
 </pre>
     <li>Compilar e Instalar: <b>RESTDWZEOSDriver.bpl</b> (12)</li>
-   </ol>
+  </ol>
 </details>
 </details>
 
