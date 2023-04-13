@@ -86,6 +86,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
   - Token Auth
 - Novos ícones para todos os pacotes Delphi e Lazarus.
 - Novo Memtable.
+  - ClientSQL agora utiliza esse memtable novo e portanto várias propriedades foram removidas ou alteradas
 - Novas units dedicadas pra binário e JSON.
 - Novo PhysLink para FireDAC, conectando as queries FireDAC diretamente ao servidor REST DataWare.
 - Novo PhysLink para Zeos, conectando ZQuery diretamente ao servidor REST DataWare.
