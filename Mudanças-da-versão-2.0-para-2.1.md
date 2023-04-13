@@ -45,6 +45,13 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
     <td align="center">N/A</td>
   </tr>
   <tr>
+    <td>RESTDWIBDACDriver</td>
+    <td align="center">N/A</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+    <td align="center">🟢</td>
+  </tr>
+  <tr>
     <td>RESTDWInterbaseDriver</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
