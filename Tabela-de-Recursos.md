@@ -175,19 +175,19 @@ N/A = Não se aplica <br>
   </tr>
   <tr>
     <td>OAuth</td>
-    <td align="center">🔵</td>
-    <td align="center">🔵</td>
-    <td align="center">🔵</td>
-    <td align="center">🔵</td>
-    <td align="center">2.0.0</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">-</td>
   </tr>
   <tr>
     <td>OAuth2</td>
-    <td align="center">🔵</td>
-    <td align="center">🔵</td>
-    <td align="center">🔵</td>
-    <td align="center">🔵</td>
-    <td align="center">2.0.0</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">⚪</td>
+    <td align="center">-</td>
   </tr>
   <tr>
     <th>Sockets</th>
