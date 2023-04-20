@@ -158,7 +158,7 @@ N/A = Não se aplica <br>
     <th>Desde a versão</th>
   </tr>
   <tr>
-    <td>Basic</td>
+    <td><a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Basic-Auth">Basic</a></td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -166,7 +166,7 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
-    <td>JWT / Bearer</td>
+    <td><a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Token-Auth">JWT / Bearer</a></td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
     <td align="center">🟢</td>
@@ -174,7 +174,7 @@ N/A = Não se aplica <br>
     <td align="center">2.0.0</td>
   </tr>
   <tr>
-    <td>OAuth</td>
+    <td><a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/OAuth">OAuth</a></td>
     <td align="center">⚪</td>
     <td align="center">⚪</td>
     <td align="center">⚪</td>
@@ -182,7 +182,7 @@ N/A = Não se aplica <br>
     <td align="center">-</td>
   </tr>
   <tr>
-    <td>OAuth2</td>
+    <td><a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/OAuth">OAuth2</a></td>
     <td align="center">⚪</td>
     <td align="center">⚪</td>
     <td align="center">⚪</td>
