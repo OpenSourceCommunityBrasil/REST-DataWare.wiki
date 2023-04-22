@@ -18,7 +18,7 @@ Legenda: <br>
     <th>2.1</th>
   </tr>
 </thead>
-<tr><td>Delphi 7</td><td>🟢</td><td>🟢</td><td>🟢</td></tr>
+<tr><td>Delphi 7</td><td>🟢</td><td>🟢</td><td>🔵</td></tr>
 <tr><td>Delphi 8</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi 2005</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi 2006</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
