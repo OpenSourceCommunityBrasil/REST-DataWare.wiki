@@ -28,3 +28,19 @@
  <li> O valor do Commit representa o total de commits feitos no código em relação à versão lançada anteriormente, essa informação é facilmente vista na página da última versão lançada. </li>
 </ol>
 </details>
+
+<details>
+<summary><h2>Como fazer Fork/Pull Request</h2></summary>
+<ol>
+ <li> Clique no botão "Fork" acima para criar uma cópia do repositório na sua conta:
+<img src="https://user-images.githubusercontent.com/26689802/234572315-209cf153-6dbe-45f5-9a73-2a3d0e1fbb6a.png" /> </li>
+ <li> Na próxima página, desmarque a caixa que limita a cópia somente do master pra conseguir copiar o branch dev e depois clique em "create fork"
+<img src="https://user-images.githubusercontent.com/26689802/234572750-3290ee6a-edcc-4a45-b43d-ea4913a8b1e2.png" /> </li>
+ <li> Dentro do seu fork, garanta que você esteja no branch correto e faça o clone do repositório:
+<img src="https://user-images.githubusercontent.com/26689802/234573322-dac70b35-7f25-4b0a-a8f4-0860a9e4f70e.png" /> </li>
+ <li> Faça as alterações necessárias nos fontes e faça commit para seu fork seguindo as diretrizes do <a href="https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/Como-Contribuir#contribui%C3%A7%C3%A3o-com-c%C3%B3digo">primeiro item</a> dessa página. </li>
+ <li> Após terminar de realizar todas as mudanças e testar para confirmar que esteja funcionando, basta fazer o Pull Request:
+<img src="https://user-images.githubusercontent.com/26689802/234574128-d9c91ec4-a995-452e-a640-216c1ff761bc.png" />
+ <li> ⚠ Importante lembrar que o seu PR precisa obrigatoriamente estar sincronizado com os últimos commits feitos no branch dev, PRs desatualizados serão automaticamente descartados. </li>
+</ol>
+</details>
