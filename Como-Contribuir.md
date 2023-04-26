@@ -12,7 +12,7 @@
  <li> Caso o PR corrija alguma tarefa (issue) basta informar no comentário do commit o número da issue com a palavra-chave Fixed, por exemplo: <code>Fixed #1</code> </li>
  <li> Não existe PR para alterações na Wiki, os PRs são apenas para alterações no código-fonte da suíte de componentes. </li>
  <li> O PR só pode ser feito com a última versão dos fontes, se for feito baseado em versão antiga será desconsiderado. </li>
- <li> Precisa se atentar à versão que o PR está atendendo, se for uma alteração para correção de um erro da versão corrente, deverá ser feito no branch <code>master</code>, caso seja uma implementação nova que necessite de um novo versionamento, deverá ser feito no branch <code>dev</code>. </li>
+ <li> Precisa se atentar à versão que o PR está atendendo, todo PR deverá ser feito no branch <code>dev</code>. </li>
  <li> Atente-se para a identação do código: procure manter o padrão atual de identação do código sempre. </li>
  <li> Qualquer nova unit precisa seguir o padrão <code>uRESTDW</code> + nome da unit, por exemplo, a unit teste ficaria <code>uRESTDWTest</code>, seguindo o padrão do item 2 </li>
 </details>
