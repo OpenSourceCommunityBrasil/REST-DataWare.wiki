@@ -15,7 +15,6 @@
 <table>
 <tr><th>Membros atuais</th><th>Função</th></tr>
 <tr><td>Alberto Brito</td><td>Dev</td></tr>
-<tr><td>Anderson Fiori</td><td>Dev, Tester e Admin.</td></tr>
 <tr><td>Eliocarlos Costa</td><td>Dev, Tester</td></tr>
 <tr><td>Fernando Banhos</td><td>Dev</td></tr>
 <tr><td>Gledston Prego</td><td>Tester</td></tr>
