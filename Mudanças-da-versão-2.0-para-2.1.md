@@ -10,7 +10,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
     - IP Blacklist pra bloquear ataques DDoS.
     - BruteForce Protection pra combater ataques do tipo "Força Bruta".
     - Capacidade de responder IPv4, IPv6 ou ambos.
-
+- Novo Service Pooler: `RESTDWfpHttpServicePooler` (exclusivo para Lazarus).
 - Refatoração dos drivers com nova nomenclatura.
 - Novos Drivers:
 <table>
