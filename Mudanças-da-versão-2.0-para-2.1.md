@@ -101,7 +101,7 @@ Os passos de instalação foram atualizados e você encontra [aqui](https://gith
 - Compatibilidade total indy e ICS com IPv6.
 
 # Impactos em sistemas existentes:
-- **Autenticação**: Antes de atualizar salve as configurações de autenticação do seu sistema pois a propriedade foi removida e virou componente. Adicione o componente de acordo com a autenticação no form e preencha nele as configurações.
+- **Autenticação**: Antes de atualizar salve as configurações de autenticação do seu sistema pois a propriedade foi removida e virou componente. Adicione o componente de acordo com a autenticação desejada ou no form ou via código e preencha nele as configurações.
 - **GETMIMEType**: A função é agora uma class function da classe `TRESTDWMIMETypes` presente na unit `uRESTDWMIMETypes`.
 - **TRESTDWDriverFD**: todos os drivers foram renomeados e modificados, precisa remover o controle antigo e adicionar o novo no padrão RESTDW + componente DAC + Driver, por exemplo: `RESTDWFireDACDriver`, `RESTDWZeosDriver`.
 - **PoolerList**: Dependende do motor de dados agora, seria `RESTDWIdPoolerList` ou `RESTDWIcsPoolerList`.
