@@ -64,3 +64,6 @@ Legenda: <br>
 <tr><td>Lazarus 2.3</td><td>🔵</td><td>🔵</td><td>🔵</td></tr>
 </table>  
 </details>
+
+[![lazarustestLinux](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/actions/workflows/lazarustestLinux.yml/badge.svg?branch=dev)](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/actions/workflows/lazarustestLinux.yml)
+[![lazarustestLinux](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/actions/workflows/lazarustestWindows.yml/badge.svg?branch=dev)](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/actions/workflows/lazarustestWindows.yml)
