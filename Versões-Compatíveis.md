@@ -22,15 +22,15 @@ Legenda: <br>
 <tr><td>Delphi 8</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi 2005</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi 2006</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
-<tr><td>Delphi 2007</td><td>🟢</td><td>🔵</td><td>🟢</td></tr>
-<tr><td>Delphi 2007 for .Net</td><td>🟢</td><td>🔵</td><td>🟢</td></tr>
+<tr><td>Delphi 2007</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
+<tr><td>Delphi 2007 for .Net</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi 2009</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi 2010</td><td>🟢</td><td>🔴[1]</td><td>🟡[1]</td></tr>
 <tr><td>Delphi XE</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
-<tr><td>Delphi XE2</td><td>🟢</td><td>🟢</td><td>🟢</td></tr>
+<tr><td>Delphi XE2</td><td>🟢</td><td>🟢</td><td>🔵</td></tr>
 <tr><td>Delphi XE3</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi XE4</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
-<tr><td>Delphi XE5</td><td>🟢</td><td>🟢</td><td>🟢</td></tr>
+<tr><td>Delphi XE5</td><td>🟢</td><td>🟢</td><td>🔵</td></tr>
 <tr><td>Delphi XE6</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi XE7</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
 <tr><td>Delphi XE8</td><td>🟢</td><td>🔵</td><td>🔵</td></tr>
@@ -45,8 +45,7 @@ Legenda: <br>
 <ul><li>[1]
  - Delphi 2010 tem um problema estrutural onde não se pode atualizar o Indy que vem com ele senão ele acusa erro de DataSnap.
 <br> - Porém o ICS pode ser instalado sem erros uma vez que não depende do Indy. </li>
-</details>
-<details>
+</details><details>
   <summary><h3>Lazarus</h3></summary>
 <table>
 <thead>
