@@ -14,5 +14,6 @@
 <br>http://www.facebook.com/groups/restdatawareoficial/
 * Discord
 <br>https://discord.me/oscbr
+<br>https://discord.gg/pS2xjruCJH
 
 * [YouTube dos colaboradores](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/wiki/YouTube)
