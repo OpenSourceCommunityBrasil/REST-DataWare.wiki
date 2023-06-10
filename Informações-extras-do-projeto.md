@@ -20,7 +20,6 @@
 <tr><td>Gledston Prego</td><td>Tester</td></tr>
 <tr><td>Guilherme Discher</td><td>Dev</td></tr>
 <tr><td>Gustavo</td><td>Dev</td></tr>
-<tr><td>Mobius One</td><td>Dev, Admin - Gerencia de Organização dos Projetos</td></tr>
 <tr><td>Roniery</td><td>Dev</td></tr>
 <tr><td>XyberX (Gilberto Rocha)</td><td>Admin - Criador e Administrador  do pacote</td></tr>
 </table>
