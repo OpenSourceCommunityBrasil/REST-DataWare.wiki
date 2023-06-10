@@ -33,6 +33,7 @@
 <tr><td>Giovani da Cruz</td></tr>
 <tr><td>Alexandre Abbade</td></tr>
 <tr><td>Mizael Rocha</td></tr>
+<tr><td>Mobius One</td></tr>
 <tr><td>Flávio Motta</td></tr>
 <tr><td>Itamar Gaucho</td></tr>
 <tr><td>Ico Menezes</td></tr>
