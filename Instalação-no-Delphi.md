@@ -17,7 +17,7 @@ https://svn.code.sf.net/p/rest-dataware-componentes/dataware/trunk
 ```
 ⚠ Se você não usa controle de versão, pode baixar os arquivos abaixo:
 * [Última versão estável](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/releases/latest)
-* [Repositório](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/archive/refs/heads/master.zip)
+* [Arquivos Compactados zip](https://github.com/OpenSourceCommunityBrasil/REST-DataWare/archive/refs/heads/master.zip)
 
 ## 2) Configurar os paths de instalação:
 
