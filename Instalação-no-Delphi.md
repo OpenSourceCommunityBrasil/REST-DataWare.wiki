@@ -62,7 +62,7 @@ CORE\Source\Plugins\SQLEditor
 ## 3) Instalação dos pacotes: ⚠ SIGA TODOS OS PASSOS OBRIGATÓRIOS!
  Abra o projeto de instalação dos componentes localizado na pasta: `\CORE\Packages\RESTDataWareComponents.groupproj`
 <br>![image](https://user-images.githubusercontent.com/26689802/198421039-d530bf6c-b9af-4be0-80fe-dd48a8f2724f.png)<br>
- Ao abrir o grupo do projeto, instale na ordem:
+ Ao abrir o grupo do projeto, instale na ordem abaixo:
 
 ### 3.1) Núcleo do componente Obrigatório
  1. Compilar somente: **RESTDWCore.bpl** (1)
