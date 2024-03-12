@@ -2,6 +2,10 @@ View this page on another language:
 [de-DE](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=de&_x_tr_hl=pt-BR&_x_tr_pto=wapp) |
 [id-ID](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=id&_x_tr_hl=pt-BR&_x_tr_pto=wapp) |
 [en-US](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=pt-BR&_x_tr_pto=wapp) | [es-ES](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=pt-BR&_x_tr_pto=wapp) | [zn-CN](https://github-com.translate.goog/OpenSourceCommunityBrasil/REST-DataWare/wiki?_x_tr_sl=auto&_x_tr_tl=zh-CN&_x_tr_hl=pt-BR&_x_tr_pto=wapp)
+
+>[!WARNING]
+> Projeto Abandonado! Entre em contato pelo [Discord](https://discord.gg/pS2xjruCJH) se quiser assumir o projeto e dar continuidade.
+
 # Bem-Vindo à Wiki dos componentes REST DataWare. 
 ### Utilize o menu ao lado para navegar ou utilize os links abaixo:
 
